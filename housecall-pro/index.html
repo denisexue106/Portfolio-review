@@ -1282,6 +1282,18 @@
   .ct-row b{ font-weight:600; } .ct-row b.bad{ color:#c2410c; }
   .comp-gap{ margin-top:1.2rem; font-size:0.88rem; color:var(--ink-dim); }
   .comp-gap b{ color:var(--accent); }
+
+  .plan-flow{ display:grid; grid-template-columns:minmax(0,2fr) auto minmax(0,1fr); gap:1.4rem; align-items:stretch; margin-top:1.3rem; }
+  .plan-stage{ display:flex; flex-direction:column; gap:0.6rem; }
+  .plan-tag{ font-size:0.72rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--accent); font-weight:600; }
+  .plan-now{ display:grid; grid-template-columns:1fr 1fr; gap:1rem; flex:1; }
+  .plan-stage > .card{ flex:1; }
+  .plan-vision{ border:1.5px solid var(--accent); }
+  .plan-arrow{ align-self:center; font-size:1.8rem; color:var(--accent); padding-top:1.4rem; }
+  .plan-band{ display:flex; gap:0.8rem; align-items:center; margin-top:1.2rem; padding:0.8rem 1.1rem; border-radius:12px; background:var(--bg-raise); }
+  .plan-band .icon{ width:22px; height:22px; flex:none; color:var(--accent); }
+  .plan-band p{ font-size:0.9rem; color:var(--ink-dim); line-height:1.45; }
+  .plan-band b{ color:var(--ink); }
 </style>
 
 <svg style="position:absolute; width:0; height:0; overflow:hidden;" aria-hidden="true">
@@ -1603,7 +1615,7 @@
         <p class="next" data-to="Seven ways to build a form,">&rarr; “Here’s where things stood.”</p>
       </aside>
   </section><!-- 20 : WHY THIS WORK -->
-  <section class="slide" data-section="form" data-anim data-quick data-min="1.5" data-sid="form-3">
+  <section class="slide" data-section="form" data-anim data-quick data-min="1.25" data-sid="form-3">
     <div class="slide-inner">
       <span class="eyebrow">02 &middot; Current status</span>
       <h2 class="slide-title">Seven ways to build a form, <span class="hl">and users still left</span></h2>
@@ -1625,7 +1637,7 @@
         <p class="next" data-to="First, what we already had">&rarr; “So I looked at everything we already had.”</p>
       </aside>
   </section><!-- 21 : MY ROLE -->
-  <section class="slide" data-section="form" data-anim data-quick data-min="1.5" data-sid="form-4">
+  <section class="slide" data-section="form" data-anim data-quick data-min="1.25" data-sid="form-4">
     <div class="slide-inner">
       <span class="eyebrow">02 &middot; Current status</span>
       <h2 class="slide-title">First, what we <span class="hl">already had</span></h2>
@@ -1790,10 +1802,42 @@
           <li>Franchises: head office sets the form once, and each location differs only where it has to.</li>
           <li>For the business, one builder instead of seven and one team that owns forms.</li>
         </ul>
-        <p class="next" data-to="The Kano study told me to reorder">&rarr; “Then the roadmap, and getting leadership behind it.”</p>
+        <p class="next" data-to="What I proposed">&rarr; “So here’s what I proposed.”</p>
+      </aside>
+  </section>
+  <section class="slide" data-section="form" data-anim data-min="1.25" data-sid="hcp-plan">
+    <div class="slide-inner">
+      <span class="eyebrow">05 &middot; Roadmap &amp; alignment</span>
+      <h2 class="slide-title">What I proposed: merge for the long term, <span class="hl">ship wins now</span></h2>
+      <p class="lede">One builder was the long term vision. Nobody had to wait for it to get something better.</p>
+      <div class="plan-flow">
+        <div class="plan-stage">
+          <span class="plan-tag">Now</span>
+          <div class="plan-now">
+            <div class="card"><div class="num"><svg class="icon"><use href="#i-star"/></svg></div><h3>Tackle the lower hanging features</h3><p>The features users ranked highest that could ship without waiting for the merge.</p></div>
+            <div class="card"><div class="num"><svg class="icon"><use href="#i-gear"/></svg></div><h3>Improve the builders we had</h3><p>Make the builders people used every day better while the merge took shape.</p></div>
+          </div>
+        </div>
+        <div class="plan-arrow" aria-hidden="true">&rarr;</div>
+        <div class="plan-stage">
+          <span class="plan-tag">Long term</span>
+          <div class="card plan-vision"><div class="num"><svg class="icon"><use href="#i-target"/></svg></div><h3>Merge into one builder</h3><p>Bring every form type into one builder and retire the legacy ones, stage by stage.</p></div>
+        </div>
+      </div>
+      <div class="plan-band"><svg class="icon"><use href="#i-users"/></svg><p><b>Throughout, with the other teams.</b> Four other teams owned a builder each, so the plan was made with them, not handed to them.</p></div>
+    </div>
+      <aside class="notes">
+        <p class="say">What I proposed: merging the builders was the long term vision, but we didn’t make anyone wait for it.</p>
+        <ul>
+          <li>Now: tackle the lower hanging features, the ones users ranked highest that didn’t need the merge.</li>
+          <li>Now: improve the builders people already used every day.</li>
+          <li>Long term: one builder for every form type, retiring the legacy ones in stages.</li>
+          <li>Throughout: four other teams owned a builder each, so I worked with them on the plan instead of handing it over.</li>
+        </ul>
+        <p class="next" data-to="The Kano study told me to reorder">&rarr; “Then a study changed the order.”</p>
       </aside>
   </section><!-- 34 : KANO -->
-  <section class="slide" data-section="form" data-anim data-min="1.5" data-sid="form-17">
+  <section class="slide" data-section="form" data-anim data-min="1.25" data-sid="form-17">
     <div class="slide-inner">
       <span class="eyebrow">05 &middot; Roadmap &amp; alignment</span>
       <h2 class="slide-title">The Kano study told me to <span class="hl">reorder the roadmap</span></h2>
@@ -1848,7 +1892,7 @@
         <p class="next" data-to="Merging without breaking">&rarr; “And getting every team aligned on the merge.”</p>
       </aside>
   </section><!-- HCP : MERGING SAFELY -->
-  <section class="slide" data-section="form" data-anim data-min="1.5" data-sid="hcp-merge">
+  <section class="slide" data-section="form" data-anim data-min="1.25" data-sid="hcp-merge">
     <div class="slide-inner">
       <span class="eyebrow">05 &middot; Roadmap &amp; alignment</span>
       <h2 class="slide-title">Merging without breaking <span class="hl">what was connected</span></h2>
