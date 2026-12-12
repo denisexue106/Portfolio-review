@@ -18,22 +18,22 @@
     --bg:#ffffff;
     --bg-raise:#F1F7F9;
     --bg-raise-2:#E7EFFA;
-    --ink:#07326A;
-    --ink-dim:#43546B;
-    --muted:#57677C;
-    --accent:#0A61C9;
-    --accent-2:#064089;
-    --accent-light:#82A8D1;
-    --good:#0A61C9;
-    --line: rgba(7,50,106,0.14);
-    --shadow: rgba(7,50,106,0.10);
-    --accent-rgb:10,97,201;
-    --accent-2-rgb:6,64,137;
-    --good-rgb:10,97,201;
-    --muted-rgb:87,103,124;
-    --ink-rgb:7,50,106;
+    --ink:#111827;
+    --ink-dim:#4B5563;
+    --muted:#5B6472;
+    --accent:#0A72DB;
+    --accent-2:#0860B8;
+    --accent-light:#5CB4FF;
+    --good:#047857;
+    --line: rgba(17,24,39,0.14);
+    --shadow: rgba(17,24,39,0.10);
+    --accent-rgb:10,114,219;
+    --accent-2-rgb:8,96,184;
+    --good-rgb:4,120,87;
+    --muted-rgb:91,100,114;
+    --ink-rgb:17,24,39;
     --raise-rgb:231,239,250;
-    --deep-rgb:7,50,106;
+    --deep-rgb:4,26,61;
     --font-display: "Inter Tight", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
     --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   }
@@ -247,9 +247,9 @@
 
   /* tags */
   .tag{ display:inline-flex; align-items:center; font-size:0.7rem; font-weight:700; letter-spacing:0.06em; text-transform:uppercase; padding:0.2rem 0.6rem; border-radius:999px; }
-  .tag.shipped{ background:#0A61C9; color:#fff; }
-  .tag.progress{ background:#E7EFFA; color:#064089; }
-  .tag.parked{ background:#F1F7F9; color:#57677C; box-shadow:inset 0 0 0 1px #DCE5EE; }
+  .tag.shipped{ background:#047857; color:#fff; }
+  .tag.progress{ background:#E7EFFA; color:#0860B8; }
+  .tag.parked{ background:#F1F7F9; color:#5B6472; box-shadow:inset 0 0 0 1px #DCE5EE; }
 
   /* horizontal bar chart — bar width comes from the inline --v on each row */
   .barlist{ display:flex; flex-direction:column; gap:0.62rem; }
@@ -336,16 +336,16 @@
   /* real screens */
   .screen-frame{
     border-radius:12px; overflow:hidden; background:#fff;
-    box-shadow: 0 0 0 1px rgba(7,50,106,0.12), 0 22px 46px rgba(7,50,106,0.20);
+    box-shadow: 0 0 0 1px rgba(17,24,39,0.12), 0 22px 46px rgba(17,24,39,0.20);
   }
   .screen-chrome{
     display:flex; align-items:center; gap:6px; padding:0.55rem 0.8rem; background:#E6EEF5;
-    border-bottom:1px solid rgba(7,50,106,0.10);
+    border-bottom:1px solid rgba(17,24,39,0.10);
   }
   .screen-chrome .dot{ width:9px; height:9px; border-radius:50%; }
   .screen-chrome .dot.r, .screen-chrome .dot.y, .screen-chrome .dot.g{ background:#C3D0DE; }
   .screen-chrome .url{
-    margin-left:0.6rem; font-size:0.7rem; color:#57677C; background:#fff;
+    margin-left:0.6rem; font-size:0.7rem; color:#5B6472; background:#fff;
     padding:0.25rem 0.7rem; border-radius:6px; flex:1; max-width:320px;
     overflow:hidden; text-overflow:ellipsis; white-space:nowrap;
   }
@@ -372,7 +372,7 @@
     box-shadow: 0 24px 60px var(--shadow);
     border: 1px solid rgba(var(--ink-rgb),0.10);
   }
-  .tag.killed{ background:#F1F7F9; color:#57677C; box-shadow:inset 0 0 0 1px #DCE5EE; }
+  .tag.killed{ background:#F1F7F9; color:#5B6472; box-shadow:inset 0 0 0 1px #DCE5EE; }
 
   /* Any embedded artefact is capped against the viewport height, so a tall image can never
      push the rest of a slide past the fold. The frame shrink-wraps whatever the image
@@ -452,16 +452,16 @@
   /* monitor bezel, for the screens that carry a slide on their own */
   .monitor{ width:fit-content; margin-inline:auto; max-width:100%; }
   .monitor .glass{
-    border-radius:9px; overflow:hidden; background:#07326A;
-    border:0.45rem solid #07326A; border-bottom-width:1.25rem;
+    border-radius:9px; overflow:hidden; background:#041A3D;
+    border:0.45rem solid #041A3D; border-bottom-width:1.25rem;
     box-shadow: 0 26px 60px var(--shadow);
   }
   .monitor .glass img{ display:block; width:auto; height:auto; max-width:100%; max-height:var(--art-max, 44dvh); }
   .monitor .stand{
-    width:2.6rem; height:1.15rem; margin:0 auto; background:#07326A;
+    width:2.6rem; height:1.15rem; margin:0 auto; background:#041A3D;
     clip-path: polygon(16% 0, 84% 0, 100% 100%, 0 100%);
   }
-  .monitor .foot{ width:7rem; height:0.36rem; border-radius:0 0 5px 5px; background:#064089; margin:0 auto; }
+  .monitor .foot{ width:7rem; height:0.36rem; border-radius:0 0 5px 5px; background:#0860B8; margin:0 auto; }
 
   /* data panel — a small label, a ··· affordance, and the figures */
   .panel{
@@ -513,6 +513,41 @@
   .pillar p{ font-size:0.84rem; color:var(--ink-dim); line-height:1.55; }
   .pillar.accent{ background:var(--bg-raise-2); border-color:rgba(var(--accent-rgb),0.32); }
   .pillar.accent .p-chip{ background:var(--accent); }
+  /* Housecall Pro copy: About me as an experience map, pillars stacked at the side */
+  .about-map{ display:grid; grid-template-columns:minmax(0,2fr) minmax(0,1fr); gap:2.2rem; align-items:stretch; }
+  .about-col{ display:flex; flex-direction:column; min-width:0; }
+  .about-h{ font-size:1.05rem; letter-spacing:-0.012em; color:var(--ink); margin:0 0 0.8rem; }
+  .about-col .pillars{ flex:1; }
+  /* a personal aside, so it gets a warm pill instead of another blue card */
+  .funfact{ display:flex; align-items:center; gap:0.7rem; width:100%; margin-top:2.2rem;
+    padding:0.8rem 1.2rem; border-radius:14px; background:#FFF7ED; box-shadow:inset 0 0 0 1px #FED7AA;
+    font-size:0.95rem; color:#7C2D12; }
+  .funfact .icon{ width:0.95rem; height:0.95rem; color:#C2410C; flex:none; }
+  .funfact b{ font-size:0.68rem; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#C2410C; }
+  .xmap{ flex:1; list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:1rem; position:relative; }
+  .xstop{ display:grid; grid-template-columns:1.1rem minmax(0,1fr); align-items:start; column-gap:0.8rem; position:relative; flex:1 1 0; }
+  .xstop.now{ flex:1.25 1 0; }
+  .xstop::before{ content:''; grid-column:1; grid-row:1; justify-self:center; margin-top:0.78rem;
+    width:0.8rem; height:0.8rem; border-radius:50%; background:var(--bg); box-shadow:inset 0 0 0 2px var(--accent); position:relative; z-index:1; }
+  .xstop.now::before{ background:var(--accent); }
+  /* the path between stops is a run of dots, not a rule */
+  .xstop:not(:last-child)::after{ content:''; position:absolute; left:calc(0.55rem - 1px); top:1.75rem; bottom:-1.2rem; width:2px;
+    background-image:radial-gradient(circle, rgba(var(--accent-rgb),0.55) 1px, transparent 1.2px); background-size:2px 6px; background-repeat:repeat-y; }
+  .x-card{ grid-column:2; grid-row:1; padding:0.55rem 0 0.2rem; }
+  .x-card h4{ font-family:var(--font-display); font-size:1.05rem; font-weight:700; letter-spacing:-0.012em; color:var(--ink); margin:0 0 0.2rem; }
+  .x-role{ display:block; font-family:var(--font-body); font-size:0.82rem; font-weight:500; letter-spacing:0; color:var(--muted); margin-top:0.12rem; }
+  .x-card p{ font-size:0.86rem; color:var(--ink-dim); line-height:1.5; margin-top:0.3rem; }
+  .x-stats{ display:flex; flex-wrap:wrap; gap:0.4rem; margin-top:0.55rem; }
+  .x-stats span{ font-size:0.72rem; color:var(--ink-dim); background:var(--bg); border:1px solid var(--line); border-radius:999px; padding:0.18rem 0.6rem; }
+  .x-stats b{ font-family:var(--font-display); color:var(--good); font-weight:700; margin-right:0.15rem; }
+  .about-map .pillars{ grid-template-columns:1fr; gap:0.6rem; }
+  .about-map .pillar{ padding:0.75rem 0.95rem 0.8rem; display:grid; grid-template-columns:auto minmax(0,1fr); column-gap:0.7rem; }
+  .about-map .pillar .p-chip{ grid-row:span 3; width:1.8rem; height:1.8rem; margin:0; }
+  .about-map .pillar h4{ font-size:0.9rem; margin-bottom:0.2rem; }
+  .about-map .pillar p{ font-size:0.76rem; line-height:1.45; }
+  .about-map .pillar .principles{ margin-top:0.35rem; }
+  @media (max-width: 860px){ .about-map{ grid-template-columns:1fr; } }
+
   .pillar.accent .p-chip .icon{ color:#fff; }
   .pillar .principles{
     margin-top:auto; padding-top:0.75rem; font-size:0.76rem; font-weight:600;
@@ -542,9 +577,9 @@
   .statcard .sc-label{ margin-top:0.48rem; font-size:0.79rem; color:var(--ink-dim); line-height:1.42; }
   .statcard .sc-bar{ margin-top:0.85rem; height:0.28rem; border-radius:999px; background:rgba(var(--ink-rgb),0.12); }
   .statcard .sc-bar span{ display:block; height:100%; width:var(--v,100%); border-radius:999px; background:var(--accent-2); }
-  .statcard.hi{ background:var(--bg-raise-2); box-shadow: inset 0 0 0 1px rgba(var(--accent-rgb),0.45), 0 14px 36px var(--shadow); }
-  .statcard.hi .sc-value, .statcard.hi .sc-icon .icon{ color:var(--accent); }
-  .statcard.hi .sc-bar span{ background:var(--accent); }
+  .statcard.hi{ background:#ECFDF5; box-shadow: inset 0 0 0 1px rgba(4,120,87,0.34), 0 14px 36px var(--shadow); }
+  .statcard.hi .sc-value, .statcard.hi .sc-icon .icon{ color:#047857; }
+  .statcard.hi .sc-bar span{ background:#047857; }
   .statcard.hi .sc-label{ color:var(--ink); }
 
   /* fact discs on a shared baseline, one of them promoted */
@@ -610,7 +645,7 @@
   figure.media{ margin:0; }
   .concept{
     display:inline-block; font-size:0.6rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase;
-    color:#064089; background:#E7EFFA; padding:0.1rem 0.42rem; border-radius:4px; margin-right:0.35rem;
+    color:#0860B8; background:#E7EFFA; padding:0.1rem 0.42rem; border-radius:4px; margin-right:0.35rem;
     vertical-align:1px;
   }
   .quote.lesson b{ color:var(--accent-2); }
@@ -626,7 +661,7 @@
   .live-link::after{ content:'\2197'; font-weight:700; }
   .live-link:hover, .live-link:focus-visible{ background:var(--accent-2); }
   .live-link:focus-visible{ outline:2px solid var(--accent); outline-offset:3px; }
-  .slide.dark .live-link{ background:#fff; color:#07326A; }
+  .slide.dark .live-link{ background:#fff; color:#041A3D; }
   .slide.dark .live-link:hover{ background:#E7EFFA; }
   .try-live{ font-weight:600; color:var(--accent); text-decoration:none; white-space:nowrap; margin-left:0.3rem; }
   .try-live::after{ content:' \2197'; }
@@ -650,14 +685,14 @@
   .ba-grid i{ display:block; height:1.55rem; border-radius:5px; background:#fff; position:relative;
        box-shadow: inset 0 0 0 1px var(--line); }
   .ba-grid i::before{ content:''; position:absolute; left:0.35rem; top:0.45rem; width:0.55rem; height:0.55rem;
-       border-radius:50%; background:#0A61C9; }
+       border-radius:50%; background:#0A72DB; }
   .ba-grid i::after{ content:''; position:absolute; left:1.15rem; right:0.4rem; top:0.62rem; height:0.2rem;
        border-radius:2px; background:#C3D0DE; }
   .ba-grid i.old::before{ background:#b8574e; }
   .ba-cap{ font-size:0.8rem; color:var(--ink-dim); line-height:1.45; margin:0; }
   .ba-cap b{ color:var(--ink); }
   .ba-map{ display:grid; grid-template-columns: auto minmax(0,1fr); align-items:center; gap:0 1.6rem; }
-  .ba-hub{ background:#07326A; color:#fff; border-radius:12px; padding:0.9rem 1rem; text-align:center;
+  .ba-hub{ background:#041A3D; color:#fff; border-radius:12px; padding:0.9rem 1rem; text-align:center;
        font-family:var(--font-display); font-weight:700; font-size:0.95rem; line-height:1.2; width:8.2rem; }
   .ba-hub small{ display:block; font-family:var(--font-body); font-weight:500; font-size:0.66rem;
        color:rgba(255,255,255,0.74); margin-top:0.3rem; letter-spacing:0.02em; }
@@ -678,10 +713,10 @@
   .lens-card h4 .icon{ width:1rem; height:1rem; color:var(--accent); flex:none; }
   .lens-card p{ font-size:0.8rem; color:var(--ink-dim); line-height:1.45; }
   .lens-c{ grid-area:c; align-self:center; justify-self:center; aspect-ratio:1; width:100%; max-width:13rem;
-       border-radius:50%; background:#07326A; color:#fff; display:flex; flex-direction:column;
+       border-radius:50%; background:#041A3D; color:#fff; display:flex; flex-direction:column;
        align-items:center; justify-content:center; text-align:center; padding:1.2rem;
        box-shadow: 0 0 0 0.55rem #E7EFFA, 0 0 0 calc(0.55rem + 1px) rgba(var(--accent-rgb),0.35); }
-  .lens-c .k{ font-size:0.58rem; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#82A8D1; }
+  .lens-c .k{ font-size:0.58rem; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#5CB4FF; }
   .lens-c b{ font-family:var(--font-display); font-size:1rem; line-height:1.2; margin:0.35rem 0; }
   .lens-c span{ font-size:0.66rem; color:rgba(255,255,255,0.74); line-height:1.35; }
   .lens > :nth-child(1){ grid-area:a; } .lens > :nth-child(2){ grid-area:b; }
@@ -693,17 +728,17 @@
   .stepper li{ list-style:none; position:relative; padding-top:2.9rem; }
   .stepper li::before{ content:attr(data-n); position:absolute; top:0; left:0; width:2.15rem; height:2.15rem;
        border-radius:50%; display:grid; place-items:center; font-family:var(--font-display); font-weight:700;
-       font-size:0.95rem; background:#0A61C9; color:#fff; z-index:1; }
-  .stepper li::after{ content:''; position:absolute; top:1.03rem; left:2.15rem; right:-0.8rem; height:2px; background:#0A61C9; }
+       font-size:0.95rem; background:#0A72DB; color:#fff; z-index:1; }
+  .stepper li::after{ content:''; position:absolute; top:1.03rem; left:2.15rem; right:-0.8rem; height:2px; background:#0A72DB; }
   .stepper li:last-child::after{ display:none; }
-  .stepper li.open::before{ background:#fff; color:#0A61C9; box-shadow: inset 0 0 0 2px #0A61C9; }
-  .stepper li:nth-last-child(2)::after{ background: linear-gradient(90deg, #0A61C9, rgba(10,97,201,0.25)); }
+  .stepper li.open::before{ background:#fff; color:#0A72DB; box-shadow: inset 0 0 0 2px #0A72DB; }
+  .stepper li:nth-last-child(2)::after{ background: linear-gradient(90deg, #0A72DB, rgba(10,114,219,0.25)); }
   .stepper h4{ font-size:0.9rem; color:var(--ink); margin-bottom:0.3rem; line-height:1.25; }
   .stepper p{ font-size:0.78rem; color:var(--ink-dim); line-height:1.45; }
   .stepper-key{ display:flex; gap:1.4rem; margin-top:1.1rem; font-size:0.74rem; color:var(--muted); }
   .stepper-key span::before{ content:''; display:inline-block; width:0.7rem; height:0.7rem; border-radius:50%;
-       background:#0A61C9; margin-right:0.45rem; vertical-align:-1px; }
-  .stepper-key span.o::before{ background:#fff; box-shadow: inset 0 0 0 2px #0A61C9; }
+       background:#0A72DB; margin-right:0.45rem; vertical-align:-1px; }
+  .stepper-key span.o::before{ background:#fff; box-shadow: inset 0 0 0 2px #0A72DB; }
   @media (max-width: 900px){ .stepper{ grid-template-columns: repeat(3, minmax(0,1fr)); row-gap:1.4rem; }
        .stepper li:nth-child(3)::after{ display:none; } }
 
@@ -762,7 +797,7 @@
   body.on-dark .contact-chrome,
   body.on-dark .progress-counter{ color:rgba(255,255,255,0.55); }
   body.on-dark .contact-chrome a{ color:rgba(255,255,255,0.55); }
-  body.on-dark .contact-chrome a:hover{ color:#fff; border-bottom-color:#82A8D1; }
+  body.on-dark .contact-chrome a:hover{ color:#fff; border-bottom-color:#5CB4FF; }
   body.on-dark .progress-counter b{ color:rgba(255,255,255,0.8); }
   body.on-dark .hide-slide-btn,
   body.on-dark .nav-arrows button{
@@ -771,7 +806,7 @@
   body.on-dark .hide-slide-btn:hover,
   body.on-dark .nav-arrows button:not(:disabled):hover{ background:rgba(255,255,255,0.16); color:#fff; }
   body.on-dark .nav-dots button{ background:rgba(255,255,255,0.28); }
-  body.on-dark .nav-dots button.active{ background:#82A8D1; }
+  body.on-dark .nav-dots button.active{ background:#5CB4FF; }
 
   /* contact stays on screen — a reviewer shouldn't have to find the last slide */
   .contact-chrome{
@@ -788,20 +823,20 @@
     --ink:#ffffff;
     --ink-dim:rgba(255,255,255,0.74);
     --muted:rgba(255,255,255,0.62);
-    --accent:#82A8D1;
-    --accent-2:#82A8D1;
+    --accent:#5CB4FF;
+    --accent-2:#5CB4FF;
     --line:rgba(255,255,255,0.16);
     /* panels and tints have to invert too, or a .quote keeps its light fill and ends up
        white-on-near-white; same reason --good is lifted for a dark ground. */
-    --bg-raise:#064089;
-    --bg-raise-2:#064089;
-    --good:#82A8D1;
+    --bg-raise:#0A2A57;
+    --bg-raise-2:#0A2A57;
+    --good:#6EE7B7;
     --shadow:rgba(0,0,0,0.35);
     --ink-rgb:255,255,255;
-    --accent-rgb:130,168,209;
-    --accent-2-rgb:130,168,209;
+    --accent-rgb:92,180,255;
+    --accent-2-rgb:92,180,255;
     --muted-rgb:255,255,255;
-    background:#07326A;
+    background:#041A3D;
     color:var(--ink);
   }
   /* The site dropped its glow for faint mountain ridges behind the hero. The title slide
@@ -828,7 +863,7 @@
     position:fixed; top:0; left:0; height:2px; width:0;
     background:var(--accent); z-index:200; transition:width 0.25s var(--ease, cubic-bezier(.25,.46,.45,.94));
   }
-  body.on-dark .scroll-progress{ background:#82A8D1; }
+  body.on-dark .scroll-progress{ background:#5CB4FF; }
 
   /* A 65-slide rail at a fixed gap is taller than the viewport, so buildDeck() sets the
      gap from the live slide count and keeps the whole rail inside 70dvh. */
@@ -940,12 +975,12 @@
      --accent-light. Same rule the site follows. */
   body.on-dark .mode-switch{ background:rgba(255,255,255,0.08); border-color:rgba(255,255,255,0.18); }
   body.on-dark .mode-switch button{ color:rgba(255,255,255,0.62); }
-  body.on-dark .mode-switch button[aria-pressed="true"]{ background:#82A8D1; color:#07326A; }
+  body.on-dark .mode-switch button[aria-pressed="true"]{ background:#5CB4FF; color:#041A3D; }
   /* In Edit the switch overlays the always-light index panel, not the slide, so the
      dark-ground treatment would put white text on white. */
-  body.mode-edit.on-dark .mode-switch{ background:#F1F7F9; border-color:rgba(7,50,106,0.14); }
-  body.mode-edit.on-dark .mode-switch button{ color:#57677C; }
-  body.mode-edit.on-dark .mode-switch button[aria-pressed="true"]{ background:#0A61C9; color:#fff; }
+  body.mode-edit.on-dark .mode-switch{ background:#F1F7F9; border-color:rgba(17,24,39,0.14); }
+  body.mode-edit.on-dark .mode-switch button{ color:#5B6472; }
+  body.mode-edit.on-dark .mode-switch button[aria-pressed="true"]{ background:#0A72DB; color:#fff; }
 
   /* Edit's slide tools, top right: open the speaker notes, and hide/show the slide you're on */
   .edit-tools{
@@ -964,12 +999,12 @@
   .hide-slide-btn .icon, .notes-btn .icon{ width:14px; height:14px; flex:none; }
   /* the notes button is the one to find, so it's filled */
   .notes-btn{ background:var(--accent); border-color:var(--accent); color:#fff; }
-  .notes-btn:hover{ background:#064089; border-color:#064089; }
+  .notes-btn:hover{ background:#0860B8; border-color:#0860B8; }
   .notes-btn kbd{ font-family:inherit; font-size:10px; line-height:1.3; padding:0 4px; border-radius:4px;
     border:1px solid rgba(255,255,255,0.55); color:rgba(255,255,255,0.9); }
-  body.on-dark .notes-btn{ background:#82A8D1; border-color:#82A8D1; color:#07326A; }
+  body.on-dark .notes-btn{ background:#5CB4FF; border-color:#5CB4FF; color:#041A3D; }
   body.on-dark .notes-btn:hover{ background:#A9C3E0; border-color:#A9C3E0; }
-  body.on-dark .notes-btn kbd{ border-color:rgba(7,50,106,0.45); color:#07326A; }
+  body.on-dark .notes-btn kbd{ border-color:rgba(17,24,39,0.45); color:#041A3D; }
   .hide-slide-btn.is-off{ border-color:#c81e1e; color:#c81e1e; }
   body.on-dark .hide-slide-btn.is-off{ border-color:#ff8a8a; color:#ff8a8a; }
 
@@ -997,9 +1032,9 @@
   /* the panel is always light, so its own text keeps the light-ground tokens
      even while a dark slide has body.on-dark set */
   .editor, body.on-dark .editor{
-    --ink:#07326A; --ink-dim:#43546B; --muted:#57677C;
-    --accent:#0A61C9; --bg:#ffffff; --bg-raise:#F1F7F9; --bg-raise-2:#E7EFFA;
-    --line:rgba(7,50,106,0.14);
+    --ink:#111827; --ink-dim:#4B5563; --muted:#5B6472;
+    --accent:#0A72DB; --bg:#ffffff; --bg-raise:#F1F7F9; --bg-raise-2:#E7EFFA;
+    --line:rgba(17,24,39,0.14);
     color:var(--ink);
   }
   .editor-head{ padding:50px 15px 12px; border-bottom:1px solid var(--line); flex:none; }
@@ -1056,17 +1091,17 @@
   body.mode-edit .slide.is-skipped::after{
     content:'NOT IN THIS PLAN'; position:absolute; inset:0; margin:auto; width:max-content; height:max-content;
     font-family:var(--font-display); font-weight:800; font-size:clamp(2rem,5.5vw,4.2rem);
-    letter-spacing:-0.03em; color:rgba(7,50,106,0.10); pointer-events:none; z-index:3; transform:rotate(-12deg);
+    letter-spacing:-0.03em; color:rgba(17,24,39,0.10); pointer-events:none; z-index:3; transform:rotate(-12deg);
   }
   body.on-dark.mode-edit .slide.is-skipped::after{ color:rgba(255,255,255,0.12); }
   .plan-tag{
     display:inline-block; width:max-content; font-size:0.6rem; font-weight:700; letter-spacing:0.12em;
-    text-transform:uppercase; color:#064089; background:#E7EFFA; padding:0.16rem 0.55rem; border-radius:999px;
+    text-transform:uppercase; color:#0860B8; background:#E7EFFA; padding:0.16rem 0.55rem; border-radius:999px;
     margin:0.1rem 0 0.55rem;
   }
   .card.is-deep{ background:var(--bg-raise-2); box-shadow: inset 0 0 0 1.5px rgba(var(--accent-rgb),0.55); }
-  .card.is-deep .plan-tag{ background:#0A61C9; color:#fff; }
-  .card.is-reserve .plan-tag{ background:#fff; color:#57677C; box-shadow: inset 0 0 0 1px #DCE5EE; }
+  .card.is-deep .plan-tag{ background:#0A72DB; color:#fff; }
+  .card.is-reserve .plan-tag{ background:#fff; color:#5B6472; box-shadow: inset 0 0 0 1px #DCE5EE; }
   @media (max-width: 860px){
     .editor{ width:100%; }
     body.mode-edit .deck{ margin-left:0; width:100%; }
@@ -1084,12 +1119,12 @@
   /* A number that's still owed stays off screen until it's real. The notes say what's missing. */
   .needs-data{ display:none !important; }
   .ed-fit{ display:block; margin-top:4px; font-weight:600; }
-  .ed-fit.ok{ color:#0A61C9; }
+  .ed-fit.ok{ color:#0A72DB; }
   .ed-fit.short, .ed-fit.over{ color:#B45309; }
   .deck-toast{
     position:fixed; left:50%; bottom:1.4rem; transform:translateX(-50%); z-index:60; max-width:min(90vw,34rem);
-    background:#07326A; color:#fff; font-size:0.8rem; line-height:1.45; padding:0.65rem 1rem; border-radius:10px;
-    box-shadow:0 8px 24px rgba(7,50,106,0.25);
+    background:#041A3D; color:#fff; font-size:0.8rem; line-height:1.45; padding:0.65rem 1rem; border-radius:10px;
+    box-shadow:0 8px 24px rgba(17,24,39,0.25);
   }
   /* "What I'd bring": where each habit started, where it carried, what stands on it now */
   .carry{ display:flex; flex-wrap:wrap; align-items:center; gap:0.35rem 0.45rem; margin-top:0.5rem; }
@@ -1117,10 +1152,10 @@
   .range .rtile .icon{ width:1.15rem; height:1.15rem; color:var(--accent); }
   .range .rtile h4{ font-family:var(--font-display); font-size:0.95rem; font-weight:700; color:var(--ink); margin:0.5rem 0 0.3rem; }
   .range .rtile p{ font-size:0.78rem; line-height:1.45; color:var(--ink-dim); margin:0; }
-  .range .rtile.hi{ background:#07326A; box-shadow:none; }
+  .range .rtile.hi{ background:#041A3D; box-shadow:none; }
   .range .rtile.hi h4{ color:#fff; }
   .range .rtile.hi p{ color:rgba(255,255,255,0.78); }
-  .range .rtile.hi .icon{ color:#82A8D1; }
+  .range .rtile.hi .icon{ color:#5CB4FF; }
   @media (max-width:1180px){ .range{ grid-template-columns:repeat(2, minmax(0,1fr)); } }
 </style>
 
@@ -1194,12 +1229,11 @@
 
   <!-- 1 : TITLE -->
   <section class="slide dark" data-section="intro" data-anim data-min="0.5" data-sid="intro-1">
-    <svg class="ridge" aria-hidden="true" focusable="false" viewBox="0 0 2880 720" preserveAspectRatio="xMidYMax slice"><path d="M0 206C7 206 27 207 40 206C53 205 67 203 80 201C93 198 107 195 120 192C133 190 147 188 160 188C173 189 187 190 200 194C213 197 227 203 240 208C253 213 267 219 280 223C293 227 307 231 320 232C333 234 347 233 360 231C373 229 387 224 400 220C413 216 427 211 440 208C453 205 467 202 480 203C493 203 507 206 520 211C533 216 547 223 560 230C573 238 587 247 600 255C613 264 627 273 640 281C653 290 667 299 680 308C693 317 707 326 720 334C733 343 747 351 760 358C773 365 787 372 800 377C813 382 827 387 840 390C853 393 867 395 880 397C893 398 907 399 920 399C933 399 947 399 960 398C973 397 987 395 1000 393C1013 390 1027 387 1040 384C1053 381 1067 378 1080 375C1093 372 1107 370 1120 369C1133 367 1147 366 1160 365C1173 365 1187 364 1200 363C1213 363 1227 362 1240 361C1253 360 1267 358 1280 357C1293 355 1307 353 1320 352C1333 350 1347 348 1360 347C1373 346 1387 345 1400 343C1413 342 1427 341 1440 338C1453 336 1467 334 1480 330C1493 326 1507 321 1520 314C1533 308 1547 300 1560 292C1573 283 1587 273 1600 265C1613 257 1627 248 1640 243C1653 237 1667 234 1680 233C1693 232 1707 234 1720 237C1733 239 1747 244 1760 248C1773 252 1787 257 1800 260C1813 264 1827 266 1840 268C1853 269 1867 269 1880 268C1893 268 1907 267 1920 267C1933 266 1947 266 1960 268C1973 269 1987 272 2000 276C2013 280 2027 285 2040 289C2053 294 2067 299 2080 301C2093 304 2107 306 2120 307C2133 307 2147 306 2160 304C2173 301 2187 297 2200 291C2213 286 2227 278 2240 270C2253 263 2267 254 2280 247C2293 241 2307 234 2320 229C2333 224 2347 221 2360 217C2373 213 2387 210 2400 206C2413 201 2427 196 2440 190C2453 184 2467 177 2480 170C2493 163 2507 155 2520 150C2533 145 2547 140 2560 140C2573 140 2587 142 2600 148C2613 153 2627 163 2640 172C2653 181 2667 193 2680 203C2693 212 2707 222 2720 229C2733 236 2747 242 2760 245C2773 249 2787 250 2800 251C2813 252 2827 251 2840 252C2853 252 2873 254 2880 255L2880 720L0 720Z" fill="#82A8D1" fill-opacity=".07"/><path d="M0 206C7 206 27 207 40 206C53 205 67 203 80 201C93 198 107 195 120 192C133 190 147 188 160 188C173 189 187 190 200 194C213 197 227 203 240 208C253 213 267 219 280 223C293 227 307 231 320 232C333 234 347 233 360 231C373 229 387 224 400 220C413 216 427 211 440 208C453 205 467 202 480 203C493 203 507 206 520 211C533 216 547 223 560 230C573 238 587 247 600 255C613 264 627 273 640 281C653 290 667 299 680 308C693 317 707 326 720 334C733 343 747 351 760 358C773 365 787 372 800 377C813 382 827 387 840 390C853 393 867 395 880 397C893 398 907 399 920 399C933 399 947 399 960 398C973 397 987 395 1000 393C1013 390 1027 387 1040 384C1053 381 1067 378 1080 375C1093 372 1107 370 1120 369C1133 367 1147 366 1160 365C1173 365 1187 364 1200 363C1213 363 1227 362 1240 361C1253 360 1267 358 1280 357C1293 355 1307 353 1320 352C1333 350 1347 348 1360 347C1373 346 1387 345 1400 343C1413 342 1427 341 1440 338C1453 336 1467 334 1480 330C1493 326 1507 321 1520 314C1533 308 1547 300 1560 292C1573 283 1587 273 1600 265C1613 257 1627 248 1640 243C1653 237 1667 234 1680 233C1693 232 1707 234 1720 237C1733 239 1747 244 1760 248C1773 252 1787 257 1800 260C1813 264 1827 266 1840 268C1853 269 1867 269 1880 268C1893 268 1907 267 1920 267C1933 266 1947 266 1960 268C1973 269 1987 272 2000 276C2013 280 2027 285 2040 289C2053 294 2067 299 2080 301C2093 304 2107 306 2120 307C2133 307 2147 306 2160 304C2173 301 2187 297 2200 291C2213 286 2227 278 2240 270C2253 263 2267 254 2280 247C2293 241 2307 234 2320 229C2333 224 2347 221 2360 217C2373 213 2387 210 2400 206C2413 201 2427 196 2440 190C2453 184 2467 177 2480 170C2493 163 2507 155 2520 150C2533 145 2547 140 2560 140C2573 140 2587 142 2600 148C2613 153 2627 163 2640 172C2653 181 2667 193 2680 203C2693 212 2707 222 2720 229C2733 236 2747 242 2760 245C2773 249 2787 250 2800 251C2813 252 2827 251 2840 252C2853 252 2873 254 2880 255" fill="none" stroke="#82A8D1" stroke-opacity=".3" stroke-width="1.25" vector-effect="non-scaling-stroke"/><path d="M0 310C7 310 27 309 40 309C53 309 67 308 80 310C93 311 107 314 120 318C133 322 147 328 160 334C173 339 187 346 200 350C213 354 227 357 240 359C253 361 267 361 280 360C293 359 307 358 320 355C333 351 347 346 360 341C373 336 387 329 400 324C413 319 427 314 440 310C453 305 467 302 480 298C493 295 507 291 520 287C533 283 547 277 560 276C573 274 587 276 600 281C613 285 627 296 640 304C653 313 667 322 680 331C693 341 707 351 720 363C733 375 747 390 760 402C773 414 787 426 800 434C813 442 827 448 840 452C853 456 867 457 880 459C893 460 907 460 920 460C933 460 947 460 960 460C973 460 987 461 1000 462C1013 463 1027 465 1040 467C1053 468 1067 470 1080 471C1093 472 1107 473 1120 473C1133 473 1147 473 1160 473C1173 473 1187 473 1200 473C1213 473 1227 474 1240 474C1253 475 1267 476 1280 477C1293 478 1307 479 1320 478C1333 478 1347 478 1360 476C1373 474 1387 471 1400 465C1413 460 1427 452 1440 443C1453 433 1467 420 1480 407C1493 393 1507 376 1520 362C1533 348 1547 334 1560 322C1573 311 1587 301 1600 293C1613 285 1627 278 1640 274C1653 270 1667 269 1680 269C1693 269 1707 270 1720 272C1733 274 1747 277 1760 281C1773 285 1787 289 1800 294C1813 299 1827 305 1840 311C1853 316 1867 323 1880 328C1893 333 1907 338 1920 340C1933 342 1947 343 1960 342C1973 342 1987 339 2000 337C2013 335 2027 331 2040 330C2053 329 2067 330 2080 331C2093 332 2107 334 2120 335C2133 336 2147 336 2160 337C2173 338 2187 340 2200 340C2213 341 2227 342 2240 341C2253 340 2267 339 2280 337C2293 335 2307 331 2320 329C2333 327 2347 324 2360 322C2373 320 2387 319 2400 318C2413 316 2427 316 2440 314C2453 311 2467 309 2480 305C2493 300 2507 294 2520 288C2533 281 2547 272 2560 264C2573 257 2587 248 2600 243C2613 239 2627 235 2640 235C2653 236 2667 241 2680 246C2693 252 2707 261 2720 269C2733 276 2747 285 2760 291C2773 298 2787 304 2800 309C2813 314 2827 317 2840 320C2853 323 2873 326 2880 327" fill="none" stroke="#82A8D1" stroke-opacity=".14" stroke-width="1.25" vector-effect="non-scaling-stroke"/><path d="M0 381C7 382 27 385 40 387C53 389 67 390 80 391C93 391 107 391 120 390C133 389 147 386 160 385C173 384 187 383 200 384C213 384 227 387 240 388C253 389 267 389 280 388C293 387 307 386 320 383C333 381 347 376 360 372C373 367 387 362 400 357C413 351 427 346 440 341C453 336 467 331 480 327C493 323 507 319 520 317C533 314 547 310 560 312C573 314 587 321 600 329C613 338 627 350 640 363C653 375 667 390 680 404C693 417 707 432 720 444C733 456 747 468 760 478C773 488 787 496 800 504C813 511 827 517 840 522C853 527 867 530 880 533C893 536 907 537 920 538C933 539 947 540 960 539C973 539 987 538 1000 537C1013 535 1027 533 1040 530C1053 528 1067 525 1080 524C1093 522 1107 520 1120 519C1133 519 1147 519 1160 519C1173 519 1187 519 1200 520C1213 520 1227 520 1240 520C1253 520 1267 520 1280 519C1293 519 1307 518 1320 516C1333 515 1347 513 1360 511C1373 508 1387 505 1400 501C1413 497 1427 492 1440 486C1453 480 1467 474 1480 466C1493 457 1507 448 1520 437C1533 426 1547 412 1560 399C1573 386 1587 371 1600 360C1613 348 1627 338 1640 331C1653 325 1667 322 1680 322C1693 322 1707 325 1720 330C1733 334 1747 342 1760 348C1773 355 1787 362 1800 368C1813 374 1827 380 1840 384C1853 388 1867 391 1880 393C1893 395 1907 397 1920 398C1933 400 1947 401 1960 402C1973 403 1987 405 2000 406C2013 407 2027 409 2040 409C2053 410 2067 410 2080 410C2093 410 2107 410 2120 408C2133 405 2147 402 2160 397C2173 393 2187 386 2200 382C2213 377 2227 374 2240 371C2253 369 2267 367 2280 365C2293 363 2307 360 2320 358C2333 356 2347 354 2360 353C2373 352 2387 352 2400 352C2413 351 2427 351 2440 349C2453 348 2467 345 2480 343C2493 341 2507 338 2520 337C2533 336 2547 336 2560 337C2573 339 2587 342 2600 345C2613 348 2627 352 2640 355C2653 358 2667 360 2680 361C2693 362 2707 362 2720 361C2733 360 2747 357 2760 355C2773 354 2787 352 2800 352C2813 352 2827 353 2840 355C2853 357 2873 362 2880 364L2880 720L0 720Z" fill="#749DC8" fill-opacity=".08"/><path d="M0 381C7 382 27 385 40 387C53 389 67 390 80 391C93 391 107 391 120 390C133 389 147 386 160 385C173 384 187 383 200 384C213 384 227 387 240 388C253 389 267 389 280 388C293 387 307 386 320 383C333 381 347 376 360 372C373 367 387 362 400 357C413 351 427 346 440 341C453 336 467 331 480 327C493 323 507 319 520 317C533 314 547 310 560 312C573 314 587 321 600 329C613 338 627 350 640 363C653 375 667 390 680 404C693 417 707 432 720 444C733 456 747 468 760 478C773 488 787 496 800 504C813 511 827 517 840 522C853 527 867 530 880 533C893 536 907 537 920 538C933 539 947 540 960 539C973 539 987 538 1000 537C1013 535 1027 533 1040 530C1053 528 1067 525 1080 524C1093 522 1107 520 1120 519C1133 519 1147 519 1160 519C1173 519 1187 519 1200 520C1213 520 1227 520 1240 520C1253 520 1267 520 1280 519C1293 519 1307 518 1320 516C1333 515 1347 513 1360 511C1373 508 1387 505 1400 501C1413 497 1427 492 1440 486C1453 480 1467 474 1480 466C1493 457 1507 448 1520 437C1533 426 1547 412 1560 399C1573 386 1587 371 1600 360C1613 348 1627 338 1640 331C1653 325 1667 322 1680 322C1693 322 1707 325 1720 330C1733 334 1747 342 1760 348C1773 355 1787 362 1800 368C1813 374 1827 380 1840 384C1853 388 1867 391 1880 393C1893 395 1907 397 1920 398C1933 400 1947 401 1960 402C1973 403 1987 405 2000 406C2013 407 2027 409 2040 409C2053 410 2067 410 2080 410C2093 410 2107 410 2120 408C2133 405 2147 402 2160 397C2173 393 2187 386 2200 382C2213 377 2227 374 2240 371C2253 369 2267 367 2280 365C2293 363 2307 360 2320 358C2333 356 2347 354 2360 353C2373 352 2387 352 2400 352C2413 351 2427 351 2440 349C2453 348 2467 345 2480 343C2493 341 2507 338 2520 337C2533 336 2547 336 2560 337C2573 339 2587 342 2600 345C2613 348 2627 352 2640 355C2653 358 2667 360 2680 361C2693 362 2707 362 2720 361C2733 360 2747 357 2760 355C2773 354 2787 352 2800 352C2813 352 2827 353 2840 355C2853 357 2873 362 2880 364" fill="none" stroke="#82A8D1" stroke-opacity=".18" stroke-width="1.25" vector-effect="non-scaling-stroke"/><path d="M0 486C7 485 27 483 40 482C53 480 67 479 80 479C93 478 107 478 120 478C133 478 147 478 160 479C173 479 187 480 200 481C213 482 227 482 240 483C253 483 267 483 280 483C293 483 307 483 320 483C333 483 347 482 360 482C373 483 387 483 400 484C413 484 427 486 440 488C453 490 467 493 480 496C493 499 507 503 520 507C533 511 547 516 560 520C573 525 587 529 600 534C613 539 627 543 640 548C653 554 667 559 680 564C693 569 707 575 720 579C733 584 747 588 760 592C773 595 787 597 800 598C813 600 827 600 840 600C853 600 867 600 880 600C893 599 907 599 920 598C933 597 947 596 960 595C973 594 987 593 1000 591C1013 589 1027 587 1040 585C1053 582 1067 579 1080 577C1093 575 1107 572 1120 570C1133 568 1147 566 1160 565C1173 564 1187 564 1200 564C1213 563 1227 563 1240 563C1253 563 1267 563 1280 563C1293 563 1307 562 1320 562C1333 562 1347 562 1360 562C1373 561 1387 561 1400 560C1413 559 1427 559 1440 556C1453 554 1467 551 1480 546C1493 542 1507 536 1520 530C1533 524 1547 517 1560 511C1573 505 1587 498 1600 494C1613 489 1627 486 1640 484C1653 482 1667 482 1680 482C1693 482 1707 484 1720 486C1733 487 1747 490 1760 492C1773 494 1787 497 1800 499C1813 501 1827 503 1840 505C1853 507 1867 508 1880 510C1893 511 1907 512 1920 513C1933 515 1947 516 1960 517C1973 519 1987 520 2000 522C2013 524 2027 526 2040 528C2053 531 2067 533 2080 535C2093 537 2107 539 2120 541C2133 542 2147 544 2160 544C2173 545 2187 545 2200 545C2213 545 2227 545 2240 543C2253 542 2267 540 2280 538C2293 535 2307 532 2320 528C2333 525 2347 520 2360 516C2373 512 2387 508 2400 504C2413 500 2427 496 2440 493C2453 490 2467 488 2480 486C2493 484 2507 483 2520 482C2533 480 2547 480 2560 479C2573 478 2587 478 2600 477C2613 476 2627 476 2640 475C2653 474 2667 473 2680 472C2693 472 2707 471 2720 470C2733 470 2747 470 2760 470C2773 470 2787 471 2800 472C2813 474 2827 476 2840 478C2853 480 2873 484 2880 485L2880 720L0 720Z" fill="#0A61C9" fill-opacity=".22"/><path d="M0 486C7 485 27 483 40 482C53 480 67 479 80 479C93 478 107 478 120 478C133 478 147 478 160 479C173 479 187 480 200 481C213 482 227 482 240 483C253 483 267 483 280 483C293 483 307 483 320 483C333 483 347 482 360 482C373 483 387 483 400 484C413 484 427 486 440 488C453 490 467 493 480 496C493 499 507 503 520 507C533 511 547 516 560 520C573 525 587 529 600 534C613 539 627 543 640 548C653 554 667 559 680 564C693 569 707 575 720 579C733 584 747 588 760 592C773 595 787 597 800 598C813 600 827 600 840 600C853 600 867 600 880 600C893 599 907 599 920 598C933 597 947 596 960 595C973 594 987 593 1000 591C1013 589 1027 587 1040 585C1053 582 1067 579 1080 577C1093 575 1107 572 1120 570C1133 568 1147 566 1160 565C1173 564 1187 564 1200 564C1213 563 1227 563 1240 563C1253 563 1267 563 1280 563C1293 563 1307 562 1320 562C1333 562 1347 562 1360 562C1373 561 1387 561 1400 560C1413 559 1427 559 1440 556C1453 554 1467 551 1480 546C1493 542 1507 536 1520 530C1533 524 1547 517 1560 511C1573 505 1587 498 1600 494C1613 489 1627 486 1640 484C1653 482 1667 482 1680 482C1693 482 1707 484 1720 486C1733 487 1747 490 1760 492C1773 494 1787 497 1800 499C1813 501 1827 503 1840 505C1853 507 1867 508 1880 510C1893 511 1907 512 1920 513C1933 515 1947 516 1960 517C1973 519 1987 520 2000 522C2013 524 2027 526 2040 528C2053 531 2067 533 2080 535C2093 537 2107 539 2120 541C2133 542 2147 544 2160 544C2173 545 2187 545 2200 545C2213 545 2227 545 2240 543C2253 542 2267 540 2280 538C2293 535 2307 532 2320 528C2333 525 2347 520 2360 516C2373 512 2387 508 2400 504C2413 500 2427 496 2440 493C2453 490 2467 488 2480 486C2493 484 2507 483 2520 482C2533 480 2547 480 2560 479C2573 478 2587 478 2600 477C2613 476 2627 476 2640 475C2653 474 2667 473 2680 472C2693 472 2707 471 2720 470C2733 470 2747 470 2760 470C2773 470 2787 471 2800 472C2813 474 2827 476 2840 478C2853 480 2873 484 2880 485" fill="none" stroke="#82A8D1" stroke-opacity=".1" stroke-width="1.25" vector-effect="non-scaling-stroke"/></svg>
+    <svg class="ridge" aria-hidden="true" focusable="false" viewBox="0 0 2880 720" preserveAspectRatio="xMidYMax slice"><path d="M0 206C7 206 27 207 40 206C53 205 67 203 80 201C93 198 107 195 120 192C133 190 147 188 160 188C173 189 187 190 200 194C213 197 227 203 240 208C253 213 267 219 280 223C293 227 307 231 320 232C333 234 347 233 360 231C373 229 387 224 400 220C413 216 427 211 440 208C453 205 467 202 480 203C493 203 507 206 520 211C533 216 547 223 560 230C573 238 587 247 600 255C613 264 627 273 640 281C653 290 667 299 680 308C693 317 707 326 720 334C733 343 747 351 760 358C773 365 787 372 800 377C813 382 827 387 840 390C853 393 867 395 880 397C893 398 907 399 920 399C933 399 947 399 960 398C973 397 987 395 1000 393C1013 390 1027 387 1040 384C1053 381 1067 378 1080 375C1093 372 1107 370 1120 369C1133 367 1147 366 1160 365C1173 365 1187 364 1200 363C1213 363 1227 362 1240 361C1253 360 1267 358 1280 357C1293 355 1307 353 1320 352C1333 350 1347 348 1360 347C1373 346 1387 345 1400 343C1413 342 1427 341 1440 338C1453 336 1467 334 1480 330C1493 326 1507 321 1520 314C1533 308 1547 300 1560 292C1573 283 1587 273 1600 265C1613 257 1627 248 1640 243C1653 237 1667 234 1680 233C1693 232 1707 234 1720 237C1733 239 1747 244 1760 248C1773 252 1787 257 1800 260C1813 264 1827 266 1840 268C1853 269 1867 269 1880 268C1893 268 1907 267 1920 267C1933 266 1947 266 1960 268C1973 269 1987 272 2000 276C2013 280 2027 285 2040 289C2053 294 2067 299 2080 301C2093 304 2107 306 2120 307C2133 307 2147 306 2160 304C2173 301 2187 297 2200 291C2213 286 2227 278 2240 270C2253 263 2267 254 2280 247C2293 241 2307 234 2320 229C2333 224 2347 221 2360 217C2373 213 2387 210 2400 206C2413 201 2427 196 2440 190C2453 184 2467 177 2480 170C2493 163 2507 155 2520 150C2533 145 2547 140 2560 140C2573 140 2587 142 2600 148C2613 153 2627 163 2640 172C2653 181 2667 193 2680 203C2693 212 2707 222 2720 229C2733 236 2747 242 2760 245C2773 249 2787 250 2800 251C2813 252 2827 251 2840 252C2853 252 2873 254 2880 255L2880 720L0 720Z" fill="#5CB4FF" fill-opacity=".07"/><path d="M0 206C7 206 27 207 40 206C53 205 67 203 80 201C93 198 107 195 120 192C133 190 147 188 160 188C173 189 187 190 200 194C213 197 227 203 240 208C253 213 267 219 280 223C293 227 307 231 320 232C333 234 347 233 360 231C373 229 387 224 400 220C413 216 427 211 440 208C453 205 467 202 480 203C493 203 507 206 520 211C533 216 547 223 560 230C573 238 587 247 600 255C613 264 627 273 640 281C653 290 667 299 680 308C693 317 707 326 720 334C733 343 747 351 760 358C773 365 787 372 800 377C813 382 827 387 840 390C853 393 867 395 880 397C893 398 907 399 920 399C933 399 947 399 960 398C973 397 987 395 1000 393C1013 390 1027 387 1040 384C1053 381 1067 378 1080 375C1093 372 1107 370 1120 369C1133 367 1147 366 1160 365C1173 365 1187 364 1200 363C1213 363 1227 362 1240 361C1253 360 1267 358 1280 357C1293 355 1307 353 1320 352C1333 350 1347 348 1360 347C1373 346 1387 345 1400 343C1413 342 1427 341 1440 338C1453 336 1467 334 1480 330C1493 326 1507 321 1520 314C1533 308 1547 300 1560 292C1573 283 1587 273 1600 265C1613 257 1627 248 1640 243C1653 237 1667 234 1680 233C1693 232 1707 234 1720 237C1733 239 1747 244 1760 248C1773 252 1787 257 1800 260C1813 264 1827 266 1840 268C1853 269 1867 269 1880 268C1893 268 1907 267 1920 267C1933 266 1947 266 1960 268C1973 269 1987 272 2000 276C2013 280 2027 285 2040 289C2053 294 2067 299 2080 301C2093 304 2107 306 2120 307C2133 307 2147 306 2160 304C2173 301 2187 297 2200 291C2213 286 2227 278 2240 270C2253 263 2267 254 2280 247C2293 241 2307 234 2320 229C2333 224 2347 221 2360 217C2373 213 2387 210 2400 206C2413 201 2427 196 2440 190C2453 184 2467 177 2480 170C2493 163 2507 155 2520 150C2533 145 2547 140 2560 140C2573 140 2587 142 2600 148C2613 153 2627 163 2640 172C2653 181 2667 193 2680 203C2693 212 2707 222 2720 229C2733 236 2747 242 2760 245C2773 249 2787 250 2800 251C2813 252 2827 251 2840 252C2853 252 2873 254 2880 255" fill="none" stroke="#5CB4FF" stroke-opacity=".3" stroke-width="1.25" vector-effect="non-scaling-stroke"/><path d="M0 310C7 310 27 309 40 309C53 309 67 308 80 310C93 311 107 314 120 318C133 322 147 328 160 334C173 339 187 346 200 350C213 354 227 357 240 359C253 361 267 361 280 360C293 359 307 358 320 355C333 351 347 346 360 341C373 336 387 329 400 324C413 319 427 314 440 310C453 305 467 302 480 298C493 295 507 291 520 287C533 283 547 277 560 276C573 274 587 276 600 281C613 285 627 296 640 304C653 313 667 322 680 331C693 341 707 351 720 363C733 375 747 390 760 402C773 414 787 426 800 434C813 442 827 448 840 452C853 456 867 457 880 459C893 460 907 460 920 460C933 460 947 460 960 460C973 460 987 461 1000 462C1013 463 1027 465 1040 467C1053 468 1067 470 1080 471C1093 472 1107 473 1120 473C1133 473 1147 473 1160 473C1173 473 1187 473 1200 473C1213 473 1227 474 1240 474C1253 475 1267 476 1280 477C1293 478 1307 479 1320 478C1333 478 1347 478 1360 476C1373 474 1387 471 1400 465C1413 460 1427 452 1440 443C1453 433 1467 420 1480 407C1493 393 1507 376 1520 362C1533 348 1547 334 1560 322C1573 311 1587 301 1600 293C1613 285 1627 278 1640 274C1653 270 1667 269 1680 269C1693 269 1707 270 1720 272C1733 274 1747 277 1760 281C1773 285 1787 289 1800 294C1813 299 1827 305 1840 311C1853 316 1867 323 1880 328C1893 333 1907 338 1920 340C1933 342 1947 343 1960 342C1973 342 1987 339 2000 337C2013 335 2027 331 2040 330C2053 329 2067 330 2080 331C2093 332 2107 334 2120 335C2133 336 2147 336 2160 337C2173 338 2187 340 2200 340C2213 341 2227 342 2240 341C2253 340 2267 339 2280 337C2293 335 2307 331 2320 329C2333 327 2347 324 2360 322C2373 320 2387 319 2400 318C2413 316 2427 316 2440 314C2453 311 2467 309 2480 305C2493 300 2507 294 2520 288C2533 281 2547 272 2560 264C2573 257 2587 248 2600 243C2613 239 2627 235 2640 235C2653 236 2667 241 2680 246C2693 252 2707 261 2720 269C2733 276 2747 285 2760 291C2773 298 2787 304 2800 309C2813 314 2827 317 2840 320C2853 323 2873 326 2880 327" fill="none" stroke="#5CB4FF" stroke-opacity=".14" stroke-width="1.25" vector-effect="non-scaling-stroke"/><path d="M0 381C7 382 27 385 40 387C53 389 67 390 80 391C93 391 107 391 120 390C133 389 147 386 160 385C173 384 187 383 200 384C213 384 227 387 240 388C253 389 267 389 280 388C293 387 307 386 320 383C333 381 347 376 360 372C373 367 387 362 400 357C413 351 427 346 440 341C453 336 467 331 480 327C493 323 507 319 520 317C533 314 547 310 560 312C573 314 587 321 600 329C613 338 627 350 640 363C653 375 667 390 680 404C693 417 707 432 720 444C733 456 747 468 760 478C773 488 787 496 800 504C813 511 827 517 840 522C853 527 867 530 880 533C893 536 907 537 920 538C933 539 947 540 960 539C973 539 987 538 1000 537C1013 535 1027 533 1040 530C1053 528 1067 525 1080 524C1093 522 1107 520 1120 519C1133 519 1147 519 1160 519C1173 519 1187 519 1200 520C1213 520 1227 520 1240 520C1253 520 1267 520 1280 519C1293 519 1307 518 1320 516C1333 515 1347 513 1360 511C1373 508 1387 505 1400 501C1413 497 1427 492 1440 486C1453 480 1467 474 1480 466C1493 457 1507 448 1520 437C1533 426 1547 412 1560 399C1573 386 1587 371 1600 360C1613 348 1627 338 1640 331C1653 325 1667 322 1680 322C1693 322 1707 325 1720 330C1733 334 1747 342 1760 348C1773 355 1787 362 1800 368C1813 374 1827 380 1840 384C1853 388 1867 391 1880 393C1893 395 1907 397 1920 398C1933 400 1947 401 1960 402C1973 403 1987 405 2000 406C2013 407 2027 409 2040 409C2053 410 2067 410 2080 410C2093 410 2107 410 2120 408C2133 405 2147 402 2160 397C2173 393 2187 386 2200 382C2213 377 2227 374 2240 371C2253 369 2267 367 2280 365C2293 363 2307 360 2320 358C2333 356 2347 354 2360 353C2373 352 2387 352 2400 352C2413 351 2427 351 2440 349C2453 348 2467 345 2480 343C2493 341 2507 338 2520 337C2533 336 2547 336 2560 337C2573 339 2587 342 2600 345C2613 348 2627 352 2640 355C2653 358 2667 360 2680 361C2693 362 2707 362 2720 361C2733 360 2747 357 2760 355C2773 354 2787 352 2800 352C2813 352 2827 353 2840 355C2853 357 2873 362 2880 364L2880 720L0 720Z" fill="#5CB4FF" fill-opacity=".08"/><path d="M0 381C7 382 27 385 40 387C53 389 67 390 80 391C93 391 107 391 120 390C133 389 147 386 160 385C173 384 187 383 200 384C213 384 227 387 240 388C253 389 267 389 280 388C293 387 307 386 320 383C333 381 347 376 360 372C373 367 387 362 400 357C413 351 427 346 440 341C453 336 467 331 480 327C493 323 507 319 520 317C533 314 547 310 560 312C573 314 587 321 600 329C613 338 627 350 640 363C653 375 667 390 680 404C693 417 707 432 720 444C733 456 747 468 760 478C773 488 787 496 800 504C813 511 827 517 840 522C853 527 867 530 880 533C893 536 907 537 920 538C933 539 947 540 960 539C973 539 987 538 1000 537C1013 535 1027 533 1040 530C1053 528 1067 525 1080 524C1093 522 1107 520 1120 519C1133 519 1147 519 1160 519C1173 519 1187 519 1200 520C1213 520 1227 520 1240 520C1253 520 1267 520 1280 519C1293 519 1307 518 1320 516C1333 515 1347 513 1360 511C1373 508 1387 505 1400 501C1413 497 1427 492 1440 486C1453 480 1467 474 1480 466C1493 457 1507 448 1520 437C1533 426 1547 412 1560 399C1573 386 1587 371 1600 360C1613 348 1627 338 1640 331C1653 325 1667 322 1680 322C1693 322 1707 325 1720 330C1733 334 1747 342 1760 348C1773 355 1787 362 1800 368C1813 374 1827 380 1840 384C1853 388 1867 391 1880 393C1893 395 1907 397 1920 398C1933 400 1947 401 1960 402C1973 403 1987 405 2000 406C2013 407 2027 409 2040 409C2053 410 2067 410 2080 410C2093 410 2107 410 2120 408C2133 405 2147 402 2160 397C2173 393 2187 386 2200 382C2213 377 2227 374 2240 371C2253 369 2267 367 2280 365C2293 363 2307 360 2320 358C2333 356 2347 354 2360 353C2373 352 2387 352 2400 352C2413 351 2427 351 2440 349C2453 348 2467 345 2480 343C2493 341 2507 338 2520 337C2533 336 2547 336 2560 337C2573 339 2587 342 2600 345C2613 348 2627 352 2640 355C2653 358 2667 360 2680 361C2693 362 2707 362 2720 361C2733 360 2747 357 2760 355C2773 354 2787 352 2800 352C2813 352 2827 353 2840 355C2853 357 2873 362 2880 364" fill="none" stroke="#5CB4FF" stroke-opacity=".18" stroke-width="1.25" vector-effect="non-scaling-stroke"/><path d="M0 486C7 485 27 483 40 482C53 480 67 479 80 479C93 478 107 478 120 478C133 478 147 478 160 479C173 479 187 480 200 481C213 482 227 482 240 483C253 483 267 483 280 483C293 483 307 483 320 483C333 483 347 482 360 482C373 483 387 483 400 484C413 484 427 486 440 488C453 490 467 493 480 496C493 499 507 503 520 507C533 511 547 516 560 520C573 525 587 529 600 534C613 539 627 543 640 548C653 554 667 559 680 564C693 569 707 575 720 579C733 584 747 588 760 592C773 595 787 597 800 598C813 600 827 600 840 600C853 600 867 600 880 600C893 599 907 599 920 598C933 597 947 596 960 595C973 594 987 593 1000 591C1013 589 1027 587 1040 585C1053 582 1067 579 1080 577C1093 575 1107 572 1120 570C1133 568 1147 566 1160 565C1173 564 1187 564 1200 564C1213 563 1227 563 1240 563C1253 563 1267 563 1280 563C1293 563 1307 562 1320 562C1333 562 1347 562 1360 562C1373 561 1387 561 1400 560C1413 559 1427 559 1440 556C1453 554 1467 551 1480 546C1493 542 1507 536 1520 530C1533 524 1547 517 1560 511C1573 505 1587 498 1600 494C1613 489 1627 486 1640 484C1653 482 1667 482 1680 482C1693 482 1707 484 1720 486C1733 487 1747 490 1760 492C1773 494 1787 497 1800 499C1813 501 1827 503 1840 505C1853 507 1867 508 1880 510C1893 511 1907 512 1920 513C1933 515 1947 516 1960 517C1973 519 1987 520 2000 522C2013 524 2027 526 2040 528C2053 531 2067 533 2080 535C2093 537 2107 539 2120 541C2133 542 2147 544 2160 544C2173 545 2187 545 2200 545C2213 545 2227 545 2240 543C2253 542 2267 540 2280 538C2293 535 2307 532 2320 528C2333 525 2347 520 2360 516C2373 512 2387 508 2400 504C2413 500 2427 496 2440 493C2453 490 2467 488 2480 486C2493 484 2507 483 2520 482C2533 480 2547 480 2560 479C2573 478 2587 478 2600 477C2613 476 2627 476 2640 475C2653 474 2667 473 2680 472C2693 472 2707 471 2720 470C2733 470 2747 470 2760 470C2773 470 2787 471 2800 472C2813 474 2827 476 2840 478C2853 480 2873 484 2880 485L2880 720L0 720Z" fill="#0A72DB" fill-opacity=".22"/><path d="M0 486C7 485 27 483 40 482C53 480 67 479 80 479C93 478 107 478 120 478C133 478 147 478 160 479C173 479 187 480 200 481C213 482 227 482 240 483C253 483 267 483 280 483C293 483 307 483 320 483C333 483 347 482 360 482C373 483 387 483 400 484C413 484 427 486 440 488C453 490 467 493 480 496C493 499 507 503 520 507C533 511 547 516 560 520C573 525 587 529 600 534C613 539 627 543 640 548C653 554 667 559 680 564C693 569 707 575 720 579C733 584 747 588 760 592C773 595 787 597 800 598C813 600 827 600 840 600C853 600 867 600 880 600C893 599 907 599 920 598C933 597 947 596 960 595C973 594 987 593 1000 591C1013 589 1027 587 1040 585C1053 582 1067 579 1080 577C1093 575 1107 572 1120 570C1133 568 1147 566 1160 565C1173 564 1187 564 1200 564C1213 563 1227 563 1240 563C1253 563 1267 563 1280 563C1293 563 1307 562 1320 562C1333 562 1347 562 1360 562C1373 561 1387 561 1400 560C1413 559 1427 559 1440 556C1453 554 1467 551 1480 546C1493 542 1507 536 1520 530C1533 524 1547 517 1560 511C1573 505 1587 498 1600 494C1613 489 1627 486 1640 484C1653 482 1667 482 1680 482C1693 482 1707 484 1720 486C1733 487 1747 490 1760 492C1773 494 1787 497 1800 499C1813 501 1827 503 1840 505C1853 507 1867 508 1880 510C1893 511 1907 512 1920 513C1933 515 1947 516 1960 517C1973 519 1987 520 2000 522C2013 524 2027 526 2040 528C2053 531 2067 533 2080 535C2093 537 2107 539 2120 541C2133 542 2147 544 2160 544C2173 545 2187 545 2200 545C2213 545 2227 545 2240 543C2253 542 2267 540 2280 538C2293 535 2307 532 2320 528C2333 525 2347 520 2360 516C2373 512 2387 508 2400 504C2413 500 2427 496 2440 493C2453 490 2467 488 2480 486C2493 484 2507 483 2520 482C2533 480 2547 480 2560 479C2573 478 2587 478 2600 477C2613 476 2627 476 2640 475C2653 474 2667 473 2680 472C2693 472 2707 471 2720 470C2733 470 2747 470 2760 470C2773 470 2787 471 2800 472C2813 474 2827 476 2840 478C2853 480 2873 484 2880 485" fill="none" stroke="#5CB4FF" stroke-opacity=".1" stroke-width="1.25" vector-effect="non-scaling-stroke"/></svg>
     <div class="slide-inner">
       <span class="eyebrow">Portfolio review &middot; Housecall Pro &middot; Enterprise design</span>
       <h1 class="slide-title" style="font-size:clamp(2.4rem,7vw,4.2rem);">Denise Barrett</h1>
-      <p class="title-claim">Design strategy, <span class="hl">from the problem up.</span></p>
-      <p class="lede" style="color:var(--ink); font-weight:600;">I untangle complex product and business problems and build systems that scale.</p>
+      <p class="title-claim">Product designer <span class="hl">and leader</span></p>
       <p class="lede">I lead product design across B2B SaaS, fintech, nonprofits and government, from research and roadmaps to launch, and mentor other designers.</p>
       <p class="byline">denisexue106@gmail.com &middot; linkedin.com/in/deniseb106</p>
       <div class="scroll-hint">Scroll or press <span class="chev">↓</span> to begin</div>
@@ -1208,7 +1242,7 @@
         <p class="say">Hi, I’m Denise. Thanks for making the time today.</p>
         <ul>
           <li>I lead product design for web and mobile, across B2B SaaS, fintech, nonprofits and government.</li>
-          <li>The line on the slide is how I work: start from the problem, then build the system that keeps it solved.</li>
+          <li>How I work: start from the problem, then build the system that keeps it solved.</li>
         </ul>
         <p class="next" data-to="Who I am, and how I work">&rarr; “Let me start with a little about me.”</p>
       </aside>
@@ -1219,33 +1253,28 @@
     <div class="slide-inner">
       <span class="eyebrow">About Me</span>
       <h2 class="slide-title">Who I am, and how I <span class="hl">work</span></h2>
-      <div class="factrow" style="margin-bottom:1.1rem;">
-        <div class="fact">
-          <span class="stat-num">10+</span>
-          <span class="stat-label">Years in design</span>
-          <span class="stat-rule"></span>
-          <span class="stat-sub">Since 2016, across enterprise, startup and design agency.</span>
-        </div>
-        <div class="fact hi">
-          <span class="stat-num">16</span>
-          <span class="stat-label">Teams on one brand system</span>
-          <span class="stat-rule"></span>
-          <span class="stat-sub">I designed it, and every team builds from it.</span>
-        </div>
-        <div class="fact">
-          <span class="stat-num">6M</span>
-          <span class="stat-label">Monthly active users</span>
-          <span class="stat-rule"></span>
-          <span class="stat-sub">On six features I led across three products.</span>
-        </div>
-        <div class="fact">
-          <span class="stat-num">220K</span>
-          <span class="stat-label">Small businesses</span>
-          <span class="stat-rule"></span>
-          <span class="stat-sub">On software I designed or led design for.</span>
-        </div>
-      </div>
-      <div class="pillars">
+      <div class="about-map">
+        <div class="about-col"><h3 class="about-h">My experience</h3>
+        <ol class="xmap">
+          <li class="xstop">
+            <div class="x-card"><h4>Rochester Institute of Technology <span class="x-role">Master of Fine Arts, Visual Communication Design</span></h4></div>
+          </li>
+          <li class="xstop">
+            <div class="x-card"><h4>Allego <span class="x-role">Product designer &middot; enterprise sales enablement</span></h4>
+            <p>Led the final design of the platform redesign on web, tablet and phone, merging the best of three proposals tested with 15 people.</p></div>
+          </li>
+          <li class="xstop">
+            <div class="x-card"><h4>Blue Raster <span class="x-role">Senior UX/UI designer &middot; data and map agency</span></h4>
+            <p>Web and mobile data and map products for nonprofits and government, from research to launch, for clients like the Red Cross and the Smithsonian.</p></div>
+          </li>
+          <li class="xstop now">
+            <div class="x-card"><h4>Keap, acquired by Thryv <span class="x-role">Senior product designer (lead)</span></h4>
+            <p>Led design for two teams across forms, branding, listings and AI, for small businesses on web and mobile.</p>
+            <div class="x-stats"><span><b>16</b> teams on one brand system</span><span><b>6M</b> monthly active users</span><span><b>220K</b> small businesses</span></div></div>
+          </li>
+        </ol></div>
+        <div class="about-col"><h3 class="about-h">What I believe</h3>
+        <div class="pillars">
         <div class="pillar">
           <span class="p-chip"><svg class="icon"><use href="#i-layers"/></svg></span>
           <h4>Systems over screens</h4>
@@ -1263,11 +1292,14 @@
           <p class="principles">Approve, don&rsquo;t author &middot; A starter, not an editor &middot; Never a blank slate</p>
         </div>
       </div>
+      </div></div>
+      <p class="funfact"><svg class="icon"><use href="#i-star"/></svg><b>Fun fact</b> My purebred husky is eight years old and has never howled. Not once.</p>
     </div>
       <aside class="notes">
         <p class="say">Ten years in, the thread through my work is untangling messy systems.</p>
         <ul>
-          <li><b>10+ years</b> since 2016, across enterprise, a startup and a design agency.</li>
+          <li>Fun fact, if the room is warm: my purebred husky is eight and has never howled. Not once.</li>
+          <li>Walk the map, top to bottom: a master’s at RIT, Allego, Blue Raster, then Keap, acquired by Thryv. <b>10+ years</b>, across enterprise, a startup and a design agency.</li>
           <li>Most recently, I led design for two development teams across forms, branding, listings and AI, for small businesses on web and mobile.</li>
           <li><b>16 teams</b> build on a brand system I designed. <b>6M monthly active users</b> on six features I led across three products. <b>220K small businesses</b> run on software I designed or led design for.</li>
           <li>Three ways I work: systems over screens, decisions over deliverables, and AI as a material, not just a tool.</li>
@@ -1276,40 +1308,11 @@
           <li>How I use AI: sorting research, drafting flows and copy, and turning my Figma files into working prototypes. I still make the calls on what ships. I’ve launched two AI products, Form AI and Thryv AI.</li>
           <li>I build new products and improve existing ones: several 0 to 1 launches, including the Branding Center and Widget Cloud.</li>
         </ul>
-        <p class="next" data-to="Work across industries">&rarr; “Before the three projects, here’s the range behind them.”</p>
         <p class="next" data-to="Agenda">&rarr; “Here’s how I’d like to use our hour.”</p>
       </aside>
   </section>
 
-  <!-- 2b : RANGE -->
-  <section class="slide" data-section="intro" data-sid="intro-range" data-anim data-min="1">
-    <div class="slide-inner">
-      <span class="eyebrow">Range</span>
-      <h2 class="slide-title">Work across <span class="hl">industries</span></h2>
-      <p class="lede">Beyond these three projects, I&rsquo;ve designed web and mobile apps for fintech, sales enablement, nonprofits and government.</p>
-      <div class="range">
-        <div class="rtile"><svg class="icon"><use href="#i-dollar"/></svg><h4>Fintech</h4><p>Widget Cloud, an investment app for web and phone. Freelance, as the only designer.</p></div>
-        <div class="rtile"><svg class="icon"><use href="#i-phone"/></svg><h4>Sales enablement</h4><p>Allego&rsquo;s redesign for web, tablet and phone. I led the final design.</p></div>
-        <div class="rtile"><svg class="icon"><use href="#i-chart-up"/></svg><h4>Humanitarian</h4><p>Esri dashboards for the Red Cross and Feeding America.</p></div>
-        <div class="rtile"><svg class="icon"><use href="#i-pin"/></svg><h4>Conservation</h4><p>Story maps for the Smithsonian and the Jane Goodall Institute, and web and mobile apps for the Forest Stewardship Council.</p></div>
-        <div class="rtile"><svg class="icon"><use href="#i-network"/></svg><h4>Local government</h4><p>Mobile apps for Sacramento County, and data and map products for government agencies.</p></div>
-        <div class="rtile"><svg class="icon"><use href="#i-swap"/></svg><h4>Supply chain</h4><p>Supply Savvy, a supply chain web app for makeup supplies.</p></div>
-        <div class="rtile"><svg class="icon"><use href="#i-scatter"/></svg><h4>Sports analytics</h4><p>Gameday, a data analysis app for basketball.</p></div>
-        <div class="rtile hi"><svg class="icon"><use href="#i-star"/></svg><h4>Award</h4><p>First place in the Esri Ocean Storymap Contest, for the Smithsonian whale story map.</p></div>
-      </div>
-    </div>
-      <aside class="notes">
-        <p class="say">Today is three platform projects, but the range behind them is wider.</p>
-        <ul>
-          <li>Fintech: Widget Cloud, an investment app for web and phone. Freelance, as the only designer. It launched in July 2022.</li>
-          <li>Sales enablement: Allego, on web, tablet, iOS and Android. I led the final design of its 2020 redesign.</li>
-          <li>At Blue Raster: Esri dashboards for the Red Cross and Feeding America, story maps for the Smithsonian and the Jane Goodall Institute, and apps for the Forest Stewardship Council and Sacramento County.</li>
-          <li>My Smithsonian whale story map won <b>first place</b> in the Esri Ocean Storymap Contest in 2021.</li>
-          <li>Happy to go into any of these in questions.</li>
-        </ul>
-        <p class="next" data-to="Agenda">&rarr; “Here’s how I’d like to use our hour.”</p>
-      </aside>
-  </section>
+  
 
   <!-- 5 : AGENDA -->
   <section class="slide" data-section="intro" data-anim data-min="0.75" data-sid="intro-3">
@@ -3495,13 +3498,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
-  :root{ --ink:#07326A; --dim:#43546B; --muted:#57677C; --accent:#0A61C9; --wash:#E7EFFA; --raise:#F1F7F9; --line:#DCE5EE; color-scheme:light; }
+  :root{ --ink:#111827; --dim:#4B5563; --muted:#5B6472; --accent:#0A72DB; --wash:#E7EFFA; --raise:#F1F7F9; --line:#DCE5EE; color-scheme:light; }
   *{ box-sizing:border-box; }
   html,body{ margin:0; height:100%; }
   body{ font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; color:var(--ink); background:#fff;
         display:flex; flex-direction:column; -webkit-font-smoothing:antialiased; }
   header{ background:var(--ink); color:#fff; padding:14px 20px; display:grid; grid-template-columns:1fr auto; gap:4px 16px; align-items:end; }
-  .pos{ font-size:12px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:#82A8D1; }
+  .pos{ font-size:12px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:#5CB4FF; }
   .pace{ font-size:15px; font-weight:600; margin-top:4px; color:rgba(255,255,255,.8); }
   .pace.ok{ color:#9CC2EE; } .pace.behind{ color:#FFC48A; } .pace.ahead{ color:#fff; }
   .clock{ font-family:"Inter Tight","Inter",sans-serif; font-weight:800; font-size:34px; line-height:1; text-align:right; font-variant-numeric:tabular-nums; }
@@ -3543,7 +3546,7 @@
   .upnext b{ color:var(--ink); }
   footer button{ font:inherit; font-size:14px; font-weight:600; border-radius:8px; border:1px solid #C3D0DE; background:#fff; color:var(--ink); padding:8px 14px; cursor:pointer; }
   footer button.primary{ background:var(--accent); border-color:var(--accent); color:#fff; }
-  button:focus-visible{ outline:2px solid #82A8D1; outline-offset:2px; }
+  button:focus-visible{ outline:2px solid #5CB4FF; outline-offset:2px; }
 </style>
 </head>
 <body>
