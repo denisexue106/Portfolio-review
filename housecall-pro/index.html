@@ -1262,6 +1262,15 @@
   .sus-val{ font-size:0.7rem; font-weight:700; color:var(--ink); font-variant-numeric:tabular-nums; line-height:1; }
   .sus-bar.new .sus-val{ color:#fff; }
   .sus-note{ font-size:0.76rem; color:var(--ink-dim); margin-top:0.4rem; }
+
+  .goal-cols{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:2.2rem; margin-top:1.4rem; }
+  .goal-col{ border-top:2px solid var(--accent); padding-top:1rem; }
+  .goal-col .hs-dot{ margin-bottom:0.7rem; }
+  .goal-col h3{ font-size:1.05rem; font-weight:600; color:var(--ink); margin-bottom:0.55rem; }
+  .goal-col ul{ padding-left:1.05rem; font-size:0.86rem; color:var(--ink-dim); line-height:1.5; }
+  .goal-col li{ margin-bottom:0.4rem; }
+  .goal-biz{ margin-top:1.4rem; font-size:0.86rem; color:var(--ink-dim); }
+  .goal-biz b{ color:var(--ink); }
 </style>
 
 <svg style="position:absolute; width:0; height:0; overflow:hidden;" aria-hidden="true">
@@ -1664,34 +1673,30 @@
     <div class="slide-inner">
       <span class="eyebrow">03 &middot; Goals</span>
       <h2 class="slide-title">What we set out <span class="hl">to change</span></h2>
-      <div class="two-col" style="margin-bottom:1.2rem;">
-        <div class="col">
-          <h3>For users</h3>
-          <ul style="font-size:0.88rem; color:var(--ink-dim); line-height:1.55; padding-left:1.1rem;">
-            <li>One place to build any form, and no guessing which builder to pick.</li>
-            <li>Build the form here, not in another tool.</li>
-            <li>The features they ranked highest, in the order they ranked them.</li>
-            <li>Build it, and fill it in, on a phone.</li>
-          </ul>
-        </div>
-        <div class="col">
-          <h3>For the business</h3>
-          <ul style="font-size:0.88rem; color:var(--ink-dim); line-height:1.55; padding-left:1.1rem;">
-            <li>One builder to build, fix and support instead of seven.</li>
-            <li>Move legacy users across without breaking what their forms were connected to.</li>
-            <li>One target for AI, so it can draft a whole form.</li>
-            <li>One team that owns forms.</li>
-          </ul>
-        </div>
+      <p class="lede">One builder, designed for the three groups who build forms on the platform.</p>
+      <div class="goal-cols">
+        <div class="goal-col"><span class="hs-dot"><svg class="icon"><use href="#i-users"/></svg></span><h3>SMB owners</h3><ul>
+          <li>One place to build any form, and no guessing which builder to pick.</li>
+          <li>Build the form here, not in another tool.</li>
+          <li>Build it, and fill it in, on a phone.</li></ul></div>
+        <div class="goal-col"><span class="hs-dot"><svg class="icon"><use href="#i-network"/></svg></span><h3>Partners</h3><ul>
+          <li>The features they ranked highest, in the order they ranked them.</li>
+          <li>One builder to learn across every client account they run.</li>
+          <li>Push forms into client accounts without breaking what they connect to.</li></ul></div>
+        <div class="goal-col"><span class="hs-dot"><svg class="icon"><use href="#i-layers"/></svg></span><h3>Franchises</h3><ul>
+          <li>Head office sets the form, its brand and its rules once.</li>
+          <li>Each location uses the same form, and differs only where it has to.</li>
+          <li>Every form looks like the brand it belongs to.</li></ul></div>
       </div>
-      <div class="quote lesson" style="font-size:0.92rem;"><b>What’s missing: the targets.</b> Three of the four success metrics were written &ldquo;&ge; XX%&rdquo; and never filled in. I come back to that at the end, because it’s mine.</div>
+      <p class="goal-biz"><b>For the business:</b> one builder to build, fix and support instead of seven, and one team that owns forms.</p>
     </div>
       <aside class="notes">
-        <p class="say">Here’s what we set out to change, for users and for the business.</p>
+        <p class="say">Here’s what we set out to change, and who for: we were designing for three groups.</p>
         <ul>
-          <li>Users: one place to build any form, stop building elsewhere, the features they ranked, and a phone that works.</li>
-          <li>Business: one builder instead of seven, legacy users moved without breaking anything, one target for AI, one owning team.</li>
-          <li>Say it now, not later: the targets were never set. Three of four metrics said XX%. I own that, and I’ll come back to it.</li>
+          <li>SMB owners: one place to build any form, no reason to build it elsewhere, and a phone that works.</li>
+          <li>Partners: the features they ranked highest, one builder to learn across every client, and forms pushed into client accounts without breaking.</li>
+          <li>Franchises: head office sets the form once, and each location differs only where it has to.</li>
+          <li>For the business, one builder instead of seven and one team that owns forms.</li>
         </ul>
         <p class="next" data-to="What 25 users told us">&rarr; “So what did users actually tell us?”</p>
         <p class="next" data-to="I didn&#x27;t start this research">&rarr; “I didn’t start this research. I connected it.”</p>
