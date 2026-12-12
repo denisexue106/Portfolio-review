@@ -1294,6 +1294,8 @@
   .plan-band .icon{ width:22px; height:22px; flex:none; color:var(--accent); }
   .plan-band p{ font-size:0.9rem; color:var(--ink-dim); line-height:1.45; }
   .plan-band b{ color:var(--ink); }
+  .plan-done{ margin-top:0.6rem; padding-top:0.6rem; border-top:1px solid var(--line); }
+  .plan-done b{ color:var(--accent); }
 </style>
 
 <svg style="position:absolute; width:0; height:0; overflow:hidden;" aria-hidden="true">
@@ -1407,7 +1409,7 @@
           <li class="xstop now">
             <div class="x-card"><h4>Keap, acquired by Thryv <span class="x-role">Senior product designer (lead)</span></h4>
             <p>Led design for two teams across forms, branding, listings and AI, for small businesses on web and mobile.</p>
-            <div class="x-stats"><span><b>7</b> form builders merged into one</span><span><b>6M</b> monthly active users</span><span><b>220K</b> small businesses</span></div></div>
+            <div class="x-stats"><span><b>7&rarr;3</b> form builders, on the way to one</span><span><b>6M</b> monthly active users</span><span><b>220K</b> small businesses</span></div></div>
           </li>
         </ol></div>
         <div class="about-col"><h3 class="about-h">What I believe</h3>
@@ -1545,7 +1547,7 @@
       <div class="panel impact">
         <div class="panel-head"><h4>My impact</h4><span class="aff">&middot;&middot;&middot;</span></div>
         <ul>
-          <li><svg class="icon"><use href="#i-target"/></svg><span><b>Argued down the rebuild.</b> I showed the data models were sound, merged the UI on top and shipped it in stages: all of it is now live.</span></li>
+          <li><svg class="icon"><use href="#i-target"/></svg><span><b>Argued down the rebuild.</b> I showed the data models were sound, merged the UI on top and shipped it in stages: seven builders are now three.</span></li>
           <li><svg class="icon"><use href="#i-flag"/></svg><span><b>Changed the roadmap.</b> I took a Kano study to leadership: conditional logic moved up and the payments phase came out.</span></li>
           <li><svg class="icon"><use href="#i-sparkle"/></svg><span><b>Made AI drafts possible.</b> One builder gives AI one target, so it can draft a complete form from a prompt.</span></li>
         </ul>
@@ -1560,8 +1562,8 @@
         </div>
         <div class="statcard hi">
           <div class="sc-icon"><svg class="icon"><use href="#i-users"/></svg></div>
-          <div class="sc-value">7&rarr;1</div>
-          <div class="sc-label">Form builders merged into one, shipped in stages</div>
+          <div class="sc-value">7&rarr;3</div>
+          <div class="sc-label">Form builders: two merged, three legacy retired</div>
         </div>
         <div class="statcard">
           <div class="sc-icon"><svg class="icon"><use href="#i-check-circle"/></svg></div>
@@ -1581,7 +1583,7 @@
         <p class="say">I was the only designer, end to end, with a PM, a PO, a tech manager and one development team.</p>
         <ul>
           <li><b>12+ months</b>: the rebuild engineering estimated, and that I argued down.</li>
-          <li><b>7 to 1</b>: seven form builders merged into one. It shipped in stages, and all of it is now live. <b>79%</b> of about 100K form users created a form in the new builder within three months. One builder instead of seven cut forms engineering and support cost by <b>50%</b>.</li>
+          <li><b>7 to 3</b>: we merged public and internal into one and retired the three legacy builders. One builder is still the long term plan. <b>79%</b> of about 100K form users created a form in the new builder within three months. Three builders instead of seven cut forms engineering and support cost by <b>50%</b>.</li>
           <li>My three calls: argue down the rebuild, change the roadmap with a Kano study, and make AI drafts possible by giving AI one builder to target.</li>
         </ul>
         <p class="next" data-to="How it started">&rarr; “First, how it started.”</p>
@@ -1821,7 +1823,7 @@
         <div class="plan-arrow" aria-hidden="true">&rarr;</div>
         <div class="plan-stage">
           <span class="plan-tag">Long term</span>
-          <div class="card plan-vision"><div class="num"><svg class="icon"><use href="#i-target"/></svg></div><h3>Merge into one builder</h3><p>Bring every form type into one builder and retire the legacy ones, stage by stage.</p></div>
+          <div class="card plan-vision"><div class="num"><svg class="icon"><use href="#i-target"/></svg></div><h3>Merge into one builder</h3><p>Bring every form type into one builder and retire the legacy ones, stage by stage.</p><p class="plan-done"><b>Done so far:</b> public and internal merged into one, and the three legacy forms retired. Seven builders are now three.</p></div>
         </div>
       </div>
       <div class="plan-band"><svg class="icon"><use href="#i-users"/></svg><p><b>Throughout, with the other teams.</b> Four other teams owned a builder each, so the plan was made with them, not handed to them.</p></div>
@@ -1832,6 +1834,7 @@
           <li>Now: tackle the lower hanging features, the ones users ranked highest that didn’t need the merge.</li>
           <li>Now: improve the builders people already used every day.</li>
           <li>Long term: one builder for every form type, retiring the legacy ones in stages.</li>
+          <li>Done so far: we merged the two forms we had, public and internal, and retired the three legacy forms.</li>
           <li>Throughout: four other teams owned a builder each, so I worked with them on the plan instead of handing it over.</li>
         </ul>
         <p class="next" data-to="The Kano study told me to reorder">&rarr; “Then a study changed the order.”</p>
@@ -1900,7 +1903,7 @@
       <div class="cards">
         <div class="card"><div class="num"><svg class="icon"><use href="#i-shield"/></svg></div><h3>Keep the backend</h3><p>The data models were sound, so I merged the UI on top of them. Whatever was connected to a form kept working.</p></div>
         <div class="card"><div class="num"><svg class="icon"><use href="#i-swap"/></svg></div><h3>Map old to new</h3><p>Each old builder mapped to a form type in the new one, so people found their forms where they expected them.</p></div>
-        <div class="card"><div class="num"><svg class="icon"><use href="#i-layers"/></svg></div><h3>Ship in stages</h3><p>The two closest, public and internal, went first. The rest followed in the order users ranked it.</p></div>
+        <div class="card"><div class="num"><svg class="icon"><use href="#i-layers"/></svg></div><h3>Ship in stages</h3><p>The two closest, public and internal, merged first, and the three legacy builders were retired. The rest stay on the long term plan.</p></div>
         <div class="card"><div class="num"><svg class="icon"><use href="#i-users"/></svg></div><h3>Bring the owners in</h3><p>Four other teams owned a builder each. I won over the checkout team first, before designing into their surface.</p></div>
       </div>
     </div>
@@ -1909,7 +1912,7 @@
         <ul>
           <li>Keep the backend: the data models were sound, so the UI moved and the connections didn’t.</li>
           <li>Map old to new: each old builder became a form type in the new one.</li>
-          <li>Ship in stages: public and internal first, then the rest, in the order users ranked it.</li>
+          <li>Ship in stages: public and internal merged first, the three legacy builders retired, and the rest stay on the long term plan.</li>
           <li>Bring the owners in: four other teams each owned a builder. Checkout came first, because I couldn’t design into their surface without them.</li>
         </ul>
         <p class="next" data-to="Inside the unified builder">&rarr; “Then design and testing. Here’s the builder.”</p>
@@ -2116,7 +2119,7 @@
       <div class="compare dense">
         <div class="compare-row head"><span>What I tried</span><span>Why it broke</span><span>What I did instead</span></div>
         <div class="compare-row"><p class="lbl">The full rebuild</p><p>The data models were already sound. A rebuild meant 12+ months and regression risk for little value.</p><p>Unify the surface, preserve the foundation, and stage the delivery.</p></div>
-        <div class="compare-row"><p class="lbl">Merging all form types at once</p><p>The backend was still genuinely split, and checkout carried payment logic the others didn't.</p><p>Merged the two closest first, public and internal, then brought the other two in, stage by stage.</p></div>
+        <div class="compare-row"><p class="lbl">Merging all form types at once</p><p>The backend was still genuinely split, and checkout carried payment logic the others didn't.</p><p>Merged the two closest first, public and internal, and kept the other two for later stages.</p></div>
         <div class="compare-row"><p class="lbl">Full AI form creation</p><p>The vendor's MCP server wasn't ready, and testing said users didn't want full automation.</p><p>Shipped generation with manual refinement and templates as the fallback.</p></div>
         <div class="compare-row"><p class="lbl">Selling it with a deck</p><p>Slides couldn't make leadership feel a three year destination they had never seen.</p><p>Built an AI assisted, high fidelity prototype instead. The aha landed in days, not months, and it got sign off.</p></div>
         <div class="compare-row"><p class="lbl">Designing on the design system</p><p>The design system was itself in the middle of a migration.</p><p>Built against the in flight system and reconciled as each piece landed.</p></div>
@@ -2149,7 +2152,7 @@
           <div class="ir-icon"><svg class="icon"><use href="#i-layers"/></svg></div>
           <div class="ir-body">
             <h4>The unified builder <span class="tag shipped">Shipped</span></h4>
-            <p>It shipped in stages, ordered by what users ranked highest, so the first ones out were the ones the research backed most. All of it is now live.</p>
+            <p>It shipped in stages, ordered by what users ranked highest, so the first ones out were the ones the research backed most. Public and internal are now one builder, and the three legacy builders are retired.</p>
           </div>
         </div>
         <div class="iconrow">
@@ -2180,7 +2183,7 @@
         <p class="say">It shipped in stages, ordered by what users ranked highest.</p>
         <ul>
           <li>All three top ranked features are live: hidden fields and field tagging in January 2026, copy and embed HTML in August 2026.</li>
-          <li>The whole unified builder has shipped, and so has Form AI: describe the form, AI drafts it, people edit it.</li>
+          <li>Public and internal are one builder, the three legacy builders are retired, and Form AI has shipped: describe the form, AI drafts it, people edit it.</li>
           <li>One form service is replacing 32 legacy endpoints, and 12 are done.</li>
           <li>What I’d do differently: I fixed the builder before the front door. Navigation was the cheaper fix, and I’d do it first now.</li>
         </ul>
@@ -2253,7 +2256,7 @@
           <div class="mv-from">&nbsp;</div>
           <div class="mv-arrow">&rarr;</div>
           <div class="mv-to">50% lower</div>
-          <div class="mv-note">One builder to build, fix and support instead of seven.</div>
+          <div class="mv-note">Three builders to build, fix and support instead of seven.</div>
         </div>
         <div class="mv-row">
           <div class="mv-label">Legacy form endpoints</div>
@@ -2270,7 +2273,7 @@
           <li>Building a form by hand: 7 of 7 blocked, then <b>3.00 out of 3</b>.</li>
           <li>Top ranked features live: 0 to 3.</li>
           <li><b>79%</b> of about 100K form users created a form in the new builder within three months, and support reported fewer form builder tickets.</li>
-          <li>One builder instead of seven: <b>50%</b> lower forms engineering and support cost. 12 of 32 legacy endpoints addressed.</li>
+          <li>Three builders instead of seven: <b>50%</b> lower forms engineering and support cost. 12 of 32 legacy endpoints addressed.</li>
           <li>Still owed: adoption of the three features and support tickets per month. Say it plainly.</li>
         </ul>
         <p class="next" data-to="Build once, flow everywhere">&rarr; “Here’s how I’d bring this to Housecall Pro.”</p>
