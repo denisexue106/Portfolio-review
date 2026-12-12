@@ -520,6 +520,12 @@
   /* outline icon sitting just above the blue rule */
   .ctx-ic{ position:absolute; left:0; bottom:calc(100% + 0.7rem); display:block; line-height:0; }
   .ctx-ic .icon{ width:2.3rem; height:2.3rem; color:var(--accent); }
+  /* My impact sits open on the slide, with no panel around it */
+  .panel.impact{ background:none; box-shadow:none; border:0; padding-left:0; padding-right:0; }
+  /* at a glance facts: each column as wide as its text, so nothing wraps onto a second line */
+  .slide .metarow{ grid-template-columns:repeat(5, auto); justify-content:space-between; column-gap:1.8rem; }
+  .slide .metarow div{ white-space:nowrap; }
+  @media (max-width: 1100px){ .slide .metarow div{ white-space:normal; } }
   .ctx-k{ display:block; font-size:0.68rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--accent); margin-bottom:0.4rem; }
   .ctx-card h3{ font-size:1.02rem; margin:0 0 0.35rem; }
   .ctx-card p{ font-size:0.86rem; color:var(--ink-dim); line-height:1.5; }
