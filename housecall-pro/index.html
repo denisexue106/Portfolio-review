@@ -513,6 +513,13 @@
   .pillar p{ font-size:0.84rem; color:var(--ink-dim); line-height:1.55; }
   .pillar.accent{ background:var(--bg-raise-2); border-color:rgba(var(--accent-rgb),0.32); }
   .pillar.accent .p-chip{ background:var(--accent); }
+  .ctx-lede{ max-width:52rem; }
+  .ctx-lede b{ color:var(--ink); }
+  .ctx-aud{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.1rem; margin-top:1.6rem; }
+  .ctx-card{ padding-top:0.9rem; border-top:2px solid rgba(var(--accent-rgb),0.35); }
+  .ctx-k{ display:block; font-size:0.68rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--accent); margin-bottom:0.4rem; }
+  .ctx-card h3{ font-size:1.02rem; margin:0 0 0.35rem; }
+  .ctx-card p{ font-size:0.86rem; color:var(--ink-dim); line-height:1.5; }
   /* Housecall Pro copy: About me as an experience map, pillars stacked at the side */
   .about-map{ display:grid; grid-template-columns:minmax(0,2fr) minmax(0,1fr); gap:2.2rem; align-items:stretch; }
   .about-col{ display:flex; flex-direction:column; min-width:0; }
@@ -1275,7 +1282,7 @@
           <li class="xstop now">
             <div class="x-card"><h4>Keap, acquired by Thryv <span class="x-role">Senior product designer (lead)</span></h4>
             <p>Led design for two teams across forms, branding, listings and AI, for small businesses on web and mobile.</p>
-            <div class="x-stats"><span><b>16</b> teams on one brand system</span><span><b>6M</b> monthly active users</span><span><b>220K</b> small businesses</span></div></div>
+            <div class="x-stats"><span><b>7</b> form builders merged into one</span><span><b>6M</b> monthly active users</span><span><b>220K</b> small businesses</span></div></div>
           </li>
         </ol></div>
         <div class="about-col"><h3 class="about-h">What I believe</h3>
@@ -1340,7 +1347,7 @@
       <aside class="notes">
         <p class="say">Two projects, one recurring problem: more ways to do a thing than definitions of the thing.</p>
         <ul>
-          <li>I’ll go deep on Form Unification, because it’s the closest to what your franchise brands need. Business Listing is here if you want it in questions.</li>
+          <li>I’ll go deep on Form Unification, because it’s the closest to what your franchise brands need. Then a quick share of Business Listing.</li>
           <li>The last ten minutes are yours. Interrupt any time, too. I’d rather go where you’re curious.</li>
           <li>There are live prototypes in here, so you’ll see the work, not just pictures of it.</li>
         </ul>
@@ -1353,24 +1360,29 @@
     <div class="slide-inner">
       <span class="eyebrow">Context</span>
       <h2 class="slide-title">Where this work <span class="hl">happens</span></h2>
-      <p class="lede">All three case studies live at <b style="color:var(--ink);">Thryv</b>, which acquired Keap, an all in one CRM for small businesses.</p>
-      <div class="two-col" style="margin-bottom:1.2rem;">
-        <div class="col">
-          <h3>Partners</h3>
-          <p style="font-size:0.88rem; color:var(--ink-dim); line-height:1.5;">Agencies building campaigns <em>for</em> their clients: fifteen or more assets per campaign, many clients each. <b style="color:var(--accent-2);">Branding Center is their problem.</b></p>
+      <p class="lede ctx-lede"><b>Keap</b> is an all in one CRM for small businesses: contacts, email, forms, payments and automation in one place, used by <b>220K</b> businesses. Thryv acquired Keap, so this work now lives at Thryv.</p>
+      <div class="ctx-aud">
+        <div class="ctx-card">
+          <span class="ctx-k">Partners</span>
+          <h3>Agencies running many clients</h3>
+          <p>Marketing agencies and consultants who set up and run Keap for their clients, across many accounts at once.</p>
         </div>
-        <div class="col">
-          <h3>SMBs</h3>
-          <p style="font-size:0.88rem; color:var(--ink-dim); line-height:1.5;">Owners who do their own marketing. “Hannah the roofer” is on a roof, not at a desk. <b style="color:var(--accent-2);">Business Listing is hers.</b></p>
+        <div class="ctx-card">
+          <span class="ctx-k">Franchises</span>
+          <h3>One brand, many locations</h3>
+          <p>Head office sets the brand, forms and rules. Each location runs its own account and should differ only where it has to.</p>
+        </div>
+        <div class="ctx-card">
+          <span class="ctx-k">SMB owners</span>
+          <h3>Doing their own marketing</h3>
+          <p>Owners who run sales and marketing themselves, often from a phone between jobs, with no time for setup.</p>
         </div>
       </div>
-      <p class="lede" style="font-size:0.92rem;">Partners are the closest thing we had to your franchise brands: one team setting up many accounts that all have to stay on brand.</p>
     </div>
       <aside class="notes">
-        <p class="say">All three projects are at Thryv, which acquired Keap, an all in one CRM for small businesses.</p>
+        <p class="say">This work is at Keap: an all in one CRM for small businesses, now part of Thryv.</p>
         <ul>
-          <li>Two kinds of users. Partners are agencies building campaigns for many clients. SMBs are owners doing their own marketing.</li>
-          <li>Branding Center is the partners’ problem. Business Listing is Hannah’s, our roofer persona.</li>
+          <li>Three kinds of customers. Partners are agencies running many client accounts. Franchises are one brand with many locations. SMB owners do their own marketing.</li>
           <li>For Housecall Pro: a partner running many client accounts is the same shape as a franchise brand running many locations. One source, many copies, each allowed to differ only where it should.</li>
         </ul>
         <p class="next">&rarr; “Let’s get into the first project.”</p>
@@ -1582,38 +1594,12 @@
           <li>Business: one builder instead of seven, legacy users moved without breaking anything, one target for AI, one owning team.</li>
           <li>Say it now, not later: the targets were never set. Three of four metrics said XX%. I own that, and I’ll come back to it.</li>
         </ul>
+        <p class="next" data-to="What 25 users told us">&rarr; “So what did users actually tell us?”</p>
         <p class="next" data-to="I didn&#x27;t start this research">&rarr; “I didn’t start this research. I connected it.”</p>
       </aside>
   </section>
 
-  <!-- 23 : RESEARCH LINEAGE -->
-  <section class="slide" data-section="form" data-anim data-min="1" data-sid="form-6">
-    <div class="slide-inner">
-      <span class="eyebrow">04 &middot; Research</span>
-      <h2 class="slide-title">I didn't start this research. <span class="hl">I connected it.</span></h2>
-      <p class="lede">Four years of studies already existed, each answering one question and then going quiet. Nobody had put them next to each other.</p>
-      <div class="rail" style="margin-bottom:1.3rem;">
-        <div class="rail-item"><div class="ry">Jun 2020</div><div class="rt">Form builder A/B test</div></div>
-        <div class="rail-item"><div class="ry">Oct 2020</div><div class="rt">Usability &amp; SUS study</div></div>
-        <div class="rail-item"><div class="ry">Mar 2022</div><div class="rt">Form discovery</div></div>
-        <div class="rail-item"><div class="ry">Aug 2024</div><div class="rt">SUS study</div></div>
-        <div class="rail-item"><div class="ry">Sep 2024</div><div class="rt">Parity feature priority</div></div>
-        <div class="rail-item mine"><div class="ry">Dec 2024</div><div class="rt">Prioritization workshop</div></div>
-        <div class="rail-item mine"><div class="ry">Jan 2025</div><div class="rt">Forms survey · n=25</div></div>
-        <div class="rail-item mine"><div class="ry">Jun 2025</div><div class="rt">Builder usability study · n=7</div></div>
-        <div class="rail-item mine"><div class="ry">Apr 2026</div><div class="rt">Unified prototype study · n=8 &amp; Kano · n=11</div></div>
-      </div>
-      <p class="lede" style="font-size:0.82rem;">Highlighted in blue: the four I ran or designed for. The five before them are the reason I could argue this was structural and not a fresh opinion.</p>
-    </div>
-      <aside class="notes">
-        <p class="say">Four years of studies existed, each answering one question and then going quiet.</p>
-        <ul>
-          <li>I put them side by side for the first time. That’s what let me argue the problem was structural.</li>
-          <li>The four in blue are mine: the December 2024 workshop, the January 2025 survey, the June 2025 builder study, and the April 2026 prototype study with the Kano.</li>
-        </ul>
-        <p class="next" data-to="What 25 users told us">&rarr; “Here’s what 25 users told us.”</p>
-      </aside>
-  </section>
+  
 
   <!-- 24 : THE SURVEY -->
   <section class="slide" data-section="form" data-anim data-min="1.25" data-sid="form-7">
@@ -1649,76 +1635,14 @@
           <li><b>52%</b> create or edit a form weekly. Lead generation is 62% of public form use; HR and admin is 62% of internal use.</li>
           <li><b>64%</b> were very confident building a form. Confidence collapsed at getting it onto their own site, which took handwritten HTML.</li>
         </ul>
+        <p class="next" data-to="The reframe">&rarr; “That pointed to a different question.”</p>
         <p class="next" data-to="Where the forms were being b">&rarr; “So where were they building forms instead?”</p>
       </aside>
   </section>
 
-  <!-- 25 : WHY USERS LEAVE -->
-  <section class="slide" data-section="form" data-anim data-min="0.75" data-sid="form-8">
-    <div class="slide-inner">
-      <span class="eyebrow">04 &middot; Research</span>
-      <h2 class="slide-title">Where the forms were being built <span class="hl">instead</span></h2>
-      <p class="lede">Four competing form tools showed up in the survey responses. I asked the people using them what those tools did that we didn't.</p>
-      <div class="two-col" style="grid-template-columns: 0.85fr 1.15fr; margin-bottom:1.2rem;">
-        <div class="col">
-          <h3>Tools they reached for</h3>
-          <div class="barlist">
-            <div class="brow hi" style="--v:100%;"><div><div class="blabel">A general purpose form tool</div><div class="btrack"><span class="bfill"></span></div></div><div class="bval">24%</div></div>
-            <div class="brow" style="--v:67%;"><div><div class="blabel">A WordPress form plugin</div><div class="btrack"><span class="bfill"></span></div></div><div class="bval">16%</div></div>
-            <div class="brow" style="--v:50%;"><div><div class="blabel">An online form builder</div><div class="btrack"><span class="bfill"></span></div></div><div class="bval">12%</div></div>
-            <div class="brow" style="--v:50%;"><div><div class="blabel">Another online form builder</div><div class="btrack"><span class="bfill"></span></div></div><div class="bval">12%</div></div>
-          </div>
-        </div>
-        <div class="col">
-          <h3>And why</h3>
-          <ul>
-            <li><span class="mark" style="color:var(--accent);">01</span><strong style="color:var(--ink);">Conditional logic</strong>: the missing feature named most often</li>
-            <li><span class="mark" style="color:var(--accent);">02</span><strong style="color:var(--ink);">Styling and responsiveness</strong>: forms couldn't be made to match a site without custom CSS</li>
-            <li><span class="mark" style="color:var(--accent);">03</span><strong style="color:var(--ink);">Compliance</strong>: HIPAA work simply couldn't run on our forms</li>
-            <li><span class="mark" style="color:var(--accent);">04</span><strong style="color:var(--ink);">Spam protection</strong>: the reCAPTCHA integration was reported broken</li>
-          </ul>
-        </div>
-      </div>
-      <div class="quote" style="font-size:0.95rem;">"The form inside Keap is not responsive. I have to create a whole lot of CSS to create a simple responsive form."</div>
-    </div>
-      <aside class="notes">
-        <p class="say">Four competing tools showed up, so I asked what they did that we didn’t.</p>
-        <ul>
-          <li>A general purpose form tool 24%, a WordPress form plugin 16%, and two online form builders at 12% each.</li>
-          <li>The reasons: conditional logic first, then styling, HIPAA compliance, and a broken reCAPTCHA.</li>
-        </ul>
-        <p class="next" data-to="What users ranked, what we w">&rarr; “Then I set what users wanted against what we’d weighted.”</p>
-      </aside>
-  </section>
+  
 
-    <!-- 27 : WHAT USERS WANT -->
-  <section class="slide" data-section="form" data-anim data-min="1.25" data-sid="form-10">
-    <div class="slide-inner">
-      <span class="eyebrow">04 &middot; Research</span>
-      <h2 class="slide-title">What users ranked, <span class="hl">what we weighted</span></h2>
-      <p class="lede">Share of survey respondents ranking each feature in their top three, set against an independent weighted score from the workshop.</p>
-      <div class="panel" style="margin-bottom:0.7rem;">
-      <div class="panel-head"><h4>Top three feature ranking · Jan 2025 survey · n=13 of 25</h4><span class="aff">&middot;&middot;&middot;</span></div>
-      <div class="barlist">
-        <div class="brow hi" style="--v:100%;"><div><div class="blabel">Hidden fields <span style="color:var(--muted);">&middot; workshop weighted score 11</span></div><div class="btrack"><span class="bfill"></span></div></div><div class="bval">46%</div></div>
-        <div class="brow hi" style="--v:100%;"><div><div class="blabel">Copy unstyled HTML <span style="color:var(--muted);">&middot; weighted score 8</span></div><div class="btrack"><span class="bfill"></span></div></div><div class="bval">46%</div></div>
-        <div class="brow hi" style="--v:83%;"><div><div class="blabel">Apply tags from field selections <span style="color:var(--muted);">&middot; weighted score 5</span></div><div class="btrack"><span class="bfill"></span></div></div><div class="bval">39%</div></div>
-        <div class="brow" style="--v:67%;"><div><div class="blabel">Conditional fields <span style="color:var(--muted);">&middot; weighted score 8</span></div><div class="btrack"><span class="bfill"></span></div></div><div class="bval">31%</div></div>
-        <div class="brow" style="--v:50%;"><div><div class="blabel">Thank you page from a landing page <span style="color:var(--muted);">&middot; weighted score 5</span></div><div class="btrack"><span class="bfill"></span></div></div><div class="bval">23%</div></div>
-        <div class="brow dim" style="--v:33%;"><div><div class="blabel">Insert merge fields in long text <span style="color:var(--muted);">&middot; weighted score 12</span></div><div class="btrack"><span class="bfill"></span></div></div><div class="bval">15%</div></div>
-      </div>
-      </div>
-      <p class="lede" style="font-size:0.82rem;">The three blue bars became the roadmap. The last row is the interesting one: the workshop scored merge fields joint highest of all twenty nine, and users barely mentioned it. Internal weighting and user priority are not the same signal.</p>
-    </div>
-      <aside class="notes">
-        <p class="say">Users and our own workshop disagreed, and that gap is the insight.</p>
-        <ul>
-          <li>The blue bars, hidden fields, copy and embed HTML, and tags from field selections, became the roadmap.</li>
-          <li>Merge fields scored joint highest of 29 in our workshop, and only 15% of users ranked them. Internal weighting isn’t user priority.</li>
-        </ul>
-        <p class="next" data-to="The reframe: ask what the fo">&rarr; “That set up the reframe.”</p>
-      </aside>
-  </section>
+    
 
   <!-- 28 : ONE BUILDER FOUR USE CASES -->
   <section class="slide" data-section="form" data-anim data-quick data-min="1.5" data-sid="form-11">
@@ -1776,52 +1700,12 @@
           <li>The live preview was the one thing testers said built trust.</li>
           <li>Colors, logo and fonts come from the Branding Center. That’s why both projects are in this deck.</li>
         </ul>
+        <p class="next" data-to="Built on a phone">&rarr; “And it had to work on a phone.”</p>
         <p class="next" data-to="Describe the form, get the f">&rarr; “And one builder unlocked something seven never could.”</p>
       </aside>
   </section>
 
-  <!-- 30 : AI CREATE -->
-  <section class="slide" data-section="form" data-anim data-min="1" data-sid="form-13">
-    <div class="slide-inner wide">
-      <span class="eyebrow">05 &middot; Design</span>
-      <h2 class="slide-title">Describe the form, <span class="hl">get the form</span></h2>
-      <p class="lede">Consolidation made this possible. One builder means one generation target, so the model can emit a complete form with full feature support, which no fragmented system could have offered.</p>
-      <div class="showcase">
-        <div class="stage">
-          <div class="screen-frame" style="--art-max:22dvh;">
-            <div class="screen-chrome"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="url">Forms &middot; Create a form</span></div>
-            <img src="data:image/webp;base64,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" alt="Create form screen with prompt field 'Describe what your form is for, and AI will generate it instantly' and suggested prompts for Lead capture, Event registration, HR management" loading="lazy">
-          </div>
-        </div>
-        <div class="callout-row">
-          <div class="callout">
-            <div class="ring"><svg class="icon"><use href="#i-sparkle"/></svg></div>
-            <h4>Natural language start</h4>
-            <p>Users describe what they want in plain words instead of assembling fields by hand.</p>
-          </div>
-          <div class="callout">
-            <div class="ring"><svg class="icon"><use href="#i-bulb"/></svg></div>
-            <h4>A designed cold start</h4>
-            <p>Suggested prompts and a standard lead form template, so an empty prompt box is never the first thing you see.</p>
-          </div>
-          <div class="callout">
-            <div class="ring"><svg class="icon"><use href="#i-layers"/></svg></div>
-            <h4>Consistent with the platform</h4>
-            <p>The pattern follows the product's broader AI language rather than inventing a one off interaction just for forms.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-      <aside class="notes">
-        <p class="say">One builder means one target for AI.</p>
-        <ul>
-          <li>Describe the form in plain words and get a complete one, using everything the builder supports.</li>
-          <li>No empty box: suggested prompts and a standard lead form template are on the first screen.</li>
-          <li>It follows the product’s AI language instead of a one off pattern for forms.</li>
-        </ul>
-        <p class="next" data-to="Built on a phone, filled on a">&rarr; “And all of it had to work on a phone.”</p>
-      </aside>
-  </section>
+  
   <!-- 33b : FU MOBILE -->
   <section class="slide" data-section="form" data-sid="form-mobile" data-anim data-min="1.5">
     <div class="slide-inner">
@@ -1984,6 +1868,7 @@
           <li>Participant 8: “I won’t use AI for minor edits... But I would for an entirely new form.”</li>
         </ul>
         <p class="demo"><b>Demo.</b> About 3 minutes. Click Try it live, describe a client intake form, let the checklist and preview build, then switch a template to show the fields stay put.</p>
+        <p class="next" data-to="Merging without breaking">&rarr; “Then the hard part: merging without breaking what was connected.”</p>
         <p class="next" data-to="The Kano study told me to re">&rarr; “Then a study told me to change the roadmap.”</p>
         <p class="next" data-to="What actually moved">&rarr; “Here’s what actually moved.”</p>
       </aside>
@@ -1991,62 +1876,7 @@
 
   
 
-  <!-- 34 : KANO -->
-  <section class="slide" data-section="form" data-anim data-min="1.5" data-sid="form-17">
-    <div class="slide-inner">
-      <span class="eyebrow">08 &middot; Delivery</span>
-      <h2 class="slide-title">The Kano study told me to <span class="hl">reorder the roadmap</span></h2>
-      <p class="lede">We ran the three candidate features past 11 respondents. The answer did not match the plan we'd already written.</p>
-      <div class="screen-two-col" style="margin-bottom:1.1rem;">
-        <div>
-          <div class="diagram" style="--art-max:34dvh;">
-            <svg viewBox="0 0 620 350" role="img" aria-label="Kano plot. Horizontal axis is the dissatisfaction index from zero to one hundred percent; vertical axis is the satisfaction index. Upper left quadrant is Attractive, upper right One dimensional, lower left Indifferent, lower right Must be. Conditional logic plots at thirty percent dissatisfaction and sixty percent satisfaction, and appointments in forms at ten and sixty. Both land in Attractive. Payments in forms plots at thirty three and twenty two, landing in Indifferent.">
-              <rect x="74" y="20" width="488" height="248" fill="var(--bg-raise)" stroke="var(--line)" stroke-width="2"/>
-              <line x1="318" y1="20" x2="318" y2="268" stroke="var(--line)" stroke-width="2" stroke-dasharray="6 5"/>
-              <line x1="74" y1="144" x2="562" y2="144" stroke="var(--line)" stroke-width="2" stroke-dasharray="6 5"/>
-              <g font-family="var(--font-body)" font-size="17" font-weight="700" fill="var(--muted)" letter-spacing="0.06em">
-                <text x="86" y="42">ATTRACTIVE</text>
-                <text x="550" y="42" text-anchor="end">ONE DIMENSIONAL</text>
-                <text x="86" y="258">INDIFFERENT</text>
-                <text x="550" y="258" text-anchor="end">MUST BE</text>
-              </g>
-              <g font-family="var(--font-body)" font-size="18" fill="var(--muted)">
-                <text x="318" y="308" text-anchor="middle">Dissatisfaction index: how much its absence hurts →</text>
-                <text x="40" y="144" text-anchor="middle" transform="rotate(-90 40 144)">Satisfaction index &#8594;</text>
-                <text x="74" y="290" text-anchor="middle">0%</text>
-                <text x="562" y="290" text-anchor="middle">100%</text>
-              </g>
-              <circle cx="220" cy="115" r="10" fill="var(--accent)"/>
-              <text x="236" y="108" font-family="var(--font-body)" font-size="21" font-weight="700" fill="var(--accent)">Conditional logic</text>
-              <circle cx="123" cy="115" r="9" fill="var(--accent-2)"/>
-              <text x="123" y="142" text-anchor="middle" font-family="var(--font-body)" font-size="20" font-weight="600" fill="var(--accent-2)">Appointments</text>
-              <circle cx="235" cy="209" r="9" fill="var(--muted)"/>
-              <text x="250" y="216" font-family="var(--font-body)" font-size="20" font-weight="600" fill="var(--muted)">Payments</text>
-            </svg>
-          </div>
-          <p class="screen-caption">The category is a read off, not a verdict: high satisfaction with low dissatisfaction is Attractive; low on both is Indifferent. n=11.</p>
-        </div>
-        <div class="col">
-          <h3>What the three scored</h3>
-          <ul style="margin-bottom:0.9rem;">
-            <li><span class="mark" style="color:var(--accent);">#1</span><strong style="color:var(--ink);">Conditional logic</strong>: Attractive. Importance 8.0, satisfaction 60%, dissatisfaction 30%. Highest of the three and noticeably missed when absent.</li>
-            <li><span class="mark" style="color:var(--accent-2);">#2</span><strong style="color:var(--ink);">Appointments in forms</strong>: Attractive. Importance 5.7, satisfaction 60%, dissatisfaction 10%. A pure delighter: 6 of 11 wanted it, almost nobody misses it today.</li>
-            <li><span class="mark" style="color:var(--muted);">#3</span><strong style="color:var(--ink);">Payments in forms</strong>: Indifferent. Importance 6.1, satisfaction 22%, dissatisfaction 33%. Lowest return of the three; two respondents actively did not want it.</li>
-          </ul>
-        </div>
-      </div>
-      <p class="lede" style="font-size:0.82rem;">Our roadmap had appointments in phase 3 and checkout in phase 4, and conditional logic wasn't on it at all, even though the survey ranked it highest among the features we didn&rsquo;t already have, <em>and</em> it ranked first here. So I took the results to leadership with the study behind them, and the roadmap changed: conditional logic moved up, and the payments phase came out.</p>
-    </div>
-      <aside class="notes">
-        <p class="say">The Kano study didn’t match the plan we’d written, so I changed the plan.</p>
-        <ul>
-          <li>Conditional logic came out on top, and it wasn’t on the roadmap at all. Appointments were a delighter. Users were indifferent to payments.</li>
-          <li>I took it to leadership with the study behind it. Conditional logic moved up, and the payments phase came out.</li>
-          <li>It’s 11 people, so I treat the categories as a read, not a verdict.</li>
-        </ul>
-        <p class="next" data-to="Merging without breaking">&rarr; “Then the hard part: merging without breaking what was connected.”</p>
-      </aside>
-  </section>
+  
   <!-- HCP : MERGING SAFELY -->
   <section class="slide" data-section="form" data-anim data-min="1.5" data-sid="hcp-merge">
     <div class="slide-inner">
@@ -2243,41 +2073,14 @@
           <li>One builder instead of seven: <b>50%</b> lower forms engineering and support cost. 12 of 32 legacy endpoints addressed.</li>
           <li>Still owed: adoption of the three features and support tickets per month. Say it plainly.</li>
         </ul>
+        <p class="next" data-to="Build once, flow everywhere">&rarr; “Here’s how I’d bring this to Housecall Pro.”</p>
         <p class="next" data-to="And the number I never set">&rarr; “Which brings me to the number I never set.”</p>
         <p class="next" data-to="Three things I carry">&rarr; “That’s the work. Here’s what carries across it.”</p>
         <p class="next">&rarr; “That’s Form Unification.”</p>
       </aside>
   </section>
 
-  <!-- 37 : IMPACT FU -->
-  <section class="slide" data-section="form" data-anim data-min="1.25" data-sid="form-21">
-    <div class="slide-inner">
-      <span class="eyebrow">09 &middot; Impact</span>
-      <h2 class="slide-title">And the number I <span class="hl">never set</span></h2>
-      <p class="lede">This is the number that isn&rsquo;t on the last slide, and it&rsquo;s mine.</p>
-      <div class="statcards" style="margin-bottom:1.4rem;">
-        <div class="statcard hi">
-          <div class="sc-icon"><svg class="icon"><use href="#i-x-circle"/></svg></div>
-          <div class="sc-value">XX%</div>
-          <div class="sc-label">Three of the four success metrics on the initiative were written &ldquo;&ge; XX%&rdquo; and never filled in. That&rsquo;s the part I own: the targets I had the authority to set and didn&rsquo;t.</div>
-          <div class="sc-bar"><span style="--v:0%"></span></div>
-        </div>
-      </div>
-      <div class="quote">I set a baseline for usability and never set one for adoption. So I can tell you the most used form got worse and that round two reached a SUS of 89, past the 80+ bar. I can also tell you 79% of form users created a form in the new builder within three months, but not whether that hit a target, because we never agreed one. Next time the number goes in the doc before the designs do.</div>
-      <p class="lede" style="font-size:0.82rem; margin-top:1rem;">That&rsquo;s a habit change, and you can check it: on Business Listing I set the target before I drew a single screen: an A grade, and don&rsquo;t regress it. That target became a line item in a procurement scorecard.</p>
-    </div>
-      <aside class="notes">
-        <p class="say">This one’s on me.</p>
-        <ul>
-          <li>Three of four success metrics were written as “XX%” and never filled in. I had the authority to set them and didn’t.</li>
-          <li>I baselined usability but not adoption. Usability cleared its bar: SUS 89 against an 80+ target. Adoption had none, so I can’t say whether 79% was good.</li>
-          <li>I changed the habit. On Business Listing, I set the target before I drew a single screen: an A grade, and don’t regress it.</li>
-        </ul>
-        <p class="next" data-to="Build once, flow everywhere">&rarr; “Here’s how I’d bring this to Housecall Pro.”</p>
-        <p class="next" data-to="Three things I carry">&rarr; “That’s the work. Here’s what carries across it.”</p>
-        <p class="next">&rarr; “That’s Form Unification.”</p>
-      </aside>
-  </section>
+  
   <!-- HCP : BUILD ONCE, FLOW EVERYWHERE -->
   <section class="slide" data-section="form" data-anim data-min="2" data-sid="hcp-flow">
     <div class="slide-inner">
@@ -2335,6 +2138,7 @@
           <li>It’s the same pattern our forms testing backed: people want AI to start, not to finish.</li>
           <li>And the three things I’d learn first: who builds forms today, what must be the same everywhere, and where a lead goes now.</li>
         </ul>
+        <p class="next" data-to="Business Listing">&rarr; “Now a quick share of a second project, where the system was someone else’s.”</p>
         <p class="next" data-to="Three things I carry">&rarr; “That’s the work. Here’s what carries across it.”</p>
       </aside>
   </section>
@@ -3639,13 +3443,13 @@
   /* ── the interview plan ─────────────────────────────────────────────────── */
   var PROJECTS = ['form', 'branding', 'business'];
   var PLAN_STORE = 'portfolio-hcp-plan-v1';
-  var DEFAULT_PLAN = { form:'deep', business:'off', branding:'off' };
+  var DEFAULT_PLAN = { form:'deep', business:'quick', branding:'off' };
   // The talk is timed for a one hour review: 45 to 50 minutes, then 10 for questions.
   var TIMED = true;
   var TARGET = [45, 50];
   var MODES = ['deep', 'quick', 'off'];
   var RANK = { deep:0, quick:1, off:2 };
-  var PLAN_LABEL = { deep:'Deep dive', quick:'Quick look', off:'For questions' };
+  var PLAN_LABEL = { deep:'Deep dive', quick:'Quick share', off:'For questions' };
   var planFromLink = false;
 
   function validPlan(p){
@@ -3717,7 +3521,7 @@
       var n = { deep:0, quick:0, off:0 };
       PROJECTS.forEach(function(k){ n[plan[k]]++; });
       line.textContent =
-        (n.deep === 1 && n.quick === 1) ? 'Today I\u2019ll go deep on one, take a quick look at a second, and keep the third for your questions.' :
+        (n.deep === 1 && n.quick === 1) ? 'Today I\u2019ll go deep on one, then a quick share of the other.' :
         (n.deep === 1 && n.quick === 0 && n.off === 2) ? 'Today I\u2019ll go deep on one, and keep the other for your questions.' :
         (n.deep === 1 && n.quick === 2) ? 'Today I\u2019ll go deep on one and take a quick look at the other two.' :
         (n.deep === 0 && n.quick > 0) ? 'Today I\u2019ll take a quick look at ' + (n.quick === 1 ? 'one' : n.quick === 2 ? 'two' : 'all three') + (n.off ? ', and keep the rest for your questions.' : '.') :
