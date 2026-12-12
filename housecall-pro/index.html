@@ -1271,6 +1271,17 @@
   .goal-col li{ margin-bottom:0.4rem; }
   .goal-biz{ margin-top:1.4rem; font-size:0.86rem; color:var(--ink-dim); }
   .goal-biz b{ color:var(--ink); }
+
+  .comp-split{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.1fr); gap:2.6rem; margin-top:1.3rem; align-items:start; }
+  .comp-kind{ border-top:2px solid var(--accent); padding-top:0.8rem; margin-bottom:1.2rem; }
+  .comp-kind h3{ font-size:1rem; font-weight:600; color:var(--ink); margin-bottom:0.3rem; }
+  .comp-kind p{ font-size:0.86rem; color:var(--ink-dim); line-height:1.5; }
+  .comp-table{ border-radius:12px; overflow:hidden; background:var(--bg-raise); }
+  .ct-row{ display:grid; grid-template-columns:1.3fr 0.6fr 1.3fr; gap:0.8rem; padding:0.7rem 1rem; border-top:1px solid var(--line); font-size:0.88rem; color:var(--ink); align-items:center; }
+  .ct-head{ border-top:0; font-size:0.72rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--accent); font-weight:600; }
+  .ct-row b{ font-weight:600; } .ct-row b.bad{ color:#c2410c; }
+  .comp-gap{ margin-top:1.2rem; font-size:0.88rem; color:var(--ink-dim); }
+  .comp-gap b{ color:var(--accent); }
 </style>
 
 <svg style="position:absolute; width:0; height:0; overflow:hidden;" aria-hidden="true">
@@ -1506,12 +1517,10 @@
       <aside class="notes">
         <p class="say">Form Unification: seven form builders, one designer, and a rebuild I argued against.</p>
       </aside>
-  </section>
-
-  <!-- 19 : AT A GLANCE (FU) -->
-  <section class="slide" data-section="form" data-anim data-quick data-min="2" data-sid="form-2">
+  </section><!-- 19 : AT A GLANCE (FU) -->
+  <section class="slide" data-section="form" data-anim data-quick data-min="1.5" data-sid="form-2">
     <div class="slide-inner">
-      <span class="eyebrow">At a glance</span>
+      <span class="eyebrow">Summary</span>
       <h2 class="slide-title">Merging seven form builders <span class="hl">into one</span></h2>
       <div class="glance-facts">
         <div><b>Role</b>Sole designer, end to end</div>
@@ -1565,11 +1574,10 @@
         </ul>
         <p class="next" data-to="How it started">&rarr; “First, how it started.”</p>
       </aside>
-  </section>
-  <!-- HCP : FORMS CONTEXT -->
+  </section><!-- HCP : FORMS CONTEXT -->
   <section class="slide" data-section="form" data-anim data-min="1.25" data-sid="hcp-context">
     <div class="slide-inner">
-      <span class="eyebrow">01 &middot; Context</span>
+      <span class="eyebrow">01 &middot; How it started</span>
       <h2 class="slide-title">How it <span class="hl">started</span></h2>
       <div class="hs-split">
         <div class="hs-reasons">
@@ -1592,15 +1600,12 @@
           <li>It started as seven builders and no owner.</li>
           <li>Why now: leadership wanted to retire the legacy automation builder, and that meant retiring the legacy form builder first.</li>
         </ul>
-        <p class="next" data-to="Seven ways to build a form,">&rarr; “So what did that look like for users?”</p>
+        <p class="next" data-to="Seven ways to build a form,">&rarr; “Here’s where things stood.”</p>
       </aside>
-  </section>
-  
-
-  <!-- 20 : WHY THIS WORK -->
+  </section><!-- 20 : WHY THIS WORK -->
   <section class="slide" data-section="form" data-anim data-quick data-min="1.5" data-sid="form-3">
     <div class="slide-inner">
-      <span class="eyebrow">02 &middot; Problem</span>
+      <span class="eyebrow">02 &middot; Current status</span>
       <h2 class="slide-title">Seven ways to build a form, <span class="hl">and users still left</span></h2>
       <div class="cards" style="margin-bottom:1.4rem;">
         <div class="card"><div class="num"><svg class="icon"><use href="#i-scatter"/></svg></div><h3>Seven builders, no single owner</h3><p>Four live products and three legacy ones, each with its own UX. My team owned three of them and four other teams owned one each, so every improvement got rebuilt per builder or shipped to just one. No single team owned the whole problem, so I took it on.</p></div>
@@ -1617,34 +1622,12 @@
           <li>Users couldn’t tell the builders apart, and a quarter of survey respondents built forms in a general purpose form tool instead.</li>
           <li>The quote says it: “I thought web forms ARE public forms.”</li>
         </ul>
-        <p class="next" data-to="Not one form cleared the bar">&rarr; “The first thing I did was look at the numbers.”</p>
-      </aside>
-  </section>
-
-  
-
-  <!-- 22 : THE BASELINE -->
-  <section class="slide" data-section="form" data-anim data-min="1.5" data-sid="form-5">
-    <div class="slide-inner">
-      <span class="eyebrow">02 &middot; Problem</span>
-      <h2 class="slide-title">Not one form cleared the bar. <span class="hl">One had gotten worse.</span></h2>
-      <p class="lede">Before I drew anything, I ran SUS testing on every form. This is what the product was actually worth to users.</p>
-      <p class="lede">Only one form hit its target, and the most used one, the internal form, scored lower after its rebuild than before. That&rsquo;s the sentence that started the project.</p>
-      <div class="sus-chart"><div class="sus-title">SUS by form, legacy and current</div><div class="sus-legend"><span><i class="old"></i>Legacy form</span><span><i class="new"></i>Current form</span><span><i class="tgt"></i>Target 80+, an A grade</span></div><div class="sus-row"><div class="sus-name">Landing page form</div><div class="sus-track"><span class="sus-none">No legacy score</span><span class="sus-line"><span class="sus-bar new" style="width:71.3%"><b class="sus-val">71.3</b></span></span><span class="sus-target"></span></div></div><div class="sus-row"><div class="sus-name">Public form</div><div class="sus-track"><span class="sus-line"><span class="sus-bar old" style="width:50.3%"><b class="sus-val">50.3</b></span></span><span class="sus-line"><span class="sus-bar new" style="width:69.0%"><b class="sus-val">69.0</b></span></span><span class="sus-target"></span></div></div><div class="sus-row worse"><div class="sus-name">Internal form<span class="sus-flag">Got worse</span></div><div class="sus-track"><span class="sus-line"><span class="sus-bar old" style="width:47.8%"><b class="sus-val">47.8</b></span></span><span class="sus-line"><span class="sus-bar new" style="width:44.4%"><b class="sus-val">44.4</b></span></span><span class="sus-target"></span></div></div><div class="sus-row"><div class="sus-name">Checkout form</div><div class="sus-track"><span class="sus-line"><span class="sus-bar old" style="width:61.4%"><b class="sus-val">61.4</b></span></span><span class="sus-line"><span class="sus-bar new" style="width:76.5%"><b class="sus-val">76.5</b></span></span><span class="sus-target"></span></div></div><p class="sus-note">No form reaches the SUS target. The one goal met was the public form’s friendliness score, a separate scale.</p></div>
-    </div>
-      <aside class="notes">
-        <p class="say">Before I drew anything, I ran SUS testing on every form.</p>
-        <ul>
-          <li>Only one form hits its goal. The target is SUS 80+, which is an A.</li>
-          <li>The internal form, the one used most, scored lower after its rebuild than before. It got worse. That sentence started the project.</li>
-          <li>If asked: SUS runs 0 to 100, friendliness is a separate 7 point scale. A starting line, not a scoreboard.</li>
-        </ul>
-        <p class="next" data-to="First, what we already had">&rarr; “Before designing anything, I looked at what we already had.”</p>
+        <p class="next" data-to="First, what we already had">&rarr; “So I looked at everything we already had.”</p>
       </aside>
   </section><!-- 21 : MY ROLE -->
   <section class="slide" data-section="form" data-anim data-quick data-min="1.5" data-sid="form-4">
     <div class="slide-inner">
-      <span class="eyebrow">03 &middot; Research</span>
+      <span class="eyebrow">02 &middot; Current status</span>
       <h2 class="slide-title">First, what we <span class="hl">already had</span></h2>
       <p class="lede">Before designing anything, I looked hard at the current state: what we already knew, and what the platform already did.</p>
       <div class="have-grid">
@@ -1663,12 +1646,30 @@
           <li>The data underneath was already sound. The mess was in what users saw, and that’s what argued down the rebuild.</li>
           <li>And what we already knew: studies since 2020, each in its own folder. Side by side, they showed the problem was structural.</li>
         </ul>
+        <p class="next" data-to="Not one form cleared the bar">&rarr; “Then discovery, starting with how usable each form was.”</p>
+      </aside>
+  </section><!-- 22 : THE BASELINE -->
+  <section class="slide" data-section="form" data-anim data-min="1.5" data-sid="form-5">
+    <div class="slide-inner">
+      <span class="eyebrow">03 &middot; Discovery</span>
+      <h2 class="slide-title">Not one form cleared the bar. <span class="hl">One had gotten worse.</span></h2>
+      <p class="lede">Before I drew anything, I ran SUS testing on every form. This is what the product was actually worth to users.</p>
+      <p class="lede">Only one form hit its target, and the most used one, the internal form, scored lower after its rebuild than before. That&rsquo;s the sentence that started the project.</p>
+      <div class="sus-chart"><div class="sus-title">SUS by form, legacy and current</div><div class="sus-legend"><span><i class="old"></i>Legacy form</span><span><i class="new"></i>Current form</span><span><i class="tgt"></i>Target 80+, an A grade</span></div><div class="sus-row"><div class="sus-name">Landing page form</div><div class="sus-track"><span class="sus-none">No legacy score</span><span class="sus-line"><span class="sus-bar new" style="width:71.3%"><b class="sus-val">71.3</b></span></span><span class="sus-target"></span></div></div><div class="sus-row"><div class="sus-name">Public form</div><div class="sus-track"><span class="sus-line"><span class="sus-bar old" style="width:50.3%"><b class="sus-val">50.3</b></span></span><span class="sus-line"><span class="sus-bar new" style="width:69.0%"><b class="sus-val">69.0</b></span></span><span class="sus-target"></span></div></div><div class="sus-row worse"><div class="sus-name">Internal form<span class="sus-flag">Got worse</span></div><div class="sus-track"><span class="sus-line"><span class="sus-bar old" style="width:47.8%"><b class="sus-val">47.8</b></span></span><span class="sus-line"><span class="sus-bar new" style="width:44.4%"><b class="sus-val">44.4</b></span></span><span class="sus-target"></span></div></div><div class="sus-row"><div class="sus-name">Checkout form</div><div class="sus-track"><span class="sus-line"><span class="sus-bar old" style="width:61.4%"><b class="sus-val">61.4</b></span></span><span class="sus-line"><span class="sus-bar new" style="width:76.5%"><b class="sus-val">76.5</b></span></span><span class="sus-target"></span></div></div><p class="sus-note">No form reaches the SUS target. The one goal met was the public form’s friendliness score, a separate scale.</p></div>
+    </div>
+      <aside class="notes">
+        <p class="say">Before I drew anything, I ran SUS testing on every form.</p>
+        <ul>
+          <li>Only one form hits its goal. The target is SUS 80+, which is an A.</li>
+          <li>The internal form, the one used most, scored lower after its rebuild than before. It got worse. That sentence started the project.</li>
+          <li>If asked: SUS runs 0 to 100, friendliness is a separate 7 point scale. A starting line, not a scoreboard.</li>
+        </ul>
         <p class="next" data-to="What 25 users told us">&rarr; “Then I asked users directly.”</p>
       </aside>
   </section><!-- 24 : THE SURVEY -->
   <section class="slide" data-section="form" data-anim data-min="1.25" data-sid="form-7">
     <div class="slide-inner">
-      <span class="eyebrow">03 &middot; Research</span>
+      <span class="eyebrow">03 &middot; Discovery</span>
       <h2 class="slide-title">What <span class="hl">25 users</span> told us</h2>
       <p class="lede">A survey I ran myself: partners, power Classic users, and Pro/Max users.</p>
       <div class="two-col" style="margin-bottom:1.2rem;">
@@ -1699,13 +1700,70 @@
           <li><b>52%</b> create or edit a form weekly. Lead generation is 62% of public form use; HR and admin is 62% of internal use.</li>
           <li><b>64%</b> were very confident building a form. Confidence collapsed at getting it onto their own site, which took handwritten HTML.</li>
         </ul>
-        <p class="next" data-to="What we set out">&rarr; “So here’s what we set out to change.”</p>
+        <p class="next" data-to="Eight competitors">&rarr; “Then I looked at the market.”</p>
       </aside>
   </section>
-  <!-- HCP : GOALS -->
+  <section class="slide" data-section="form" data-anim data-min="1.25" data-sid="hcp-comp">
+    <div class="slide-inner">
+      <span class="eyebrow">03 &middot; Discovery</span>
+      <h2 class="slide-title">Eight competitors, <span class="hl">one builder each</span></h2>
+      <p class="lede">I compared us with four sales and marketing platforms and four form only tools, feature by feature.</p>
+      <div class="comp-split">
+        <div class="comp-kinds">
+          <div class="comp-kind"><h3>Sales and marketing platforms</h3><p>Built for lead generation and automation, with basic forms. Their strength is one builder for every use case, tied to campaigns and reporting.</p></div>
+          <div class="comp-kind"><h3>Form only tools</h3><p>Full control over the form: multi step, conditional logic, hidden fields, several payment processors and strong spam protection.</p></div>
+        </div>
+        <div class="comp-table">
+          <div class="ct-row ct-head"><span></span><span>Us</span><span>The other eight</span></div>
+          <div class="ct-row"><span>Form builders</span><b class="bad">7</b><b>1 each</b></div>
+          <div class="ct-row"><span>Conditional logic</span><b class="bad">No</b><b>6 of 8</b></div>
+          <div class="ct-row"><span>File upload</span><b class="bad">No</b><b>6 of 8</b></div>
+          <div class="ct-row"><span>AI form generator</span><b class="bad">No</b><b>3 of 8, 2 more limited</b></div>
+        </div>
+      </div>
+      <p class="comp-gap"><b>The opening:</b> two of the biggest all in one platforms had no AI form builder yet. One builder was what would let us ship one.</p>
+    </div>
+      <aside class="notes">
+        <p class="say">Then the market: eight competitors, and every one of them had a single form builder.</p>
+        <ul>
+          <li>Four sales and marketing platforms: basic forms, but one builder for everything, tied to campaigns.</li>
+          <li>Four form only tools: full control, conditional logic, multi step, payments and spam protection.</li>
+          <li>We had seven builders, no conditional logic, no file upload and no AI form generator.</li>
+          <li>The gap to exploit: two of the biggest all in one platforms had no AI form builder yet.</li>
+        </ul>
+        <p class="next" data-to="What users ranked">&rarr; “Here’s what it all told us.”</p>
+      </aside>
+  </section><!-- 27 : WHAT USERS WANT -->
+  <section class="slide" data-section="form" data-anim data-min="1.25" data-sid="form-10">
+    <div class="slide-inner">
+      <span class="eyebrow">04 &middot; Insights &amp; decisions</span>
+      <h2 class="slide-title">What users ranked, <span class="hl">what we weighted</span></h2>
+      <p class="lede">Share of survey respondents ranking each feature in their top three, set against an independent weighted score from the workshop.</p>
+      <div class="panel" style="margin-bottom:0.7rem;">
+      <div class="panel-head"><h4>Top three feature ranking · Jan 2025 survey · n=13 of 25</h4><span class="aff">&middot;&middot;&middot;</span></div>
+      <div class="barlist">
+        <div class="brow hi" style="--v:100%;"><div><div class="blabel">Hidden fields <span style="color:var(--muted);">&middot; workshop weighted score 11</span></div><div class="btrack"><span class="bfill"></span></div></div><div class="bval">46%</div></div>
+        <div class="brow hi" style="--v:100%;"><div><div class="blabel">Copy unstyled HTML <span style="color:var(--muted);">&middot; weighted score 8</span></div><div class="btrack"><span class="bfill"></span></div></div><div class="bval">46%</div></div>
+        <div class="brow hi" style="--v:83%;"><div><div class="blabel">Apply tags from field selections <span style="color:var(--muted);">&middot; weighted score 5</span></div><div class="btrack"><span class="bfill"></span></div></div><div class="bval">39%</div></div>
+        <div class="brow" style="--v:67%;"><div><div class="blabel">Conditional fields <span style="color:var(--muted);">&middot; weighted score 8</span></div><div class="btrack"><span class="bfill"></span></div></div><div class="bval">31%</div></div>
+        <div class="brow" style="--v:50%;"><div><div class="blabel">Thank you page from a landing page <span style="color:var(--muted);">&middot; weighted score 5</span></div><div class="btrack"><span class="bfill"></span></div></div><div class="bval">23%</div></div>
+        <div class="brow dim" style="--v:33%;"><div><div class="blabel">Insert merge fields in long text <span style="color:var(--muted);">&middot; weighted score 12</span></div><div class="btrack"><span class="bfill"></span></div></div><div class="bval">15%</div></div>
+      </div>
+      </div>
+      <p class="lede" style="font-size:0.82rem;">The three blue bars became the roadmap. The last row is the interesting one: the workshop scored merge fields joint highest of all twenty nine, and users barely mentioned it. Internal weighting and user priority are not the same signal.</p>
+    </div>
+      <aside class="notes">
+        <p class="say">Users and our own workshop disagreed, and that gap is the insight.</p>
+        <ul>
+          <li>The blue bars, hidden fields, copy and embed HTML, and tags from field selections, became the roadmap.</li>
+          <li>Merge fields scored joint highest of 29 in our workshop, and only 15% of users ranked them. Internal weighting isn’t user priority.</li>
+        </ul>
+        <p class="next" data-to="What we set out">&rarr; “So here’s what we set out to change.”</p>
+      </aside>
+  </section><!-- HCP : GOALS -->
   <section class="slide" data-section="form" data-anim data-min="1.25" data-sid="hcp-goals">
     <div class="slide-inner">
-      <span class="eyebrow">04 &middot; Goals</span>
+      <span class="eyebrow">04 &middot; Insights &amp; decisions</span>
       <h2 class="slide-title">What we set out <span class="hl">to change</span></h2>
       <p class="lede">One builder, designed for the three groups who build forms on the platform.</p>
       <div class="goal-cols">
@@ -1732,24 +1790,90 @@
           <li>Franchises: head office sets the form once, and each location differs only where it has to.</li>
           <li>For the business, one builder instead of seven and one team that owns forms.</li>
         </ul>
-        <p class="next" data-to="Inside the unified builder">&rarr; “Here’s the builder we designed.”</p>
+        <p class="next" data-to="The Kano study told me to reorder">&rarr; “Then the roadmap, and getting leadership behind it.”</p>
       </aside>
-  </section>
-
-  
-
-  
-
-  
-
-    
-
-  
-
-  <!-- 29 : INSIDE THE BUILDER -->
+  </section><!-- 34 : KANO -->
+  <section class="slide" data-section="form" data-anim data-min="1.5" data-sid="form-17">
+    <div class="slide-inner">
+      <span class="eyebrow">05 &middot; Roadmap &amp; alignment</span>
+      <h2 class="slide-title">The Kano study told me to <span class="hl">reorder the roadmap</span></h2>
+      <p class="lede">We ran the three candidate features past 11 respondents. The answer did not match the plan we'd already written.</p>
+      <div class="screen-two-col" style="margin-bottom:1.1rem;">
+        <div>
+          <div class="diagram" style="--art-max:34dvh;">
+            <svg viewBox="0 0 620 350" role="img" aria-label="Kano plot. Horizontal axis is the dissatisfaction index from zero to one hundred percent; vertical axis is the satisfaction index. Upper left quadrant is Attractive, upper right One dimensional, lower left Indifferent, lower right Must be. Conditional logic plots at thirty percent dissatisfaction and sixty percent satisfaction, and appointments in forms at ten and sixty. Both land in Attractive. Payments in forms plots at thirty three and twenty two, landing in Indifferent.">
+              <rect x="74" y="20" width="488" height="248" fill="var(--bg-raise)" stroke="var(--line)" stroke-width="2"/>
+              <line x1="318" y1="20" x2="318" y2="268" stroke="var(--line)" stroke-width="2" stroke-dasharray="6 5"/>
+              <line x1="74" y1="144" x2="562" y2="144" stroke="var(--line)" stroke-width="2" stroke-dasharray="6 5"/>
+              <g font-family="var(--font-body)" font-size="17" font-weight="700" fill="var(--muted)" letter-spacing="0.06em">
+                <text x="86" y="42">ATTRACTIVE</text>
+                <text x="550" y="42" text-anchor="end">ONE DIMENSIONAL</text>
+                <text x="86" y="258">INDIFFERENT</text>
+                <text x="550" y="258" text-anchor="end">MUST BE</text>
+              </g>
+              <g font-family="var(--font-body)" font-size="18" fill="var(--muted)">
+                <text x="318" y="308" text-anchor="middle">Dissatisfaction index: how much its absence hurts →</text>
+                <text x="40" y="144" text-anchor="middle" transform="rotate(-90 40 144)">Satisfaction index &#8594;</text>
+                <text x="74" y="290" text-anchor="middle">0%</text>
+                <text x="562" y="290" text-anchor="middle">100%</text>
+              </g>
+              <circle cx="220" cy="115" r="10" fill="var(--accent)"/>
+              <text x="236" y="108" font-family="var(--font-body)" font-size="21" font-weight="700" fill="var(--accent)">Conditional logic</text>
+              <circle cx="123" cy="115" r="9" fill="var(--accent-2)"/>
+              <text x="123" y="142" text-anchor="middle" font-family="var(--font-body)" font-size="20" font-weight="600" fill="var(--accent-2)">Appointments</text>
+              <circle cx="235" cy="209" r="9" fill="var(--muted)"/>
+              <text x="250" y="216" font-family="var(--font-body)" font-size="20" font-weight="600" fill="var(--muted)">Payments</text>
+            </svg>
+          </div>
+          <p class="screen-caption">The category is a read off, not a verdict: high satisfaction with low dissatisfaction is Attractive; low on both is Indifferent. n=11.</p>
+        </div>
+        <div class="col">
+          <h3>What the three scored</h3>
+          <ul style="margin-bottom:0.9rem;">
+            <li><span class="mark" style="color:var(--accent);">#1</span><strong style="color:var(--ink);">Conditional logic</strong>: Attractive. Importance 8.0, satisfaction 60%, dissatisfaction 30%. Highest of the three and noticeably missed when absent.</li>
+            <li><span class="mark" style="color:var(--accent-2);">#2</span><strong style="color:var(--ink);">Appointments in forms</strong>: Attractive. Importance 5.7, satisfaction 60%, dissatisfaction 10%. A pure delighter: 6 of 11 wanted it, almost nobody misses it today.</li>
+            <li><span class="mark" style="color:var(--muted);">#3</span><strong style="color:var(--ink);">Payments in forms</strong>: Indifferent. Importance 6.1, satisfaction 22%, dissatisfaction 33%. Lowest return of the three; two respondents actively did not want it.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="lede" style="font-size:0.82rem;">Our roadmap had appointments in phase 3 and checkout in phase 4, and conditional logic wasn't on it at all, even though the survey ranked it highest among the features we didn&rsquo;t already have, <em>and</em> it ranked first here. So I took the results to leadership with the study behind them, and the roadmap changed: conditional logic moved up, and the payments phase came out.</p>
+    </div>
+      <aside class="notes">
+        <p class="say">The Kano study didn’t match the plan we’d written, so I changed the plan.</p>
+        <ul>
+          <li>Conditional logic came out on top, and it wasn’t on the roadmap at all. Appointments were a delighter. Users were indifferent to payments.</li>
+          <li>I took it to leadership with the study behind it. Conditional logic moved up, and the payments phase came out.</li>
+          <li>It’s 11 people, so I treat the categories as a read, not a verdict.</li>
+        </ul>
+        <p class="next" data-to="Merging without breaking">&rarr; “And getting every team aligned on the merge.”</p>
+      </aside>
+  </section><!-- HCP : MERGING SAFELY -->
+  <section class="slide" data-section="form" data-anim data-min="1.5" data-sid="hcp-merge">
+    <div class="slide-inner">
+      <span class="eyebrow">05 &middot; Roadmap &amp; alignment</span>
+      <h2 class="slide-title">Merging without breaking <span class="hl">what was connected</span></h2>
+      <p class="lede">Every builder had automations, pages and payments wired into it. The merge had to be invisible to all of them.</p>
+      <div class="cards">
+        <div class="card"><div class="num"><svg class="icon"><use href="#i-shield"/></svg></div><h3>Keep the backend</h3><p>The data models were sound, so I merged the UI on top of them. Whatever was connected to a form kept working.</p></div>
+        <div class="card"><div class="num"><svg class="icon"><use href="#i-swap"/></svg></div><h3>Map old to new</h3><p>Each old builder mapped to a form type in the new one, so people found their forms where they expected them.</p></div>
+        <div class="card"><div class="num"><svg class="icon"><use href="#i-layers"/></svg></div><h3>Ship in stages</h3><p>The two closest, public and internal, went first. The rest followed in the order users ranked it.</p></div>
+        <div class="card"><div class="num"><svg class="icon"><use href="#i-users"/></svg></div><h3>Bring the owners in</h3><p>Four other teams owned a builder each. I won over the checkout team first, before designing into their surface.</p></div>
+      </div>
+    </div>
+      <aside class="notes">
+        <p class="say">The hard part of a merge is everything plugged into what you’re merging.</p>
+        <ul>
+          <li>Keep the backend: the data models were sound, so the UI moved and the connections didn’t.</li>
+          <li>Map old to new: each old builder became a form type in the new one.</li>
+          <li>Ship in stages: public and internal first, then the rest, in the order users ranked it.</li>
+          <li>Bring the owners in: four other teams each owned a builder. Checkout came first, because I couldn’t design into their surface without them.</li>
+        </ul>
+        <p class="next" data-to="Inside the unified builder">&rarr; “Then design and testing. Here’s the builder.”</p>
+      </aside>
+  </section><!-- 29 : INSIDE THE BUILDER -->
   <section class="slide" data-section="form" data-anim data-min="1" data-sid="form-12">
     <div class="slide-inner wide">
-      <span class="eyebrow">05 &middot; Design</span>
+      <span class="eyebrow">06 &middot; Design &amp; testing</span>
       <h2 class="slide-title">Inside the <span class="hl">unified builder</span></h2>
       <div class="split-panel">
         <div class="stage">
@@ -1780,15 +1904,11 @@
           <li>Colors, logo and fonts come from the Branding Center. That’s why both projects are in this deck.</li>
         </ul>
         <p class="next" data-to="Built on a phone">&rarr; “And it had to work on a phone.”</p>
-        <p class="next" data-to="Describe the form, get the f">&rarr; “And one builder unlocked something seven never could.”</p>
       </aside>
-  </section>
-
-  
-  <!-- 33b : FU MOBILE -->
+  </section><!-- 33b : FU MOBILE -->
   <section class="slide" data-section="form" data-sid="form-mobile" data-anim data-min="1.5">
     <div class="slide-inner">
-      <span class="eyebrow">05 &middot; Design</span>
+      <span class="eyebrow">06 &middot; Design &amp; testing</span>
       <h2 class="slide-title">Built on a phone, <span class="hl">filled on a phone</span></h2>
       <p class="lede">A form has two people holding a phone: the owner who makes it and the customer who fills it out. I designed the mobile flow for both, with the same builder, Thryv AI and templates as desktop.</p>
       <div class="media-two">
@@ -1825,14 +1945,12 @@
           <li>Fields sized for fingers: <b>52 pixel</b> fields with <b>16 pixel</b> text so iOS doesn’t zoom in, the right keyboard for each field, labels that float up, and Submit pinned in reach.</li>
         </ul>
         <p class="demo"><b>Demo.</b> If they’re hiring for mobile, about 1 minute. Click Try it live, tap an answer, let the draft build, then publish and open the share sheet.</p>
-        <p class="next" data-to="Round one went badly, and th">&rarr; “Then we tested it, and round one went badly.”</p>
+        <p class="next" data-to="Round one went badly">&rarr; “Then we tested it.”</p>
       </aside>
-  </section>
-
-  <!-- 31 : JUNE 2025 TEST -->
+  </section><!-- 31 : JUNE 2025 TEST -->
   <section class="slide" data-section="form" data-anim data-min="1.5" data-sid="form-14">
     <div class="slide-inner">
-      <span class="eyebrow">06 &middot; Testing</span>
+      <span class="eyebrow">06 &middot; Design &amp; testing</span>
       <h2 class="slide-title">Round one went badly, <span class="hl">and that was useful</span></h2>
       <p class="lede">June 2025. Moderated study on the builder, seven small business participants. Every one of them hit friction.</p>
       <div class="two-col" style="grid-template-columns: 1fr 1fr; margin-bottom:1.1rem;">
@@ -1864,14 +1982,12 @@
           <li>My favorite quote: “social means social media to me.” The fix was naming, because we’d inherited the old builders’ taxonomy.</li>
           <li>A bad first round is how you find this out cheaply.</li>
         </ul>
-        <p class="next" data-to="Round two: the merge was inv">&rarr; “A year later, we ran it again.”</p>
+        <p class="next" data-to="Round two: the merge was invisible">&rarr; “A year later, round two.”</p>
       </aside>
-  </section>
-
-  <!-- 32 : APRIL 2026 TEST -->
+  </section><!-- 32 : APRIL 2026 TEST -->
   <section class="slide" data-section="form" data-anim data-min="1.5" data-sid="form-15">
     <div class="slide-inner">
-      <span class="eyebrow">06 &middot; Testing</span>
+      <span class="eyebrow">06 &middot; Design &amp; testing</span>
       <h2 class="slide-title">Round two: the merge was invisible, <span class="hl">the front door wasn't</span></h2>
       <p class="lede">April 2026. Eight participants on the unified prototype, Keap customers and partners, across seven tasks scored out of 3. SUS came out at 89, an A grade.</p>
       <div class="two-col" style="grid-template-columns: 1.05fr 0.95fr; margin-bottom:1rem;">
@@ -1906,14 +2022,12 @@
           <li>Most people never noticed the public and internal split was gone. That was the goal.</li>
           <li>What didn’t work: finding Forms. People looked in Automations, Contacts, Sales and Reporting first.</li>
         </ul>
-        <p class="next" data-to="Nearly everyone will try AI">&rarr; “AI showed a very specific pattern.”</p>
+        <p class="next" data-to="Nearly everyone will try AI">&rarr; “The same study tested AI.”</p>
       </aside>
-  </section>
-
-  <!-- 33 : AI TRUST -->
-  <section class="slide" data-section="form" data-anim data-quick data-min="4" data-sid="form-16">
+  </section><!-- 33 : AI TRUST -->
+  <section class="slide" data-section="form" data-anim data-quick data-min="2.5" data-sid="form-16">
     <div class="slide-inner">
-      <span class="eyebrow">07 &middot; AI</span>
+      <span class="eyebrow">06 &middot; Design &amp; testing</span>
       <h2 class="slide-title">Nearly everyone will try AI <span class="hl">once</span></h2>
       <p class="lede">Which makes the first output the whole product. The study was blunt about it: stated enthusiasm won&rsquo;t survive a confusing first result.</p>
       <div class="media-two" style="margin-bottom:1.1rem;">
@@ -1947,44 +2061,12 @@
           <li>Participant 8: “I won’t use AI for minor edits... But I would for an entirely new form.”</li>
         </ul>
         <p class="demo"><b>Demo.</b> About 3 minutes. Click Try it live, describe a client intake form, let the checklist and preview build, then switch a template to show the fields stay put.</p>
-        <p class="next" data-to="Merging without breaking">&rarr; “Then the hard part: merging without breaking what was connected.”</p>
-        <p class="next" data-to="The Kano study told me to re">&rarr; “Then a study told me to change the roadmap.”</p>
-        <p class="next" data-to="What actually moved">&rarr; “Here’s what actually moved.”</p>
-      </aside>
-  </section>
-
-  
-
-  
-  <!-- HCP : MERGING SAFELY -->
-  <section class="slide" data-section="form" data-anim data-min="1.5" data-sid="hcp-merge">
-    <div class="slide-inner">
-      <span class="eyebrow">08 &middot; Delivery</span>
-      <h2 class="slide-title">Merging without breaking <span class="hl">what was connected</span></h2>
-      <p class="lede">Every builder had automations, pages and payments wired into it. The merge had to be invisible to all of them.</p>
-      <div class="cards">
-        <div class="card"><div class="num"><svg class="icon"><use href="#i-shield"/></svg></div><h3>Keep the backend</h3><p>The data models were sound, so I merged the UI on top of them. Whatever was connected to a form kept working.</p></div>
-        <div class="card"><div class="num"><svg class="icon"><use href="#i-swap"/></svg></div><h3>Map old to new</h3><p>Each old builder mapped to a form type in the new one, so people found their forms where they expected them.</p></div>
-        <div class="card"><div class="num"><svg class="icon"><use href="#i-layers"/></svg></div><h3>Ship in stages</h3><p>The two closest, public and internal, went first. The rest followed in the order users ranked it.</p></div>
-        <div class="card"><div class="num"><svg class="icon"><use href="#i-users"/></svg></div><h3>Bring the owners in</h3><p>Four other teams owned a builder each. I won over the checkout team first, before designing into their surface.</p></div>
-      </div>
-    </div>
-      <aside class="notes">
-        <p class="say">The hard part of a merge is everything plugged into what you’re merging.</p>
-        <ul>
-          <li>Keep the backend: the data models were sound, so the UI moved and the connections didn’t.</li>
-          <li>Map old to new: each old builder became a form type in the new one.</li>
-          <li>Ship in stages: public and internal first, then the rest, in the order users ranked it.</li>
-          <li>Bring the owners in: four other teams each owned a builder. Checkout came first, because I couldn’t design into their surface without them.</li>
-        </ul>
         <p class="next" data-to="Where I changed direction">&rarr; “Not everything went to plan.”</p>
       </aside>
-  </section>
-
-  <!-- 35 : WHAT DIDN'T WORK -->
-  <section class="slide" data-section="form" data-anim data-min="1.5" data-sid="form-18">
+  </section><!-- 35 : WHAT DIDN'T WORK -->
+  <section class="slide" data-section="form" data-anim data-min="1" data-sid="form-18">
     <div class="slide-inner">
-      <span class="eyebrow">08 &middot; Delivery</span>
+      <span class="eyebrow">06 &middot; Design &amp; testing</span>
       <h2 class="slide-title">Where I <span class="hl">changed direction</span></h2>
       <p class="lede">A seven product consolidation doesn't run clean. The pivots are the interesting part.</p>
       <div class="compare dense">
@@ -2004,14 +2086,12 @@
           <li>Full AI creation: the MCP server wasn’t ready and users didn’t want it, so generation plus manual editing.</li>
           <li>Selling it with a deck: slides couldn’t do it. A high fidelity prototype got sign off in days.</li>
         </ul>
-        <p class="next" data-to="What shipped, and what’s nex">&rarr; “Here’s what shipped.”</p>
+        <p class="next" data-to="What shipped, and what">&rarr; “Now the results, starting with what shipped.”</p>
       </aside>
-  </section>
-
-  <!-- 36 : DELIVERY -->
+  </section><!-- 36 : DELIVERY -->
   <section class="slide" data-section="form" data-anim data-min="1" data-sid="form-19">
     <div class="slide-inner">
-      <span class="eyebrow">08 &middot; Delivery</span>
+      <span class="eyebrow">07 &middot; Results</span>
       <h2 class="slide-title">What shipped, and <span class="hl">what&rsquo;s next</span></h2>
       <div class="iconrows" style="margin-bottom:1.1rem;">
         <div class="iconrow">
@@ -2060,13 +2140,12 @@
           <li>One form service is replacing 32 legacy endpoints, and 12 are done.</li>
           <li>What I’d do differently: I fixed the builder before the front door. Navigation was the cheaper fix, and I’d do it first now.</li>
         </ul>
-        <p class="next" data-to="After launch">&rarr; “Shipping wasn’t the end of it.”</p>
+        <p class="next" data-to="After launch">&rarr; “After launch, we kept going.”</p>
       </aside>
-  </section>
-  <!-- HCP : AFTER LAUNCH -->
-  <section class="slide" data-section="form" data-anim data-min="1.25" data-sid="hcp-after">
+  </section><!-- HCP : AFTER LAUNCH -->
+  <section class="slide" data-section="form" data-anim data-min="1" data-sid="hcp-after">
     <div class="slide-inner">
-      <span class="eyebrow">08 &middot; Delivery</span>
+      <span class="eyebrow">07 &middot; Results</span>
       <h2 class="slide-title">After launch: hand off, track, <span class="hl">keep researching</span></h2>
       <div class="iconrows">
         <div class="iconrow">
@@ -2095,14 +2174,12 @@
           <li>A monthly data review put the numbers back into the backlog.</li>
           <li>And we kept researching: the follow up study with 8 people and the Kano with 11.</li>
         </ul>
-        <p class="next" data-to="What actually moved">&rarr; “So what actually moved?”</p>
+        <p class="next" data-to="What actually moved">&rarr; “Here’s what actually moved.”</p>
       </aside>
-  </section>
-
-  <!-- 36b : WHAT MOVED -->
+  </section><!-- 36b : WHAT MOVED -->
   <section class="slide" data-section="form" data-anim data-quick data-min="1.5" data-sid="form-20">
     <div class="slide-inner">
-      <span class="eyebrow">09 &middot; Impact</span>
+      <span class="eyebrow">07 &middot; Results</span>
       <h2 class="slide-title">What actually <span class="hl">moved</span></h2>
       <p class="lede">Two studies a year apart on the same flows, plus what the migration did.</p>
       <div class="movement" style="margin-bottom:0.8rem; gap:0.48rem;">
@@ -2153,17 +2230,11 @@
           <li>Still owed: adoption of the three features and support tickets per month. Say it plainly.</li>
         </ul>
         <p class="next" data-to="Build once, flow everywhere">&rarr; “Here’s how I’d bring this to Housecall Pro.”</p>
-        <p class="next" data-to="And the number I never set">&rarr; “Which brings me to the number I never set.”</p>
-        <p class="next" data-to="Three things I carry">&rarr; “That’s the work. Here’s what carries across it.”</p>
-        <p class="next">&rarr; “That’s Form Unification.”</p>
       </aside>
-  </section>
-
-  
-  <!-- HCP : BUILD ONCE, FLOW EVERYWHERE -->
+  </section><!-- HCP : BUILD ONCE, FLOW EVERYWHERE -->
   <section class="slide" data-section="form" data-anim data-min="2" data-sid="hcp-flow">
     <div class="slide-inner">
-      <span class="eyebrow">10 &middot; For Housecall Pro</span>
+      <span class="eyebrow">08 &middot; For Housecall Pro</span>
       <h2 class="slide-title">Build once, <span class="hl">flow everywhere</span> <span class="tag progress" style="vertical-align:middle;">Proposal</span></h2>
       <p class="lede">How I’d bring this to franchise brands, using the three rules I set for the Branding Center.</p>
       <div class="cards" style="margin-bottom:1.1rem;">
@@ -2182,13 +2253,12 @@
           <li>These are the same three rules the Branding Center runs on, and sixteen teams build on that today.</li>
           <li>Close with the caveat: I haven’t seen your data model, so I’d test this before I’d defend it.</li>
         </ul>
-        <p class="next" data-to="Where AI helps">&rarr; “And here’s where I think AI fits.”</p>
+        <p class="next" data-to="Where AI helps">&rarr; “And where AI helps.”</p>
       </aside>
-  </section>
-  <!-- HCP : WHERE AI HELPS -->
+  </section><!-- HCP : WHERE AI HELPS -->
   <section class="slide" data-section="form" data-anim data-min="1.5" data-sid="hcp-ai">
     <div class="slide-inner">
-      <span class="eyebrow">10 &middot; For Housecall Pro</span>
+      <span class="eyebrow">08 &middot; For Housecall Pro</span>
       <h2 class="slide-title">Where AI helps, and <span class="hl">what I&rsquo;d learn first</span></h2>
       <div class="two-col">
         <div class="col">
@@ -2221,6 +2291,54 @@
         <p class="next" data-to="Three things I carry">&rarr; “That’s the work. Here’s what carries across it.”</p>
       </aside>
   </section>
+
+  
+  
+  
+
+  
+
+  
+
+  
+  
+
+  
+
+  
+
+  
+
+    
+
+  
+
+  
+
+  
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+  
+
+  
+
+  
+  
+
+  
+
+  
+  
+  
 
   <!-- 32 : DIVIDER BRANDING -->
   <section class="slide divider" data-section="branding" data-anim data-quick data-min="0.25" data-sid="branding-1">
