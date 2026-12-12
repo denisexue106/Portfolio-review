@@ -1221,6 +1221,23 @@
   .range .rtile.hi p{ color:rgba(255,255,255,0.78); }
   .range .rtile.hi .icon{ color:#5CB4FF; }
   @media (max-width:1180px){ .range{ grid-template-columns:repeat(2, minmax(0,1fr)); } }
+
+  .hs-split{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.15fr); gap:0 2.6rem; margin-top:1.4rem; }
+  .hs-forms{ border-left:1px solid var(--line); padding-left:2.6rem; }
+  .hs-head{ font-size:0.78rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--accent); font-weight:600; margin-bottom:0.9rem; }
+  .hs-item, .have-item{ display:grid; grid-template-columns:2.4rem 1fr; gap:0.9rem; align-items:start; margin-bottom:1.3rem; }
+  .hs-dot{ width:2.4rem; height:2.4rem; border-radius:50%; display:grid; place-items:center; background:rgba(var(--accent-rgb,37,99,235),0.1); color:var(--accent); }
+  .hs-dot .icon{ width:1.15rem; height:1.15rem; }
+  .hs-item h4, .have-item h4{ font-size:1rem; font-weight:600; color:var(--ink); margin-bottom:0.25rem; }
+  .hs-item p, .have-item p{ font-size:0.9rem; color:var(--ink-dim); line-height:1.55; }
+  .hs-item p b{ color:var(--accent); }
+  .hs-sub{ font-size:0.9rem; color:var(--ink-dim); line-height:1.55; margin-bottom:1rem; }
+  .hs-tiles{ display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:0.6rem; }
+  .hs-tile{ display:flex; flex-direction:column; gap:0.5rem; padding:0.8rem 0.75rem; border-radius:12px; background:var(--bg-raise); font-size:0.8rem; font-weight:600; color:var(--ink); line-height:1.3; }
+  .hs-ic{ width:1.9rem; height:1.9rem; border-radius:50%; display:grid; place-items:center; background:rgba(var(--accent-rgb,37,99,235),0.1); color:var(--accent); }
+  .hs-ic .icon{ width:1rem; height:1rem; }
+  .have-grid{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0.4rem 3rem; margin-top:1.6rem; }
+  .have-tag{ display:block; font-size:0.68rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--accent); font-weight:600; margin-bottom:0.2rem; }
 </style>
 
 <svg style="position:absolute; width:0; height:0; overflow:hidden;" aria-hidden="true">
@@ -1513,7 +1530,7 @@
           <li><b>7 to 1</b>: seven form builders merged into one. It shipped in stages, and all of it is now live. <b>79%</b> of about 100K form users created a form in the new builder within three months. One builder instead of seven cut forms engineering and support cost by <b>50%</b>.</li>
           <li>My three calls: argue down the rebuild, change the roadmap with a Kano study, and make AI drafts possible by giving AI one builder to target.</li>
         </ul>
-        <p class="next" data-to="Forms sit underneath">&rarr; “First, where forms sit.”</p>
+        <p class="next" data-to="How it started">&rarr; “First, how it started.”</p>
         <p class="next" data-to="First, what we already had">&rarr; “Before designing anything, I looked at what we had.”</p>
       </aside>
   </section>
@@ -1521,25 +1538,17 @@
   <section class="slide" data-section="form" data-anim data-min="1.25" data-sid="hcp-context">
     <div class="slide-inner">
       <span class="eyebrow">01 &middot; Context</span>
-      <h2 class="slide-title">Forms sit underneath <span class="hl">everything else</span></h2>
-      <p class="lede">A form is how a lead gets in, so most of the platform leans on one. Change the form and you touch all of these.</p>
-      <div class="cards ctx-touch" style="grid-template-columns:repeat(7,minmax(0,1fr)); margin-bottom:1.1rem;">
-        <div class="card"><div class="num"><svg class="icon"><use href="#i-users"/></svg></div><h3>Contacts (CRM)</h3><p>A submission creates or updates the contact.</p></div>
-        <div class="card"><div class="num"><svg class="icon"><use href="#i-clock"/></svg></div><h3>Appointments</h3><p>Booking forms put time on the calendar.</p></div>
-        <div class="card"><div class="num"><svg class="icon"><use href="#i-gear"/></svg></div><h3>Automations</h3><p>A submission is what starts the follow up.</p></div>
-        <div class="card"><div class="num"><svg class="icon"><use href="#i-document"/></svg></div><h3>Landing pages</h3><p>The form on the page is the conversion.</p></div>
-        <div class="card"><div class="num"><svg class="icon"><use href="#i-dollar"/></svg></div><h3>Checkout</h3><p>Payment forms carried their own logic.</p></div>
-        <div class="card"><div class="num"><svg class="icon"><use href="#i-network"/></svg></div><h3>Solution Launchpad</h3><p>Partners push campaigns, forms included, into client accounts.</p></div>
-        <div class="card"><div class="num"><svg class="icon"><use href="#i-palette"/></svg></div><h3>Brand</h3><p>Every form has to look like the business it belongs to.</p></div>
-      </div>
-      <div class="two-col">
-        <div class="col">
-          <h3>How it started</h3>
-          <p style="font-size:0.88rem; color:var(--ink-dim); line-height:1.5;">Seven builders, added one product at a time. My team owned four; three other teams owned one each. Nobody owned forms as a whole.</p>
+      <h2 class="slide-title">How it <span class="hl">started</span></h2>
+      <div class="hs-split">
+        <div class="hs-reasons">
+          <h3 class="hs-head">The reasons</h3>
+          <div class="hs-item"><span class="hs-dot"><svg class="icon"><use href="#i-layers"/></svg></span><div><h4>The business</h4><p>Seven builders, added one product at a time. My team owned four; three other teams owned one each. Nobody owned forms as a whole.</p></div></div>
+          <div class="hs-item"><span class="hs-dot"><svg class="icon"><use href="#i-flag"/></svg></span><div><h4>Why it became a priority</h4><p>Leadership wanted to retire the legacy automation builder. <b>To do that, the legacy form builder had to be retired first.</b></p></div></div>
         </div>
-        <div class="col">
-          <h3>Why it became a priority</h3>
-          <p style="font-size:0.88rem; color:var(--ink-dim); line-height:1.5;">Leadership wanted to retire the legacy automation builder. <b style="color:var(--accent-2);">To do that, the legacy form builder had to be retired first.</b></p>
+        <div class="hs-forms">
+          <h3 class="hs-head">What forms touch</h3>
+          <p class="hs-sub">A form is how a lead gets in, so most of the platform leans on one. Change the form and you touch all of these.</p>
+          <div class="hs-tiles"><div class="hs-tile"><span class="hs-ic"><svg class="icon"><use href="#i-users"/></svg></span><span>Contacts (CRM)</span></div><div class="hs-tile"><span class="hs-ic"><svg class="icon"><use href="#i-clock"/></svg></span><span>Appointments</span></div><div class="hs-tile"><span class="hs-ic"><svg class="icon"><use href="#i-gear"/></svg></span><span>Automations</span></div><div class="hs-tile"><span class="hs-ic"><svg class="icon"><use href="#i-document"/></svg></span><span>Landing pages</span></div><div class="hs-tile"><span class="hs-ic"><svg class="icon"><use href="#i-dollar"/></svg></span><span>Checkout</span></div><div class="hs-tile"><span class="hs-ic"><svg class="icon"><use href="#i-network"/></svg></span><span>Solution Launchpad</span></div><div class="hs-tile"><span class="hs-ic"><svg class="icon"><use href="#i-palette"/></svg></span><span>Brand</span></div></div>
         </div>
       </div>
     </div>
@@ -1559,17 +1568,18 @@
     <div class="slide-inner">
       <span class="eyebrow">01 &middot; Context</span>
       <h2 class="slide-title">First, what we <span class="hl">already had</span></h2>
-      <p class="lede">Before designing anything, I looked hard at the current state: every builder, what each one could do, and what was plugged into it.</p>
-      <div class="cards">
-        <div class="card"><div class="num"><svg class="icon"><use href="#i-layers"/></svg></div><h3>Every builder</h3><p>Seven builders, four live and three legacy. Who owned each one, and where its forms showed up.</p></div>
-        <div class="card"><div class="num"><svg class="icon"><use href="#i-search"/></svg></div><h3>Every feature</h3><p>What each builder could do, side by side, so I knew what users would lose if one went away.</p></div>
-        <div class="card"><div class="num"><svg class="icon"><use href="#i-network"/></svg></div><h3>The data underneath</h3><p>The data models were already sound. The mess was in what users saw, not in how forms were stored.</p></div>
-        <div class="card"><div class="num"><svg class="icon"><use href="#i-notes"/></svg></div><h3>What we already knew</h3><p>Studies since 2020 had each sat in a folder. Side by side, they showed the problem was structural.</p></div>
+      <p class="lede">Before designing anything, I looked hard at the current state: what we already knew, and what the platform already did.</p>
+      <div class="have-grid">
+        <div class="have-item"><span class="hs-dot"><svg class="icon"><use href="#i-notes"/></svg></span><div><span class="have-tag">Research</span><h4>Existing research</h4><p>Studies since 2020 had each sat in a folder. Side by side, they showed the problem was structural.</p></div></div>
+        <div class="have-item"><span class="hs-dot"><svg class="icon"><use href="#i-users"/></svg></span><div><span class="have-tag">Platform</span><h4>Talks with every team</h4><p>I sat down with the teams behind each builder: who owned it, and where its forms showed up.</p></div></div>
+        <div class="have-item"><span class="hs-dot"><svg class="icon"><use href="#i-search"/></svg></span><div><span class="have-tag">Platform</span><h4>Every builder, every feature</h4><p>Seven builders, four live and three legacy, compared side by side, so I knew what users would lose if one went away.</p></div></div>
+        <div class="have-item"><span class="hs-dot"><svg class="icon"><use href="#i-network"/></svg></span><div><span class="have-tag">Platform</span><h4>The data underneath</h4><p>The data models were already sound. The mess was in what users saw, not in how forms were stored.</p></div></div>
       </div>
     </div>
       <aside class="notes">
         <p class="say">Before I designed anything, I looked at what we already had.</p>
         <ul>
+          <li>I talked with the teams behind each builder.</li>
           <li>Every builder: seven of them, four live and three legacy, who owned each, and where its forms showed up.</li>
           <li>Every feature: what each builder could do side by side, so I knew what users would lose if one went away.</li>
           <li>The data underneath was already sound. The mess was in what users saw, and that’s what argued down the rebuild.</li>
