@@ -528,6 +528,11 @@
   .glance-data{ border-left:1px solid var(--line); padding-left:2.4rem; }
   .glance-data .statcards{ grid-template-columns:repeat(2,minmax(0,1fr)); gap:0.8rem; }
   .glance-data .statcard .sc-value{ font-size:2rem; }
+  /* seven touch points in one row: tighter cards */
+  .ctx-touch{ gap:0.7rem; }
+  .ctx-touch .card{ padding:0.95rem 0.85rem 1rem; }
+  .ctx-touch .card h3{ font-size:0.86rem; }
+  .ctx-touch .card p{ font-size:0.74rem; line-height:1.45; }
   .ctx-lede{ max-width:52rem; }
   .ctx-lede b{ color:var(--ink); }
   .ctx-aud{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.1rem; margin-top:0; }
@@ -1495,30 +1500,26 @@
       <span class="eyebrow">01 &middot; Context</span>
       <h2 class="slide-title">Forms sit underneath <span class="hl">everything else</span></h2>
       <p class="lede">A form is how a lead gets in, so most of the platform leans on one. Change the form and you touch all of these.</p>
-      <div class="cards" style="grid-template-columns:repeat(5,minmax(0,1fr)); margin-bottom:1.1rem;">
+      <div class="cards ctx-touch" style="grid-template-columns:repeat(7,minmax(0,1fr)); margin-bottom:1.1rem;">
+        <div class="card"><div class="num"><svg class="icon"><use href="#i-users"/></svg></div><h3>Contacts (CRM)</h3><p>A submission creates or updates the contact.</p></div>
+        <div class="card"><div class="num"><svg class="icon"><use href="#i-clock"/></svg></div><h3>Appointments</h3><p>Booking forms put time on the calendar.</p></div>
         <div class="card"><div class="num"><svg class="icon"><use href="#i-gear"/></svg></div><h3>Automations</h3><p>A submission is what starts the follow up.</p></div>
         <div class="card"><div class="num"><svg class="icon"><use href="#i-document"/></svg></div><h3>Landing pages</h3><p>The form on the page is the conversion.</p></div>
         <div class="card"><div class="num"><svg class="icon"><use href="#i-dollar"/></svg></div><h3>Checkout</h3><p>Payment forms carried their own logic.</p></div>
         <div class="card"><div class="num"><svg class="icon"><use href="#i-network"/></svg></div><h3>Solution Launchpad</h3><p>Partners push campaigns, forms included, into client accounts.</p></div>
         <div class="card"><div class="num"><svg class="icon"><use href="#i-palette"/></svg></div><h3>Brand</h3><p>Every form has to look like the business it belongs to.</p></div>
       </div>
-      <div class="two-col">
-        <div class="col">
-          <h3>How it started</h3>
-          <p style="font-size:0.88rem; color:var(--ink-dim); line-height:1.5;">Seven builders, added one product at a time. My team owned four; three other teams owned one each. Nobody owned forms as a whole.</p>
-        </div>
-        <div class="col">
-          <h3>Where it is now</h3>
-          <p style="font-size:0.88rem; color:var(--ink-dim); line-height:1.5;">One builder on the same backend, shipped in stages and all of it live. <b style="color:var(--accent-2);">79% of about 100K form users created a form in it within three months.</b></p>
-        </div>
+      <div class="col" style="max-width:44rem;">
+        <h3>How it started</h3>
+        <p style="font-size:0.88rem; color:var(--ink-dim); line-height:1.5;">Seven builders, added one product at a time. My team owned four; three other teams owned one each. Nobody owned forms as a whole.</p>
       </div>
     </div>
       <aside class="notes">
         <p class="say">Before the problem, where forms sit: underneath almost everything else.</p>
         <ul>
-          <li>Automations start from a submission, landing pages convert through a form, checkout runs on payment forms, Solution Launchpad pushes forms into client accounts, and every form has to carry the brand.</li>
+          <li>Contacts are created from a submission, appointments are booked through one, automations start from one, landing pages convert through a form, checkout runs on payment forms, Solution Launchpad pushes forms into client accounts, and every form has to carry the brand.</li>
           <li>So the risk in this project was never the builder on its own. It was everything plugged into it.</li>
-          <li>It started as seven builders and no owner. It’s now one builder, all of it live.</li>
+          <li>It started as seven builders and no owner.</li>
         </ul>
         <p class="next" data-to="End to end design">&rarr; “Here’s what I owned.”</p>
       </aside>
