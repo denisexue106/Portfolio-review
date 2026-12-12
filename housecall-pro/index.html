@@ -543,10 +543,13 @@
   .x-stats span{ font-size:0.72rem; color:var(--ink-dim); background:var(--bg); border:1px solid var(--line); border-radius:999px; padding:0.18rem 0.6rem; }
   .x-stats b{ font-family:var(--font-display); color:var(--good); font-weight:700; margin-right:0.15rem; }
   .about-map .pillars{ grid-template-columns:1fr; gap:0.6rem; }
-  .about-map .pillar{ padding:0.75rem 0.95rem 0.8rem; display:grid; grid-template-columns:auto minmax(0,1fr); column-gap:0.7rem; }
-  .about-map .pillar .p-chip{ grid-row:span 3; width:1.8rem; height:1.8rem; margin:0; }
-  .about-map .pillar h4{ font-size:0.9rem; margin-bottom:0.2rem; }
-  .about-map .pillar p{ font-size:0.76rem; line-height:1.45; }
+  .about-map .pillar{ padding:0.95rem 1rem; display:grid; grid-template-columns:auto minmax(0,1fr); column-gap:0.9rem; align-items:center; }
+  /* plain outline icons in a quiet white tile: no color, thin even strokes */
+  .about-map .pillar .p-chip, .about-map .pillar.accent .p-chip{ grid-row:1 / span 2; align-self:center; width:2.7rem; height:2.7rem; margin:0; border-radius:12px;
+    display:grid; place-items:center; background:#fff; box-shadow:inset 0 0 0 1px rgba(17,24,39,0.12), 0 1px 2px rgba(17,24,39,0.05); }
+  .about-map .pillar .p-chip .icon, .about-map .pillar.accent .p-chip .icon{ width:1.4rem; height:1.4rem; color:var(--ink); }
+  .about-map .pillar h4{ font-size:0.95rem; margin:0 0 0.15rem; align-self:end; }
+  .about-map .pillar p{ font-size:0.8rem; line-height:1.45; align-self:start; }
   .about-map .pillar .principles{ margin-top:0.35rem; }
   @media (max-width: 860px){ .about-map{ grid-template-columns:1fr; } }
 
@@ -1277,21 +1280,20 @@
         </ol></div>
         <div class="about-col"><h3 class="about-h">What I believe</h3>
         <div class="pillars">
-        <div class="pillar">
-          <span class="p-chip"><svg class="icon"><use href="#i-layers"/></svg></span>
-          <h4>Systems over screens</h4>
-          <p>I start with what has to stay true, not what has to be drawn. Fragmentation is usually a surface problem, and that framing set the scope of my last three projects.</p>
-        </div>
-        <div class="pillar">
-          <span class="p-chip"><svg class="icon"><use href="#i-document"/></svg></span>
-          <h4>Decisions over deliverables</h4>
-          <p>I document the why as carefully as the what, so decisions survive handoffs and team changes.</p>
-        </div>
         <div class="pillar accent">
-          <span class="p-chip"><svg class="icon"><use href="#i-sparkle"/></svg></span>
-          <h4>AI is a material, not just a tool</h4>
-          <p>A structured system is the precondition for useful AI. A model can&rsquo;t brand something it has no definition to read. Slides couldn&rsquo;t make leadership feel a three year destination; a working prototype did, in days.</p>
-          <p class="principles">Approve, don&rsquo;t author &middot; A starter, not an editor &middot; Never a blank slate</p>
+          <span class="p-chip"><svg class="icon pi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3.5l1.6 4.4 4.4 1.6-4.4 1.6L10 15.5l-1.6-4.4L4 9.5l4.4-1.6z"/><path d="M17.5 14l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg></span>
+          <h4>AI makes designers stronger</h4>
+          <p>It takes the busywork, so I spend my time on judgment.</p>
+        </div>
+        <div class="pillar">
+          <span class="p-chip"><svg class="icon pi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.3 15.3L20.5 20.5"/><path d="M7.5 12.2l2-2 1.6 1.4 2.4-2.8"/></svg></span>
+          <h4>Keep researching, build to scale</h4>
+          <p>Research doesn&rsquo;t stop at launch, so what ships keeps holding up as it grows.</p>
+        </div>
+        <div class="pillar">
+          <span class="p-chip"><svg class="icon pi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="3.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg></span>
+          <h4>Consistency through a design system</h4>
+          <p>One shared system, so every team ships the same patterns and users learn the product once.</p>
         </div>
       </div>
       </div></div>
@@ -1304,8 +1306,8 @@
           <li>Walk the map, top to bottom: a master’s at RIT, Allego, Blue Raster, then Keap, acquired by Thryv. <b>10+ years</b>, across enterprise, a startup and a design agency.</li>
           <li>Most recently, I led design for two development teams across forms, branding, listings and AI, for small businesses on web and mobile.</li>
           <li><b>16 teams</b> build on a brand system I designed. <b>6M monthly active users</b> on six features I led across three products. <b>220K small businesses</b> run on software I designed or led design for.</li>
-          <li>Three ways I work: systems over screens, decisions over deliverables, and AI as a material, not just a tool.</li>
-          <li>The AI one in a sentence: a model can’t brand something it has no definition to read. And when slides couldn’t sell a three year vision, a working prototype did, in days.</li>
+          <li>What I believe: AI makes designers stronger, keep researching and build to scale, and consistency through a design system.</li>
+          <li>The AI one in a sentence: it takes the busywork so I can spend my time on judgment. When slides couldn’t sell a three year vision, a working prototype I built with AI did, in days.</li>
           <li>I lead without a manager title. I ran our design team meetings, shared team management work with the Design Manager, and mentored six junior designers. One now runs their own area.</li>
           <li>How I use AI: sorting research, drafting flows and copy, and turning my Figma files into working prototypes. I still make the calls on what ships. I’ve launched two AI products, Form AI and Thryv AI.</li>
           <li>I build new products and improve existing ones: several 0 to 1 launches, including the Branding Center and Widget Cloud.</li>
@@ -1321,17 +1323,12 @@
     <div class="slide-inner">
       <span class="eyebrow">Today's Case Studies</span>
       <h2 class="slide-title">Agenda</h2>
-      <p class="lede">Three projects, one recurring problem: the system had more ways to do a thing than it had definitions of the thing. <span id="agendaPlan">Today I&rsquo;ll go deep on one, take a quick look at a second, and keep the third for your questions.</span></p>
+      <p class="lede">Two projects, one recurring problem: the system had more ways to do a thing than it had definitions of the thing. <span id="agendaPlan">Today I&rsquo;ll go deep on one, take a quick look at a second, and keep the third for your questions.</span></p>
       <div class="cards" id="agendaCards">
         <div class="card" data-project="form">
           <div class="num"><svg class="icon"><use href="#i-form"/></svg></div>
           <h3>Form Unification</h3>
           <p>Systems thinking · Complexity reduction · Stakeholder influence</p>
-        </div>
-        <div class="card" data-project="branding">
-          <div class="num"><svg class="icon"><use href="#i-palette"/></svg></div>
-          <h3>Branding Center</h3>
-          <p>Platform systems · Multisurface consistency · Vendor constraints</p>
         </div>
         <div class="card" data-project="business">
           <div class="num"><svg class="icon"><use href="#i-pin"/></svg></div>
@@ -1341,9 +1338,9 @@
       </div>
     </div>
       <aside class="notes">
-        <p class="say">Three projects, one recurring problem: more ways to do a thing than definitions of the thing.</p>
+        <p class="say">Two projects, one recurring problem: more ways to do a thing than definitions of the thing.</p>
         <ul>
-          <li>I’ll go deep on Form Unification, because it’s the closest to what your franchise brands need. Branding Center and Business Listing are here if you want them in questions.</li>
+          <li>I’ll go deep on Form Unification, because it’s the closest to what your franchise brands need. Business Listing is here if you want it in questions.</li>
           <li>The last ten minutes are yours. Interrupt any time, too. I’d rather go where you’re curious.</li>
           <li>There are live prototypes in here, so you’ll see the work, not just pictures of it.</li>
         </ul>
@@ -3721,7 +3718,7 @@
       PROJECTS.forEach(function(k){ n[plan[k]]++; });
       line.textContent =
         (n.deep === 1 && n.quick === 1) ? 'Today I\u2019ll go deep on one, take a quick look at a second, and keep the third for your questions.' :
-        (n.deep === 1 && n.quick === 0 && n.off === 2) ? 'Today I\u2019ll go deep on one, and keep the other two for your questions.' :
+        (n.deep === 1 && n.quick === 0 && n.off === 2) ? 'Today I\u2019ll go deep on one, and keep the other for your questions.' :
         (n.deep === 1 && n.quick === 2) ? 'Today I\u2019ll go deep on one and take a quick look at the other two.' :
         (n.deep === 0 && n.quick > 0) ? 'Today I\u2019ll take a quick look at ' + (n.quick === 1 ? 'one' : n.quick === 2 ? 'two' : 'all three') + (n.off ? ', and keep the rest for your questions.' : '.') :
         (n.deep === 3) ? 'I\u2019ll walk through all three.' :
