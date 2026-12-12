@@ -533,6 +533,29 @@
   .ctx-touch .card{ padding:0.95rem 0.85rem 1rem; }
   .ctx-touch .card h3{ font-size:0.86rem; }
   .ctx-touch .card p{ font-size:0.74rem; line-height:1.45; }
+  /* ---- split layouts (2026-12-12): side by side instead of one long stack ---- */
+  /* Problem: the setup on the left, the finding as a callout on the right */
+  section[data-sid=form-5] .slide-inner{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); column-gap:2.6rem; align-items:start; }
+  section[data-sid=form-5] .slide-inner > .eyebrow, section[data-sid=form-5] .slide-inner > .slide-title{ grid-column:1 / -1; }
+  section[data-sid=form-5] .lede + .lede{ margin:0; padding:1.1rem 1.3rem; border-left:3px solid var(--accent); background:var(--bg-raise); border-radius:0 12px 12px 0; color:var(--ink); }
+  /* Reframe: the screen takes two thirds, the explanation the other third */
+  section[data-sid=form-11] .slide-inner{ display:grid; grid-template-columns:minmax(0,1.75fr) minmax(0,1fr); column-gap:2.2rem; align-items:start; }
+  section[data-sid=form-11] .slide-inner > .eyebrow, section[data-sid=form-11] .slide-inner > .slide-title{ grid-column:1 / -1; }
+  section[data-sid=form-11] .art-frame{ grid-column:1; grid-row:3 / span 2; margin:0; }
+  section[data-sid=form-11] .slide-inner > .lede{ grid-column:2; grid-row:3; }
+  section[data-sid=form-11] .screen-caption{ grid-column:2; grid-row:4; text-align:left; margin-top:0.6rem; }
+  /* What shipped and After launch: rows become a grid of cards */
+  section[data-sid=form-19] .iconrows, section[data-sid=hcp-after] .iconrows, section[data-sid=close-1] .iconrows{
+    display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0.8rem; border-radius:0; overflow:visible; }
+  section[data-sid=form-19] .iconrow, section[data-sid=hcp-after] .iconrow, section[data-sid=close-1] .iconrow{ border-radius:14px; overflow:hidden; }
+  section[data-sid=form-19] .iconrow:nth-child(5){ grid-column:1 / -1; }
+  /* Three things I carry: three columns */
+  section[data-sid=close-1] .iconrows{ grid-template-columns:repeat(3,minmax(0,1fr)); }
+  section[data-sid=close-1] .iconrow{ grid-template-columns:1fr; grid-template-rows:3rem 1fr; }
+  /* Why this project happened: the story left, the numbers stacked right */
+  section[data-sid=business-3] .slide-inner{ display:grid; grid-template-columns:minmax(0,1.3fr) minmax(0,1fr); column-gap:2.8rem; align-items:center; }
+  section[data-sid=business-3] .slide-inner > .eyebrow, section[data-sid=business-3] .slide-inner > .slide-title{ grid-column:1 / -1; }
+  section[data-sid=business-3] .stats-row{ display:grid !important; grid-template-columns:1fr !important; gap:0.9rem; margin:0; }
   .ctx-lede{ max-width:52rem; }
   .ctx-lede b{ color:var(--ink); }
   .ctx-aud{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.1rem; margin-top:0; }
@@ -1491,7 +1514,7 @@
           <li>My three calls: argue down the rebuild, change the roadmap with a Kano study, and make AI drafts possible by giving AI one builder to target.</li>
         </ul>
         <p class="next" data-to="Forms sit underneath">&rarr; “First, where forms sit.”</p>
-        <p class="next" data-to="End to end design">&rarr; “Here’s what I owned.”</p>
+        <p class="next" data-to="First, what we already had">&rarr; “Before designing anything, I looked at what we had.”</p>
       </aside>
   </section>
   <!-- HCP : FORMS CONTEXT -->
@@ -1528,28 +1551,29 @@
           <li>It started as seven builders and no owner.</li>
           <li>Why now: leadership wanted to retire the legacy automation builder, and that meant retiring the legacy form builder first.</li>
         </ul>
-        <p class="next" data-to="End to end design">&rarr; “Here’s what I owned.”</p>
+        <p class="next" data-to="First, what we already had">&rarr; “Before designing anything, I looked at what we had.”</p>
       </aside>
   </section>
   <!-- 21 : MY ROLE -->
   <section class="slide" data-section="form" data-anim data-quick data-min="1.5" data-sid="form-4">
     <div class="slide-inner">
       <span class="eyebrow">01 &middot; Context</span>
-      <h2 class="slide-title">End to end design <span class="hl">leadership</span></h2>
-      <p class="lede">I was the only designer on it. The part worth your time: a full rebuild was already the assumed answer, engineering put it at twelve months or more, and I had to change three teams&rsquo; minds with their own data models to get a different one.</p>
+      <h2 class="slide-title">First, what we <span class="hl">already had</span></h2>
+      <p class="lede">Before designing anything, I looked hard at the current state: every builder, what each one could do, and what was plugged into it.</p>
       <div class="cards">
-        <div class="card"><div class="num"><svg class="icon"><use href="#i-search"/></svg></div><h3>Research owner</h3><p>Ran the January 2025 survey of 25 people with two researchers, a competitor audit of nine platforms and the December 2024 prioritization workshop. Designer of record on both usability studies.</p></div>
-        <div class="card"><div class="num"><svg class="icon"><use href="#i-flag"/></svg></div><h3>Strategy &amp; vision</h3><p>Defined the north star and the phased roadmap: parity first, consolidation second, appointments and payments after. Checkout belonged to another team, so the phasing was also a buy in problem: I had to win over the checkout team before I could design into their surface.</p></div>
-        <div class="card"><div class="num"><svg class="icon"><use href="#i-target"/></svg></div><h3>Judgment &amp; tradeoffs</h3><p>Argued against the full rebuild, and had to win it. A rebuild was the assumed answer; I showed the data models were already sound and the fragmentation was in what users saw. Winning that framing set the scope of everything after it.</p></div>
-        <div class="card"><div class="num"><svg class="icon"><use href="#i-mentor"/></svg></div><h3>Delivery &amp; mentorship</h3><p>Reviewed dev work so design intent survived handoff. I&rsquo;ve mentored six junior designers. One worked with me across this and the Branding Center: she started out needing pairing on execution and design system calls, and now she runs a research study end to end and owns features of her own.</p></div>
+        <div class="card"><div class="num"><svg class="icon"><use href="#i-layers"/></svg></div><h3>Every builder</h3><p>Seven builders, four live and three legacy. Who owned each one, and where its forms showed up.</p></div>
+        <div class="card"><div class="num"><svg class="icon"><use href="#i-search"/></svg></div><h3>Every feature</h3><p>What each builder could do, side by side, so I knew what users would lose if one went away.</p></div>
+        <div class="card"><div class="num"><svg class="icon"><use href="#i-network"/></svg></div><h3>The data underneath</h3><p>The data models were already sound. The mess was in what users saw, not in how forms were stored.</p></div>
+        <div class="card"><div class="num"><svg class="icon"><use href="#i-notes"/></svg></div><h3>What we already knew</h3><p>Studies since 2020 had each sat in a folder. Side by side, they showed the problem was structural.</p></div>
       </div>
     </div>
       <aside class="notes">
-        <p class="say">The headline: a full rebuild was the assumed answer, and I changed three teams’ minds with their own data models.</p>
+        <p class="say">Before I designed anything, I looked at what we already had.</p>
         <ul>
-          <li>Research: the January 2025 survey of 25 people with two researchers, a nine platform competitor audit, the December 2024 prioritization workshop, and both usability studies.</li>
-          <li>Strategy: parity first, consolidation second, appointments and payments after. Checkout belonged to another team, so I had to win them over before I could design there.</li>
-          <li>Mentoring: one of the six designers I’ve mentored worked with me here. She started out needing pairing, and now runs research studies end to end and owns features.</li>
+          <li>Every builder: seven of them, four live and three legacy, who owned each, and where its forms showed up.</li>
+          <li>Every feature: what each builder could do side by side, so I knew what users would lose if one went away.</li>
+          <li>The data underneath was already sound. The mess was in what users saw, and that’s what argued down the rebuild.</li>
+          <li>And what we already knew: studies since 2020, each in its own folder. Side by side, they showed the problem was structural.</li>
         </ul>
         <p class="next" data-to="Seven ways to build a form,">&rarr; “Here’s the problem I took on.”</p>
       </aside>
