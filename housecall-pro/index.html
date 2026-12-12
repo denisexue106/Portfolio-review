@@ -513,6 +513,18 @@
   .pillar p{ font-size:0.84rem; color:var(--ink-dim); line-height:1.55; }
   .pillar.accent{ background:var(--bg-raise-2); border-color:rgba(var(--accent-rgb),0.32); }
   .pillar.accent .p-chip{ background:var(--accent); }
+  .glance-facts{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) auto; gap:0.85rem 2.2rem;
+    padding:0.95rem 0; margin-bottom:1.4rem; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+  .glance-facts div{ font-size:0.84rem; color:var(--ink); line-height:1.4; }
+  .glance-facts b{ display:block; font-size:0.6rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--muted); margin-bottom:0.2rem; }
+  .glance-facts .glance-live{ grid-column:3; grid-row:1 / span 2; align-self:start; justify-self:end; }
+  .glance-facts div:nth-child(4){ grid-column:1; } .glance-facts div:nth-child(5){ grid-column:2; }
+  .glance-split{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:2.4rem; align-items:start; }
+  .glance-split .panel.impact{ margin:0; padding:0; }
+  .glance-split .impact ul{ display:flex; flex-direction:column; gap:0.9rem; }
+  .glance-data{ border-left:1px solid var(--line); padding-left:2.4rem; }
+  .glance-data .statcards{ grid-template-columns:repeat(2,minmax(0,1fr)); gap:0.8rem; }
+  .glance-data .statcard .sc-value{ font-size:2rem; }
   .ctx-lede{ max-width:52rem; }
   .ctx-lede b{ color:var(--ink); }
   .ctx-aud{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.1rem; margin-top:0; }
@@ -1420,13 +1432,24 @@
     <div class="slide-inner">
       <span class="eyebrow">At a glance</span>
       <h2 class="slide-title">Merging seven form builders <span class="hl">into one</span></h2>
-      <div class="metarow">
-        <div><b>Company</b>Thryv</div>
+      <div class="glance-facts">
         <div><b>Role</b>Sole designer, end to end</div>
         <div><b>Team</b>1 PM &middot; 1 PO &middot; 1 tech manager &middot; 1 development team</div>
+        <div class="glance-live"><a class="live-link" href="https://denisexue106.github.io/Forms/" target="_blank" rel="noopener">Open the builder</a></div>
         <div><b>Research</b>8 studies: 4 discovery, 2 usability, 2 follow up</div>
-        <div><b>Live prototype</b><a class="live-link" href="https://denisexue106.github.io/Forms/" target="_blank" rel="noopener">Open the builder</a></div>
+        <div><b>Timeline</b>Dec 2024 to Aug 2026, shipped in stages</div>
       </div>
+      <div class="glance-split">
+      <div class="panel impact">
+        <div class="panel-head"><h4>My impact</h4><span class="aff">&middot;&middot;&middot;</span></div>
+        <ul>
+          <li><svg class="icon"><use href="#i-target"/></svg><span><b>Argued down the rebuild.</b> I showed the data models were sound, merged the UI on top and shipped it in stages: all of it is now live.</span></li>
+          <li><svg class="icon"><use href="#i-flag"/></svg><span><b>Changed the roadmap.</b> I took a Kano study to leadership: conditional logic moved up and the payments phase came out.</span></li>
+          <li><svg class="icon"><use href="#i-sparkle"/></svg><span><b>Made AI drafts possible.</b> One builder gives AI one target, so it can draft a complete form from a prompt.</span></li>
+        </ul>
+      </div>
+      <div class="glance-data">
+        <div class="panel-head"><h4>Data</h4></div>
       <div class="statcards">
         <div class="statcard">
           <div class="sc-icon"><svg class="icon"><use href="#i-clock"/></svg></div>
@@ -1449,13 +1472,7 @@
           <div class="sc-label">Lower forms engineering and support cost</div>
         </div>
       </div>
-      <div class="panel impact">
-        <div class="panel-head"><h4>My impact</h4><span class="aff">&middot;&middot;&middot;</span></div>
-        <ul>
-          <li><svg class="icon"><use href="#i-target"/></svg><span><b>Argued down the rebuild.</b> I showed the data models were sound, merged the UI on top and shipped it in stages: all of it is now live.</span></li>
-          <li><svg class="icon"><use href="#i-flag"/></svg><span><b>Changed the roadmap.</b> I took a Kano study to leadership: conditional logic moved up and the payments phase came out.</span></li>
-          <li><svg class="icon"><use href="#i-sparkle"/></svg><span><b>Made AI drafts possible.</b> One builder gives AI one target, so it can draft a complete form from a prompt.</span></li>
-        </ul>
+      </div>
       </div>
     </div>
       <aside class="notes">
@@ -2664,13 +2681,24 @@
     <div class="slide-inner">
       <span class="eyebrow">01 &middot; At a glance</span>
       <h2 class="slide-title">Moving listings to <span class="hl">a new vendor</span></h2>
-      <div class="metarow">
-        <div><b>Company</b>Thryv</div>
+      <div class="glance-facts">
         <div><b>Role</b>Design and research lead</div>
         <div><b>Team</b>4 PMs &middot; 2 designers &middot; 2 development teams</div>
-        <div><b>Deadline</b>New partner live by January 1, 2028</div>
-        <div><b>Live prototype</b><a class="live-link" href="https://denisexue106.github.io/Business-listing/" target="_blank" rel="noopener">Open Listings</a></div>
+        <div class="glance-live"><a class="live-link" href="https://denisexue106.github.io/Business-listing/" target="_blank" rel="noopener">Open Listings</a></div>
+        <div><b>Research</b>3 A grade usability studies, one bar</div>
+        <div><b>Timeline</b>New partner live by January 1, 2028</div>
       </div>
+      <div class="glance-split">
+      <div class="panel impact">
+        <div class="panel-head"><h4>My impact &middot; the vendor wasn&rsquo;t my call, the switch was</h4><span class="aff">&middot;&middot;&middot;</span></div>
+        <ul>
+          <li><svg class="icon"><use href="#i-shield"/></svg><span><b>Set the bar.</b> I combined three A grade usability studies into one bar every vendor had to meet.</span></li>
+          <li><svg class="icon"><use href="#i-sparkle"/></svg><span><b>Got AI into the scorecard.</b> Does the AI hand her a draft to approve, or an empty box? That became a requirement.</span></li>
+          <li><svg class="icon"><use href="#i-layers"/></svg><span><b>Specified the layer.</b> A layer between our UI and the vendor API, so the experience stays the same whichever vendor won.</span></li>
+        </ul>
+      </div>
+      <div class="glance-data">
+        <div class="panel-head"><h4>Data</h4></div>
       <div class="statcards">
         <div class="statcard">
           <div class="sc-icon"><svg class="icon"><use href="#i-swap"/></svg></div>
@@ -2688,13 +2716,7 @@
           <div class="sc-label">Locations in scope</div>
         </div>
       </div>
-      <div class="panel impact">
-        <div class="panel-head"><h4>My impact &middot; the vendor wasn&rsquo;t my call, the switch was</h4><span class="aff">&middot;&middot;&middot;</span></div>
-        <ul>
-          <li><svg class="icon"><use href="#i-shield"/></svg><span><b>Set the bar.</b> I combined three A grade usability studies into one bar every vendor had to meet.</span></li>
-          <li><svg class="icon"><use href="#i-sparkle"/></svg><span><b>Got AI into the scorecard.</b> Does the AI hand her a draft to approve, or an empty box? That became a requirement.</span></li>
-          <li><svg class="icon"><use href="#i-layers"/></svg><span><b>Specified the layer.</b> A layer between our UI and the vendor API, so the experience stays the same whichever vendor won.</span></li>
-        </ul>
+      </div>
       </div>
     </div>
       <aside class="notes">
