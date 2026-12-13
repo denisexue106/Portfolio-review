@@ -1363,7 +1363,13 @@
   .sysflow .sf-lp text{ fill:var(--accent-2); }
   .sysflow .sf-ic rect{ fill:none; stroke:var(--accent); stroke-width:1.4; }
   .sysflow .sf-ic path{ stroke:var(--accent); stroke-width:1.4; stroke-linecap:round; }
-  .sysflow .sf-ln{ stroke:var(--ink-dim); stroke-width:1.3; }
+  .sysflow .sf-ln{ stroke:var(--ink-dim); stroke-width:1.4; fill:none; }
+  .sysflow .sf-cur rect{ fill:var(--bg-raise-2); stroke:rgba(var(--accent-rgb),0.45); }
+  .sysflow .sf-cur text{ fill:var(--accent-2); }
+  .sysflow .sf-old rect{ fill:var(--bg); stroke:var(--muted); stroke-dasharray:5 4; }
+  .sysflow .sf-old text{ fill:var(--ink-dim); font-weight:500; }
+  .sysflow .sf-main rect{ fill:var(--accent); stroke:var(--accent); }
+  .sysflow .sf-main text{ fill:#fff; font-weight:700; }
   .sysflow .sf-ln.acc{ stroke:var(--accent); stroke-width:1.5; }
   .sysflow .sf-lbl{ fill:var(--ink-dim); font-size:13px; font-style:italic; }
   .sysflow .sf-lbl.acc{ fill:var(--accent); font-weight:600; }
@@ -1393,8 +1399,8 @@
   @keyframes axPop{ from{ opacity:0; transform:scale(.7); } to{ opacity:1; transform:none; } }
   .anim-on .sysflow .sf-step{ opacity:0; }
   .anim-on .slide.live .sysflow .sf-step{ animation:axFade .45s ease both; animation-delay:calc(350ms + var(--i,0) * 260ms); }
-  .anim-on .slide.live .sysflow line.sf-step{ stroke-dasharray:1; animation:axFade .45s ease both, axDraw .5s ease both; animation-delay:calc(350ms + var(--i,0) * 260ms); }
-  .anim-on .slide.live .sysflow .sf-form{ animation:axFade .45s ease both, axPulse 1.4s ease 0.9s 1; }
+  .anim-on .slide.live .sysflow .sf-ln.sf-step{ stroke-dasharray:1; animation:axFade .45s ease both, axDraw .5s ease both; animation-delay:calc(350ms + var(--i,0) * 260ms); }
+  .anim-on .slide.live .sysflow .sf-main{ animation:axFade .45s ease both, axPulse 1.4s ease 1; animation-delay:calc(350ms + var(--i,0) * 260ms), calc(900ms + var(--i,0) * 260ms); }
   @keyframes axFade{ from{ opacity:0; } to{ opacity:1; } }
   @keyframes axDraw{ from{ stroke-dashoffset:1; } to{ stroke-dashoffset:0; } }
   @keyframes axPulse{ 0%,100%{ filter:none; } 50%{ filter:drop-shadow(0 0 10px rgba(var(--accent-rgb),0.55)); } }
@@ -1660,7 +1666,7 @@
         <div class="hs-forms">
           <h3 class="hs-head">What forms touch</h3>
           <p class="hs-sub">A form is how a lead gets in, so most of the platform leans on one. Change the form and you touch all of these.</p>
-          <svg class="sysflow" viewBox="0 0 1060 340" role="img" aria-label="System flow: Brand feeds colors, logo and fonts into the Form. The Form sends leads to Contacts, which runs Automations, which send Email and book Appointments. The Form is embedded in Landing pages and takes payment in Checkout. Above it, one Solution Launchpad partner template flows into many client accounts, each with its own form."><defs><marker id="sfI" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--ink-dim)"/></marker><marker id="sfA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--accent)"/></marker></defs><g class="sf-node sf-lp"><rect x="155" y="4" width="330" height="44" rx="10"/><text x="320" y="31">Solution Launchpad &middot; partner template</text></g><line class="sf-ln acc" x1="300" y1="48" x2="150" y2="88" marker-end="url(#sfA)"/><line class="sf-ln acc" x1="320" y1="48" x2="320" y2="88" marker-end="url(#sfA)"/><line class="sf-ln acc" x1="340" y1="48" x2="490" y2="88" marker-end="url(#sfA)"/><g class="sf-node sf-acct"><rect x="75" y="90" width="150" height="36" rx="10"/><g class="sf-ic"><rect x="87" y="100" width="12" height="16" rx="2"/><path d="M90 105h6M90 108h6M90 111h4"/></g><text x="161" y="113">Client account</text></g><g class="sf-node sf-acct"><rect x="245" y="90" width="150" height="36" rx="10"/><g class="sf-ic"><rect x="257" y="100" width="12" height="16" rx="2"/><path d="M260 105h6M260 108h6M260 111h4"/></g><text x="331" y="113">Client account</text></g><g class="sf-node sf-acct"><rect x="415" y="90" width="150" height="36" rx="10"/><g class="sf-ic"><rect x="427" y="100" width="12" height="16" rx="2"/><path d="M430 105h6M430 108h6M430 111h4"/></g><text x="501" y="113">Client account</text></g><text class="sf-lbl acc" x="505" y="62" text-anchor="start">one partner, many accounts</text><g class="sf-node"><rect x="0" y="185" width="112" height="44" rx="10"/><text x="56" y="212">Brand</text></g><line class="sf-ln" x1="112" y1="207" x2="246" y2="207" marker-end="url(#sfI)"/><text class="sf-lbl" x="180" y="196" text-anchor="middle">colors, logo, fonts</text><g class="sf-node sf-form"><rect x="250" y="178" width="140" height="58" rx="10"/><text x="320" y="212">Form</text></g><line class="sf-ln" x1="390" y1="207" x2="466" y2="207" marker-end="url(#sfI)"/><g class="sf-node"><rect x="470" y="185" width="156" height="44" rx="10"/><text x="548" y="212">Contacts (CRM)</text></g><line class="sf-ln" x1="626" y1="207" x2="686" y2="207" marker-end="url(#sfI)"/><g class="sf-node"><rect x="690" y="185" width="140" height="44" rx="10"/><text x="760" y="212">Automations</text></g><line class="sf-ln" x1="830" y1="200" x2="896" y2="152" marker-end="url(#sfI)"/><line class="sf-ln" x1="830" y1="214" x2="896" y2="262" marker-end="url(#sfI)"/><g class="sf-node"><rect x="900" y="130" width="120" height="44" rx="10"/><text x="960" y="157">Email</text></g><g class="sf-node"><rect x="900" y="240" width="156" height="44" rx="10"/><text x="978" y="267">Appointments</text></g><line class="sf-ln" x1="300" y1="236" x2="222" y2="290" marker-end="url(#sfI)"/><line class="sf-ln" x1="340" y1="236" x2="418" y2="290" marker-end="url(#sfI)"/><text class="sf-lbl" x="252" y="268" text-anchor="end">embedded</text><text class="sf-lbl" x="392" y="268" text-anchor="start">takes payment</text><g class="sf-node"><rect x="150" y="292" width="144" height="44" rx="10"/><text x="222" y="319">Landing pages</text></g><g class="sf-node"><rect x="352" y="292" width="132" height="44" rx="10"/><text x="418" y="319">Checkout</text></g></svg>
+          <svg class="sysflow" viewBox="0 0 1030 342" role="img" aria-label="System flow: the public, internal and landing page forms all create contacts in the CRM. Contacts feed the Automation Builder, and so do the three legacy forms (web, internal and order), appointment forms and the checkout form. Automations go out through Solution Launchpad to bundle sharing."><defs><marker id="sfI" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--ink-dim)"/></marker></defs><g class="sf-node sf-cur" style="--i:0"><rect x="230" y="2" width="170" height="44" rx="10"/><text x="315" y="29">Public Form</text></g><g class="sf-node sf-cur" style="--i:0"><rect x="435" y="2" width="170" height="44" rx="10"/><text x="520" y="29">Internal Form</text></g><g class="sf-node sf-cur" style="--i:0"><rect x="640" y="2" width="190" height="44" rx="10"/><text x="735" y="29">Landing page Form</text></g><path class="sf-ln" style="--i:1" d="M315 46V56Q315 68 327 68H508Q520 68 520 80V86"/><path class="sf-ln" style="--i:1" d="M735 46V56Q735 68 723 68H532Q520 68 520 80V86"/><path class="sf-ln" style="--i:1" d="M520 46V86" marker-end="url(#sfI)"/><g class="sf-node sf-hub" style="--i:1"><rect x="440" y="90" width="160" height="42" rx="10"/><text x="520" y="116">Contact (CRM)</text></g><path class="sf-ln" style="--i:2" d="M520 132V174" marker-end="url(#sfI)"/><g class="sf-node sf-hub sf-main" style="--i:2"><rect x="420" y="178" width="200" height="46" rx="10"/><text x="520" y="206">Automation Builder</text></g><g class="sf-node sf-old" style="--i:3"><rect x="0" y="126" width="200" height="40" rx="10"/><text x="100" y="151">Web Form (Legacy)</text></g><g class="sf-node sf-old" style="--i:3"><rect x="0" y="181" width="200" height="40" rx="10"/><text x="100" y="206">Internal form (Legacy)</text></g><g class="sf-node sf-old" style="--i:3"><rect x="0" y="236" width="200" height="40" rx="10"/><text x="100" y="261">Order Form (Legacy)</text></g><path class="sf-ln" style="--i:3" d="M200 146H262Q276 146 276 160V187Q276 201 290 201"/><path class="sf-ln" style="--i:3" d="M200 256H262Q276 256 276 242V215Q276 201 290 201"/><path class="sf-ln" style="--i:3" d="M200 201H414" marker-end="url(#sfI)"/><g class="sf-node sf-cur" style="--i:4"><rect x="320" y="296" width="200" height="44" rx="10"/><text x="420" y="323">Appointment (forms)</text></g><g class="sf-node sf-cur" style="--i:4"><rect x="540" y="296" width="170" height="44" rx="10"/><text x="625" y="323">Check out Form</text></g><path class="sf-ln" style="--i:4" d="M420 296V286Q420 274 432 274H508Q520 274 520 262V246"/><path class="sf-ln" style="--i:4" d="M625 296V286Q625 274 613 274H532Q520 274 520 262V246"/><path class="sf-ln" style="--i:4" d="M520 262V230" marker-end="url(#sfI)"/><path class="sf-ln" style="--i:5" d="M620 201H814" marker-end="url(#sfI)"/><g class="sf-node sf-hub" style="--i:5"><rect x="820" y="178" width="200" height="46" rx="10"/><text x="920" y="206">Solution Launchpad</text></g><path class="sf-ln" style="--i:6" d="M920 224V290" marker-end="url(#sfI)"/><g class="sf-node sf-hub" style="--i:6"><rect x="820" y="296" width="200" height="44" rx="10"/><text x="920" y="323">Bundle sharing</text></g></svg>
         </div>
       </div>
     </div>
@@ -3352,6 +3358,7 @@
     if (svg){
       [].forEach.call(svg.children, function(el){
         if (el.tagName.toLowerCase() === 'defs') return;
+        if (el.style.getPropertyValue('--i') !== ''){ el.classList.add('sf-step'); if (el.classList.contains('sf-ln')) el.setAttribute('pathLength', '1'); return; }
         var b = el.getBBox(), cx = b.x + b.width / 2, cy = b.y + b.height / 2, step;
         if (el.classList.contains('sf-form')) step = 0;
         else if (cy < 60) step = el.classList.contains('sf-lp') ? 6 : 7;
@@ -3362,7 +3369,7 @@
         else if (cx < 840) step = 3;
         else step = 4;
         el.classList.add('sf-step'); el.style.setProperty('--i', step);
-        if (el.tagName.toLowerCase() === 'line') el.setAttribute('pathLength', '1');
+        if (el.classList.contains('sf-ln')) el.setAttribute('pathLength', '1');
       });
     }
   });
