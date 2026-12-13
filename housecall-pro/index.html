@@ -1388,6 +1388,11 @@
   .fm-row.after .fm-arrow{ color:var(--accent); }
   .fm-cap{ font-size:0.88rem; margin-top:1.4rem; }
 
+  .pp-cols{ display:grid; grid-template-columns:1fr 1fr; gap:0 2.6rem; margin:1.1rem 0 1.1rem; }
+  .pp-col + .pp-col{ border-left:1px solid var(--line); padding-left:2.6rem; }
+  .pp-col .hs-item{ margin-bottom:0.95rem; }
+  .pp-col .hs-item p{ font-size:0.88rem; }
+
   .anim-on .slide .stg{ opacity:0; transform:translateY(16px); }
   .anim-on .slide.live .stg{ animation:axRise .55s cubic-bezier(.2,.7,.2,1) both; animation-delay:calc(260ms + var(--i,0) * 110ms); }
   @keyframes axRise{ from{ opacity:0; transform:translateY(16px); } to{ opacity:1; transform:none; } }
@@ -1692,18 +1697,6 @@
       <p class="lede">No form reached the A grade target of 80, and the most used one, the internal form, scored lower after its rebuild than before. That&rsquo;s the sentence that started the project.</p>
       <div class="sus-chart"><div class="sus-title">SUS by form, legacy and current</div><div class="sus-legend"><span><i class="old"></i>Legacy form</span><span><i class="new"></i>Current form</span><span><i class="tgt"></i>Target 80+, an A grade</span></div><div class="sus-row"><div class="sus-name">Landing page form</div><div class="sus-track"><span class="sus-none">No legacy score</span><span class="sus-line"><span class="sus-bar new" style="width:71.3%"><b class="sus-val">71.3</b></span></span><span class="sus-target"></span></div></div><div class="sus-row"><div class="sus-name">Public form</div><div class="sus-track"><span class="sus-line"><span class="sus-bar old" style="width:50.3%"><b class="sus-val">50.3</b></span></span><span class="sus-line"><span class="sus-bar new" style="width:69.0%"><b class="sus-val">69.0</b></span></span><span class="sus-target"></span></div></div><div class="sus-row worse"><div class="sus-name">Internal form<span class="sus-flag">Got worse</span></div><div class="sus-track"><span class="sus-line"><span class="sus-bar old" style="width:47.8%"><b class="sus-val">47.8</b></span></span><span class="sus-line"><span class="sus-bar new" style="width:44.4%"><b class="sus-val">44.4</b></span></span><span class="sus-target"></span></div></div><div class="sus-row"><div class="sus-name">Checkout form</div><div class="sus-track"><span class="sus-line"><span class="sus-bar old" style="width:61.4%"><b class="sus-val">61.4</b></span></span><span class="sus-line"><span class="sus-bar new" style="width:76.5%"><b class="sus-val">76.5</b></span></span><span class="sus-target"></span></div></div><p class="sus-note">No form reaches the SUS target. The one goal met was the public form’s friendliness score, a separate scale.</p></div>
     </div>
-  </section><!-- 20 : WHY THIS WORK -->
-  <section class="slide" data-section="form" data-anim data-quick data-min="1.25" data-sid="form-3">
-    <div class="slide-inner">
-      <span class="eyebrow">03 &middot; Discovery</span>
-      <h2 class="slide-title">Seven ways to build a form, <span class="hl">and users still left</span></h2>
-      <div class="cards" style="margin-bottom:1.4rem;">
-        <div class="card"><div class="num"><svg class="icon"><use href="#i-scatter"/></svg></div><h3>Seven builders, no single owner</h3><p>Four live products and three legacy ones, each with its own UX. My team owned three of them and four other teams owned one each, so every improvement got rebuilt per builder or shipped to just one. No single team owned the whole problem, so I took it on.</p></div>
-        <div class="card"><div class="num"><svg class="icon"><use href="#i-x-circle"/></svg></div><h3>Nobody could tell them apart</h3><p>Users didn't know which form they had, let alone which to pick. The naming was the product's vocabulary, not theirs. Legacy migration stalled for the same reason: when three modern builders already exist, there's no obvious one to move to.</p></div>
-        <div class="card"><div class="num"><svg class="icon"><use href="#i-link"/></svg></div><h3>So they built forms elsewhere</h3><p>Our own survey turned up four other form tools people were using instead. A quarter of respondents named the same general purpose tool.</p></div>
-      </div>
-      <div class="quote">"I thought web forms ARE public forms. Do not know the difference."<span style="display:block; font-family:var(--font-body); font-style:normal; font-size:0.76rem; color:var(--muted); margin-top:0.6rem;">Survey respondent · forms survey</span></div>
-    </div>
   </section><!-- 24 : THE SURVEY -->
   <section class="slide" data-section="form" data-anim data-min="1.25" data-sid="form-7">
     <div class="slide-inner">
@@ -1746,6 +1739,29 @@
         <div><b>No vs 3 of 8</b><span>AI form generator, 2 more limited</span></div>
       </div>
       <p class="comp-gap"><b>The opening:</b> two of the biggest all in one platforms had no AI form builder yet. One builder is also the baseline for AI to draft forms, so it&rsquo;s what would let us ship one.</p>
+    </div>
+  </section>
+  <!-- 20 : WHY THIS WORK -->
+  <section class="slide" data-section="form" data-anim data-quick data-min="1.25" data-sid="form-3">
+    <div class="slide-inner">
+      <span class="eyebrow">03 &middot; Discovery</span>
+      <h2 class="slide-title">Pain points for <span class="hl">users and partners</span></h2>
+      <p class="lede">Seven builders and no single owner, so I took it on.</p>
+      <div class="pp-cols">
+        <div class="pp-col">
+          <h3 class="hs-head">Users</h3>
+          <div class="hs-item"><span class="hs-dot"><svg class="icon"><use href="#i-x-circle"/></svg></span><div><h4>Couldn&rsquo;t tell the builders apart</h4><p>They didn&rsquo;t know which form they had, let alone which to pick. The names were the product&rsquo;s vocabulary, not theirs.</p></div></div>
+          <div class="hs-item"><span class="hs-dot"><svg class="icon"><use href="#i-layers"/></svg></span><div><h4>Fixes landed in one builder only</h4><p>Every improvement got rebuilt per builder or shipped to just one, so the form in front of them often missed it.</p></div></div>
+          <div class="hs-item"><span class="hs-dot"><svg class="icon"><use href="#i-link"/></svg></span><div><h4>So they built forms elsewhere</h4><p>Our survey turned up four other form tools in use. A quarter of respondents named the same general purpose tool.</p></div></div>
+        </div>
+        <div class="pp-col">
+          <h3 class="hs-head">Partners</h3>
+          <div class="hs-item"><span class="hs-dot"><svg class="icon"><use href="#i-network"/></svg></span><div><h4>Seven builders, across every client</h4><p>Partners build forms in many client accounts, and each builder worked its own way.</p></div></div>
+          <div class="hs-item"><span class="hs-dot"><svg class="icon"><use href="#i-swap"/></svg></span><div><h4>Their forms travel</h4><p>Solution Launchpad pushes a partner&rsquo;s campaign, forms included, into each client&rsquo;s account, wired to automations that have to keep working.</p></div></div>
+          <div class="hs-item"><span class="hs-dot"><svg class="icon"><use href="#i-palette"/></svg></span><div><h4>Every client&rsquo;s brand, set by hand</h4><p>One partner kept every client&rsquo;s HEX codes in a separate document, because the color picker didn&rsquo;t save them.</p></div></div>
+        </div>
+      </div>
+      <div class="quote">"I thought web forms ARE public forms. Do not know the difference."<span style="display:block; font-family:var(--font-body); font-style:normal; font-size:0.76rem; color:var(--muted); margin-top:0.6rem;">Survey respondent · forms survey</span></div>
     </div>
   </section><!-- HCP : GOALS -->
   <section class="slide" data-section="form" data-anim data-min="1.25" data-sid="hcp-goals">
@@ -3336,7 +3352,7 @@
   if (!deck || !('IntersectionObserver' in window)) return;
   // Groups whose items rise in one by one.
   var GROUPS = ['.cards > .card', '.iconrows > .iconrow', '.goal-cols > .goal-col', '.movement > .mv-row', '.compare > .compare-row:not(.head)',
-    '.bxa > .bxa-row', '.mig-row > .mig-item', '.hs-reasons > .hs-item', '.show-gifs > figure', '#closeTopics > li', '.sus-chart > .sus-row',
+    '.bxa > .bxa-row', '.mig-row > .mig-item', '.hs-reasons > .hs-item', '.pp-col > .hs-item', '.show-gifs > figure', '#closeTopics > li', '.sus-chart > .sus-row',
     '.barlist > .brow', '.statcards > *', '.stats-row > *', '.have-grid > *', '.show-screens > figure'];
   slides.forEach(function(sl){
     GROUPS.forEach(function(sel){
