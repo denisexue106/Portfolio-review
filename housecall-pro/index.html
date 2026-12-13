@@ -1400,6 +1400,16 @@
   .pb-stat{ background:var(--bg-raise); border-radius:12px; padding:0.95rem 1.1rem; display:flex; flex-direction:column; gap:0.3rem; }
   .pb-stat b{ font-family:var(--font-display); font-size:1.7rem; font-weight:800; color:var(--accent); line-height:1.1; }
   .pb-stat span{ font-size:0.86rem; color:var(--ink-dim); line-height:1.45; }
+  .pb-pair{ display:grid; grid-template-columns:minmax(0,0.85fr) auto minmax(0,1.15fr); gap:0.9rem; align-items:stretch; margin:1.1rem 0 1.1rem; }
+  .pb-pair > div{ border-radius:12px; padding:0.95rem 1.1rem; display:flex; flex-direction:column; gap:0.4rem; }
+  .pb-handed{ background:var(--bg-raise); border:1px dashed var(--line); }
+  .pb-found{ background:var(--bg-raise-2); border:1px solid rgba(var(--accent-rgb),0.45); }
+  .pb-k{ font-size:max(11px,0.7rem); font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink-dim); }
+  .pb-found .pb-k{ color:var(--accent); }
+  .pb-pair b{ font-family:var(--font-display); font-size:clamp(1rem,1.45vw,1.2rem); font-weight:700; line-height:1.35; color:var(--ink); }
+  .pb-handed b{ color:var(--ink-dim); }
+  .pb-pair p{ font-size:max(13px,0.86rem); color:var(--ink-dim); line-height:1.5; margin:0; }
+  .pb-arrow{ align-self:center; font-size:1.4rem; color:var(--accent); }
   .pb-also{ font-size:0.9rem; color:var(--ink-dim); margin-bottom:1.1rem; }
   .pb-also b{ color:var(--ink); }
   .pb-hmw{ border-left:3px solid var(--accent); background:var(--bg-raise-2); border-radius:0 12px 12px 0; padding:0.9rem 1.2rem; font-size:1.05rem; font-weight:600; color:var(--ink); line-height:1.45; }
@@ -1423,6 +1433,32 @@
   .fm-row .fm-arrow{ font-size:1rem; }
   @media (max-width: 700px){ .fm-row{ flex-wrap:wrap; } .fm-step{ flex:1 1 40%; } .fm-row .fm-arrow{ display:none; } }
   .mig{ background:none; border-radius:0; padding:0; box-shadow:none; border:0; margin-top:1.3rem; }
+
+  .jm{ display:grid; grid-template-columns:minmax(5.5rem,0.8fr) repeat(5, minmax(0,1fr)); gap:0.45rem; margin-top:1.2rem; }
+  .jm-stage{ font-size:max(14px,0.95rem); font-weight:700; color:var(--ink); padding:0 0.2rem 0.35rem; border-bottom:2px solid var(--accent); }
+  .jm-stage span{ display:block; font-size:max(11px,0.68rem); font-weight:700; letter-spacing:0.08em; color:var(--accent); margin-bottom:0.15rem; }
+  .jm-lbl{ font-size:max(12px,0.72rem); font-weight:700; letter-spacing:0.06em; text-transform:uppercase; color:var(--ink-dim); align-self:center; line-height:1.3; }
+  .jm-lbl-pain{ color:#B45309; }
+  .jm-lbl-after{ color:var(--accent); }
+  .jm-cell{ background:var(--bg-raise); border:1px solid var(--line); border-radius:10px; padding:0.6rem 0.65rem; font-size:max(13px,0.85rem); line-height:1.4; color:var(--ink); }
+  .jm-pain{ background:#FFFBEB; border-color:#FDE68A; color:#78350F; }
+  .jm-pain.hot{ background:#FEF3C7; border-color:#F59E0B; font-weight:600; }
+  .jm-after{ background:var(--bg-raise-2); border-color:rgba(var(--accent-rgb),0.4); display:flex; flex-direction:column; gap:0.25rem; }
+  .jm-after b{ font-weight:600; color:var(--accent-2); }
+  .jm-after span{ font-size:max(12px,0.76rem); color:var(--ink-dim); }
+  .jm-cap{ font-size:0.88rem; margin-top:1.1rem; }
+
+  .rm{ position:relative; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1.3rem; margin-top:1.4rem; }
+  .rm::before{ content:''; position:absolute; left:14px; right:0; top:14px; height:2px; background:linear-gradient(90deg, var(--accent) 0 75%, transparent 75%) , repeating-linear-gradient(90deg, rgba(var(--accent-rgb),0.45) 0 6px, transparent 6px 11px); }
+  .rm-dot{ position:relative; width:30px; height:30px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; font-size:max(13px,0.85rem); display:flex; align-items:center; justify-content:center; box-shadow:0 0 0 5px var(--bg); }
+  .rm-ph h3{ font-family:var(--font-display); font-size:max(15px,1.05rem); font-weight:700; color:var(--ink); margin:0.8rem 0 0.6rem; }
+  .rm-ph ul{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:0.6rem; }
+  .rm-ph li{ font-size:max(13px,0.82rem); color:var(--ink-dim); line-height:1.45; padding-left:0.75rem; border-left:2px solid var(--line); }
+  .rm-ph li b{ display:block; color:var(--ink); font-size:max(13px,0.88rem); margin-bottom:0.1rem; }
+  .rm-ph.later .rm-dot{ background:var(--bg); color:var(--accent); box-shadow:0 0 0 5px var(--bg), inset 0 0 0 2px var(--accent); }
+  .rm-ph.later h3{ color:var(--ink-dim); }
+  .rm-ph.later li{ border-left-style:dashed; }
+  .rm-cap{ font-size:max(13px,0.85rem); color:var(--ink-dim); margin-top:1.2rem; }
 
   .anim-on .slide .stg{ opacity:0; transform:translateY(16px); }
   .anim-on .slide.live .stg{ animation:axRise .55s cubic-bezier(.2,.7,.2,1) both; animation-delay:calc(260ms + var(--i,0) * 110ms); }
@@ -1795,17 +1831,29 @@
       <div class="quote">"I thought web forms ARE public forms. Do not know the difference."<span style="display:block; font-family:var(--font-body); font-style:normal; font-size:0.76rem; color:var(--muted); margin-top:0.6rem;">Survey respondent · forms survey</span></div>
     </div>
   </section>
+  <section class="slide" data-section="form" data-anim data-min="1" data-sid="hcp-flowmap">
+    <div class="slide-inner">
+      <span class="eyebrow">03 &middot; Discovery</span>
+      <h2 class="slide-title">Journey map: <span class="hl">building a form</span></h2>
+      <p class="lede">Every stage had friction, and it started at the first step: picking a builder.</p>
+      <div class="jm"><div class="jm-corner"></div><div class="jm-stage stg" style="--i:0"><span>01</span>Choose</div><div class="jm-stage stg" style="--i:3"><span>02</span>Build</div><div class="jm-stage stg" style="--i:6"><span>03</span>Brand</div><div class="jm-stage stg" style="--i:9"><span>04</span>Confirm</div><div class="jm-stage stg" style="--i:12"><span>05</span>Publish</div><div class="jm-lbl">Today</div><div class="jm-cell stg" style="--i:0">Pick one of seven builders</div><div class="jm-cell stg" style="--i:3">Build in that builder&rsquo;s own editor</div><div class="jm-cell stg" style="--i:6">Style it by hand</div><div class="jm-cell stg" style="--i:9">Build the thank you page separately</div><div class="jm-cell stg" style="--i:12">Copy HTML to publish</div><div class="jm-lbl jm-lbl-pain">Pain point</div><div class="jm-cell jm-pain hot stg" style="--i:1">Couldn&rsquo;t tell the builders apart</div><div class="jm-cell jm-pain hot stg" style="--i:4">Fixes landed in one builder only</div><div class="jm-cell jm-pain hot stg" style="--i:7">Client HEX codes kept in a separate doc</div><div class="jm-cell jm-pain stg" style="--i:10">One more page, outside the form</div><div class="jm-cell jm-pain stg" style="--i:13">Code to paste into a site by hand</div><div class="jm-lbl jm-lbl-after">With one builder</div><div class="jm-cell jm-after stg" style="--i:16"><b>Say what the form is for</b><span>Lead capture, internal, landing page, checkout</span></div><div class="jm-cell jm-after stg" style="--i:17"><b>Build with a live preview</b></div><div class="jm-cell jm-after stg" style="--i:18"><b>Brand pulled in from a template</b></div><div class="jm-cell jm-after stg" style="--i:19"><b>Thank you page in Settings</b></div><div class="jm-cell jm-after stg" style="--i:20"><b>Link, social, website or HTML</b></div></div>
+      <p class="lede jm-cap">Same job, one path. Asking what the form is for replaces picking a product.</p>
+    </div>
+  </section>
   <section class="slide" data-section="form" data-anim data-min="0.75" data-sid="hcp-problem">
     <div class="slide-inner">
       <span class="eyebrow">04 &middot; Problem &amp; goals</span>
-      <h2 class="slide-title">The <span class="hl">problem</span></h2>
-      <p class="pb-statement">Seven form builders and no single owner. Users couldn&rsquo;t tell which one to use, partners met the same confusion in every client account, and not one form reached our usability target.</p>
+      <h2 class="slide-title">The problem I was handed, <span class="hl">and the real one</span></h2>
+      <div class="pb-pair">
+        <div class="pb-handed stg" style="--i:0"><span class="pb-k">What I was handed</span><b>Retire the legacy form builder, so leadership could retire the legacy automation builder.</b><p>A full rebuild was on the table: 12+ months, by engineering&rsquo;s estimate.</p></div>
+        <span class="pb-arrow stg" aria-hidden="true" style="--i:1">&rarr;</span>
+        <div class="pb-found stg" style="--i:2"><span class="pb-k">What I found</span><b>Seven builders, and nobody owned forms as a whole.</b><p>Users couldn&rsquo;t tell which one to use, partners hit the same confusion in every client account, and no form reached our usability target. The data was sound; the mess was in what users saw.</p></div>
+      </div>
       <div class="pb-stats">
         <div class="pb-stat"><b>7</b><span>form builders, four live and three legacy, owned by five teams</span></div>
         <div class="pb-stat"><b>0 of 4</b><span>forms at the SUS target of 80, an A grade</span></div>
         <div class="pb-stat"><b>4</b><span>other form tools people used instead</span></div>
       </div>
-      <p class="pb-also"><b>And for the business:</b> the legacy form builder had to be retired before the legacy automation builder could go.</p>
       <div class="pb-hmw"><span>How might we</span>give every user and partner one builder, without breaking anything already connected to the old ones?</div>
     </div>
   </section>
@@ -1930,36 +1978,12 @@
       <span class="eyebrow">05 &middot; Roadmap &amp; alignment</span>
       <h2 class="slide-title">Merging without breaking <span class="hl">what was connected</span></h2>
       <p class="lede">Every builder had automations, pages and payments wired into it. The merge had to be invisible to all of them.</p>
-      <div class="cards">
-        <div class="card"><div class="num"><svg class="icon"><use href="#i-shield"/></svg></div><h3>Keep the backend</h3><p>The data models were sound, so I merged the UI on top of them. Whatever was connected to a form kept working.</p></div>
-        <div class="card"><div class="num"><svg class="icon"><use href="#i-swap"/></svg></div><h3>Map old to new</h3><p>Each old builder mapped to a form type in the new one, so people found their forms where they expected them.</p></div>
-        <div class="card"><div class="num"><svg class="icon"><use href="#i-layers"/></svg></div><h3>Ship in stages</h3><p>The two closest, public and internal, merged first, and the three legacy builders were retired. The rest stay on the long term plan.</p></div>
-        <div class="card"><div class="num"><svg class="icon"><use href="#i-users"/></svg></div><h3>Bring the owners in</h3><p>Four other teams owned a builder each. I won over the checkout team first, before designing into their surface.</p></div>
-      </div>
-      <div class="mig">
-        <p class="mig-head"><b>How we handled migration.</b> I planned and set these up with partners.</p>
-        <div class="mig-row">
-          <div class="mig-item"><svg class="icon"><use href="#i-chart-up"/></svg><p><b>Amplitude tracking</b> We built tracking to see who had moved to the new builder, and who hadn&rsquo;t yet.</p></div>
-          <div class="mig-item"><svg class="icon"><use href="#i-users"/></svg><p><b>AMA webinar</b> Customers and partners asked us anything about the move, live.</p></div>
-          <div class="mig-item"><svg class="icon"><use href="#i-mentor"/></svg><p><b>Partner workshop</b> A working session with our main partners, who build forms across many client accounts.</p></div>
-        </div>
-      </div>
+      <div class="rm"><div class="rm-ph stg" style="--i:0"><div class="rm-dot">1</div><h3>Set the ground rules</h3><ul><li><b>Keep the backend</b>The data models were sound, so I merged the UI on top. Whatever was connected kept working.</li><li><b>Map old to new</b>Each old builder became a form type in the new one.</li><li><b>Bring the owners in</b>Four other teams owned a builder each. I won over the checkout team first.</li></ul></div><div class="rm-ph stg" style="--i:1"><div class="rm-dot">2</div><h3>Ship in stages</h3><ul><li><b>Merge the two closest</b>Public and internal forms became one builder.</li><li><b>Retire the legacy three</b>Seven builders are now three.</li></ul></div><div class="rm-ph stg" style="--i:2"><div class="rm-dot">3</div><h3>Move people over</h3><ul><li><b>Amplitude tracking</b>To see who had moved, and who hadn&rsquo;t yet.</li><li><b>AMA webinar</b>Customers and partners asked us anything, live.</li><li><b>Partner workshop</b>With our main partners, who build across many client accounts.</li></ul></div><div class="rm-ph later stg" style="--i:3"><div class="rm-dot">4</div><h3>Long term plan</h3><ul><li><b>Landing page and checkout</b>Designed in as future states, still on the long term plan.</li></ul></div></div>
+      <p class="rm-cap">I planned the migration steps and set them up with partners.</p>
     </div>
   </section>
   
-  <section class="slide" data-section="form" data-anim data-min="1" data-sid="hcp-flowmap">
-    <div class="slide-inner">
-      <span class="eyebrow">05 &middot; Roadmap &amp; alignment</span>
-      <h2 class="slide-title">The flow, <span class="hl">before and after</span></h2>
-      <div class="fm">
-        <p class="fm-label">Before &middot; seven builders</p>
-        <div class="fm-row"><div class="fm-step"><span class="fm-tag">Where people got stuck</span><b>Pick one of seven builders</b><span class="fm-sub">Web form? Public form? Internal?</span></div><span class="fm-arrow" aria-hidden="true">&rarr;</span><div class="fm-step"><b>Build in that builder&rsquo;s own editor</b></div><span class="fm-arrow" aria-hidden="true">&rarr;</span><div class="fm-step"><b>Style it by hand</b></div><span class="fm-arrow" aria-hidden="true">&rarr;</span><div class="fm-step"><b>Build the thank you page separately</b></div><span class="fm-arrow" aria-hidden="true">&rarr;</span><div class="fm-step"><b>Copy HTML to publish</b></div></div>
-        <p class="fm-label after">After &middot; one builder</p>
-        <div class="fm-row after"><div class="fm-step"><b>What is this form for?</b><span class="fm-sub">Lead capture, internal, landing page, checkout</span></div><span class="fm-arrow" aria-hidden="true">&rarr;</span><div class="fm-step"><b>Build, with the live preview</b></div><span class="fm-arrow" aria-hidden="true">&rarr;</span><div class="fm-step"><b>Brand pulled in from a template</b></div><span class="fm-arrow" aria-hidden="true">&rarr;</span><div class="fm-step"><b>Thank you page in Settings</b></div><span class="fm-arrow" aria-hidden="true">&rarr;</span><div class="fm-step"><b>Publish: link, social, website or HTML</b></div></div>
-      </div>
-      <p class="lede fm-cap">Same job, one path. Asking what the form is for replaces picking a product.</p>
-    </div>
-  </section>
+  
   <!-- 29 : INSIDE THE BUILDER -->
   <section class="slide" data-section="form" data-anim data-min="1" data-sid="form-12">
     <div class="slide-inner wide">
