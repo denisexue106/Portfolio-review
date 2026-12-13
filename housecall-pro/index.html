@@ -1393,6 +1393,8 @@
   .pp-col .hs-item{ margin-bottom:0.95rem; }
   .pp-col .hs-item p{ font-size:0.88rem; }
 
+  .goal-cols{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+
   .anim-on .slide .stg{ opacity:0; transform:translateY(16px); }
   .anim-on .slide.live .stg{ animation:axRise .55s cubic-bezier(.2,.7,.2,1) both; animation-delay:calc(260ms + var(--i,0) * 110ms); }
   @keyframes axRise{ from{ opacity:0; transform:translateY(16px); } to{ opacity:1; transform:none; } }
@@ -1768,7 +1770,7 @@
     <div class="slide-inner">
       <span class="eyebrow">04 &middot; Insights &amp; decisions</span>
       <h2 class="slide-title">What we set out <span class="hl">to change</span></h2>
-      <p class="lede">One builder, designed for the three groups who build forms on the platform.</p>
+      <p class="lede">One builder, designed for the two groups who build forms on the platform.</p>
       <div class="goal-cols">
         <div class="goal-col"><span class="hs-dot"><svg class="icon"><use href="#i-users"/></svg></span><h3>SMB owners</h3><ul>
           <li>One place to build any form, and no guessing which builder to pick.</li>
@@ -1778,10 +1780,6 @@
           <li>The features they ranked highest, in the order they ranked them.</li>
           <li>One builder to learn across every client account they run.</li>
           <li>Push forms into client accounts without breaking what they connect to.</li></ul></div>
-        <div class="goal-col"><span class="hs-dot"><svg class="icon"><use href="#i-layers"/></svg></span><h3>Franchises</h3><ul>
-          <li>Head office sets the form, its brand and its rules once.</li>
-          <li>Each location uses the same form, and differs only where it has to.</li>
-          <li>Every form looks like the brand it belongs to.</li></ul></div>
       </div>
       <p class="goal-biz"><b>For the business:</b> one builder to build, fix and support instead of seven, and one team that owns forms. Users and our own workshop ranked features differently, so the roadmap followed users.</p>
     </div>
