@@ -1526,8 +1526,8 @@
 .sk-prev{ border-radius:6px; border:1.5px dashed rgba(var(--ink-rgb),0.4); background:repeating-linear-gradient(-45deg, transparent 0 6px, rgba(var(--ink-rgb),0.05) 6px 7px); }
 .pv-shot{ padding:0; aspect-ratio:auto; background:none; box-shadow:0 6px 22px var(--shadow); }
 .pv-shot img{ display:block; width:100%; height:auto; }
-.proc-row .pv-shot{ aspect-ratio:4/3; }
-.proc-row .pv-shot img{ height:100%; object-fit:cover; object-position:left top; }
+.proc-row .pv-shot{ aspect-ratio:4/3; padding:0.55rem; background:var(--surface,#F4F8FB); box-shadow:none; justify-content:center; align-items:center; }
+.proc-row .pv-shot img{ width:100%; height:auto; max-height:100%; object-fit:contain; border-radius:6px; box-shadow:0 4px 14px var(--shadow); }
 .proc-cap{ margin:1.1rem 0 0; font-size:0.95rem; font-weight:600; color:var(--ink); padding-left:0.75rem; border-left:3px solid var(--accent); }
 .proc-ds{ display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); gap:1.8rem; align-items:center; margin-top:1rem; }
 .proc-ds-list{ display:flex; flex-direction:column; gap:0; }
