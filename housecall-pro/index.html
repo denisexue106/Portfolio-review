@@ -1461,6 +1461,15 @@
   .rm-cap{ font-size:max(13px,0.85rem); color:var(--ink-dim); margin-top:1.2rem; }
 .mv-kept{margin:0; font-size:0.9rem; font-weight:600; color:var(--ink); padding-left:0.75rem; border-left:3px solid var(--accent);}
 .glance-data .statcard .sc-value.sc-long{ font-size:1.4rem; white-space:nowrap; padding-right:1.5rem; padding-top:0.3rem; }
+.tm-grid{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; margin-top:1.1rem; }
+.tm-card{ background:var(--bg-raise); border:1px solid var(--line); border-radius:14px; padding:1.1rem 1.15rem; display:flex; flex-direction:column; gap:0.55rem; }
+.tm-card.me{ border-color:rgba(var(--accent-rgb),0.45); background:rgba(var(--accent-rgb),0.06); }
+.tm-tag{ font-size:max(11px,0.7rem); font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--accent); }
+.tm-card h3{ margin:0; font-size:1.08rem; }
+.tm-row{ display:flex; flex-direction:column; gap:0.15rem; }
+.tm-k{ font-size:max(11px,0.72rem); font-weight:700; color:var(--ink-dim); }
+.tm-row p{ margin:0; font-size:max(13px,0.86rem); line-height:1.45; color:var(--ink-dim); }
+.tm-cap{ margin:1rem 0 0; font-size:0.92rem; padding-left:0.75rem; border-left:3px solid var(--accent); }
 
   .anim-on .slide .stg{ opacity:0; transform:translateY(16px); }
   .anim-on .slide.live .stg{ animation:axRise .55s cubic-bezier(.2,.7,.2,1) both; animation-delay:calc(260ms + var(--i,0) * 110ms); }
@@ -2524,6 +2533,15 @@
           <figcaption class="screen-caption">The layer, in my interactive showcase on demo data. Switch the backend from Vendor A to Vendor B and the screen stays the same, because both map to the same four statuses. The values are illustrative.<a class="try-live" href="https://denisexue106.github.io/Business-listing/#vendor" target="_blank" rel="noopener">Try it live</a></figcaption>
         </figure>
       </div>
+    </div>
+  </section>
+  <section class="slide" data-section="business" data-anim data-quick data-min="1.25" data-sid="hcp-team">
+    <div class="slide-inner">
+      <span class="eyebrow">03 &middot; Approach</span>
+      <h2 class="slide-title">Three designers, <span class="hl">one prototype</span></h2>
+      <p class="lede">Our focus: Thryv AI, and connecting our MCP layer to each vendor&rsquo;s MCP layer.</p>
+      <div class="tm-grid"><div class="tm-card me stg" style="--i:0"><span class="hs-dot"><svg class="icon"><use href="#i-target"/></svg></span><span class="tm-tag">Me</span><h3>Design and research lead</h3><div class="tm-row"><span class="tm-k">Owned</span><p>The layer between our UI and any vendor&rsquo;s API, the usability bar, and the live prototype.</p></div><div class="tm-row"><span class="tm-k">Built</span><p>The prototype myself with Claude Code, wired to all four vendors&rsquo; sandbox APIs and, through MCP, their AI.</p></div></div><div class="tm-card stg" style="--i:1"><span class="hs-dot"><svg class="icon"><use href="#i-mentor"/></svg></span><span class="tm-tag">Junior designer</span><h3>Prototyped social</h3><div class="tm-row"><span class="tm-k">Owned</span><p>Prototyping the social features.</p></div><div class="tm-row"><span class="tm-k">How we worked</span><p>A weekly sync to walk through flows and set goals.</p></div></div><div class="tm-card stg" style="--i:2"><span class="hs-dot"><svg class="icon"><use href="#i-sparkle"/></svg></span><span class="tm-tag">Owns Thryv AI</span><h3>Thryv AI design partner</h3><div class="tm-row"><span class="tm-k">Owned</span><p>Thryv AI. Their team owns the AI itself.</p></div><div class="tm-row"><span class="tm-k">How we worked</span><p>Together we worked out how each vendor&rsquo;s AI could run inside Thryv AI.</p></div></div></div>
+      <p class="tm-cap stg" style="--i:3">Research and prototyping ran at the same time, because I wasn&rsquo;t the only designer on it.</p>
     </div>
   </section>
 
