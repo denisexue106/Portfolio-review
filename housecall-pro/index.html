@@ -1472,6 +1472,21 @@
 .tm-cap{ margin:1rem 0 0; font-size:0.92rem; padding-left:0.75rem; border-left:3px solid var(--accent); }
 @media (max-width: 900px){ .f12-panel .art-frame{ --art-max:32dvh !important; } }
   .mode-switch{ display:none !important; }
+  .sv-grid{ display:grid; grid-template-columns:1.25fr 1fr; gap:1rem; margin-bottom:1.1rem; }
+  .sv-card{ background:var(--surface, #F4F8FB); border:1px solid rgba(17,24,39,0.08); border-radius:14px; padding:1rem 1.1rem; }
+  .sv-card h3{ margin:0 0 0.7rem; font-size:0.78rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--accent-2); }
+  .sv-stats{ display:grid; grid-template-columns:1fr 1fr; gap:0.7rem 1rem; }
+  .sv-stat{ display:flex; flex-direction:column; gap:0.15rem; }
+  .sv-stat b{ font-size:1.55rem; line-height:1.05; color:var(--accent-2); font-weight:800; }
+  .sv-stat span{ font-size:0.86rem; color:var(--ink-dim); line-height:1.3; }
+  .sv-stat em, .sv-hero em{ font-style:normal; font-size:0.76rem; color:var(--muted); }
+  .sv-hero{ display:flex; flex-direction:column; gap:0.15rem; }
+  .sv-hero b{ font-size:2.3rem; line-height:1; color:var(--good); font-weight:800; }
+  .sv-hero span{ font-size:0.92rem; color:var(--ink-dim); }
+  .sv-turn{ margin:0.8rem 0 0.45rem; padding-top:0.7rem; border-top:1px solid rgba(17,24,39,0.1); font-weight:700; font-size:0.92rem; color:var(--ink); display:flex; gap:0.45rem; }
+  .sv-turn span{ color:var(--accent); }
+  .sv-why{ margin:0; padding:0 0 0 1.35rem; font-size:0.86rem; color:var(--ink-dim); display:flex; flex-direction:column; gap:0.3rem; }
+  @media (max-width: 760px){ .sv-grid{ grid-template-columns:1fr; } }
 
   .anim-on .slide .stg{ opacity:0; transform:translateY(16px); }
   .anim-on .slide.live .stg{ animation:axRise .55s cubic-bezier(.2,.7,.2,1) both; animation-delay:calc(260ms + var(--i,0) * 110ms); }
@@ -1783,23 +1798,23 @@
       <span class="eyebrow">03 &middot; Discovery</span>
       <h2 class="slide-title">What <span class="hl">25 users and partners</span> told us</h2>
       <p class="lede">A survey I ran myself, with two groups: partners, and users on Power Classic and Pro/Max.</p>
-      <div class="two-col" style="margin-bottom:1.2rem;">
-        <div class="col">
+      <div class="sv-grid">
+        <div class="sv-card">
           <h3>How forms get used</h3>
-          <ul>
-            <li><span class="mark" style="color:var(--accent-2);">52%</span>create or edit a form weekly or more often <span style="color:var(--muted);">(13 of 25)</span></li>
-            <li><span class="mark" style="color:var(--accent-2);">62%</span>of public and landing page form use is lead generation <span style="color:var(--muted);">(13 of 21)</span></li>
-            <li><span class="mark" style="color:var(--accent-2);">62%</span>of internal form use is HR and admin process <span style="color:var(--muted);">(8 of 13)</span></li>
-            <li><span class="mark" style="color:var(--accent-2);">52%</span>use internal forms, the same share as web forms <span style="color:var(--muted);">(13 of 25)</span></li>
-          </ul>
+          <div class="sv-stats">
+            <div class="sv-stat"><b>52%</b><span>create or edit a form weekly or more often</span><em>13 of 25</em></div>
+            <div class="sv-stat"><b>62%</b><span>of public and landing page form use is lead generation</span><em>13 of 21</em></div>
+            <div class="sv-stat"><b>62%</b><span>of internal form use is HR and admin process</span><em>8 of 13</em></div>
+            <div class="sv-stat"><b>52%</b><span>use internal forms, the same share as web forms</span><em>13 of 25</em></div>
+          </div>
         </div>
-        <div class="col">
+        <div class="sv-card sv-split">
           <h3>The confidence split</h3>
-          <ul>
-            <li><span class="mark" style="color:var(--good);">64%</span>were "very confident" building a form <span style="color:var(--muted);">(16 of 25)</span></li>
-            <li><span class="mark" style="color:var(--accent);">&darr;</span>Confidence collapsed at publishing, not building</li>
-            <li><span class="mark" style="color:var(--accent);">&darr;</span>Getting a form onto their own site needed handwritten HTML</li>
-            <li><span class="mark" style="color:var(--muted);">&middot;</span>Some had never been trained on forms at all</li>
+          <div class="sv-hero"><b>64%</b><span>were &ldquo;very confident&rdquo; building a form</span><em>16 of 25</em></div>
+          <p class="sv-turn"><span aria-hidden="true">&darr;</span>Confidence collapsed at publishing, not building</p>
+          <ul class="sv-why">
+            <li>Getting a form onto their own site needed handwritten HTML</li>
+            <li>Some had never been trained on forms at all</li>
           </ul>
         </div>
       </div>
