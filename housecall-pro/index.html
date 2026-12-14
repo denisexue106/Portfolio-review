@@ -1501,6 +1501,21 @@
 .pv-fm .fm-name{ font-size:clamp(0.66rem, 3.9cqi, 1rem); }
 .pv-fm .fm-chips{ gap:clamp(0.15rem, 1.2cqi, 0.35rem); }
 .pv-fm .fm-chips i{ font-size:clamp(0.55rem, 3.1cqi, 0.8rem); padding:0.25em 0.45em; }
+.pv-uf{ padding:0.5rem 0.6rem; justify-content:center; }
+.pv-uf .fm-map{ display:none; }
+.uf-svg{ display:block; width:100%; height:100%; }
+.uf-n{ fill:#fff; stroke:rgba(var(--accent-2-rgb),0.45); stroke-width:1; }
+.uf-n.start{ fill:var(--accent-2); stroke:none; }
+.uf-n.ai{ fill:rgba(var(--accent-2-rgb),0.08); stroke-dasharray:3 2; }
+.uf-n.end{ fill:#047857; stroke:none; }
+.uf-t{ font-size:9.5px; font-weight:600; fill:var(--ink); text-anchor:middle; font-family:inherit; }
+.uf-t.start, .uf-t.end{ fill:#fff; font-weight:700; }
+.uf-bar{ fill:rgba(var(--accent-2-rgb),0.12); stroke:rgba(var(--accent-2-rgb),0.45); }
+.uf-s{ font-size:9.5px; font-weight:700; fill:var(--accent-2); text-anchor:middle; font-family:inherit; }
+.uf-c{ font-size:11px; fill:var(--muted); text-anchor:middle; }
+.uf-l{ fill:none; stroke:rgba(var(--ink-rgb),0.35); stroke-width:1.2; }
+.uf-ah{ fill:rgba(var(--ink-rgb),0.45); }
+@media (max-width: 760px){ .pv-uf .uf-svg{ display:none; } .pv-uf .fm-map{ display:flex; } }
 .pv-sketch{ background:#fff; box-shadow:inset 0 0 0 2px rgba(var(--ink-rgb),0.18); gap:0.55rem; }
 .sk-bar{ display:flex; justify-content:center; gap:0.55rem; }
 .sk-bar i{ width:0.6rem; height:0.6rem; border-radius:50%; border:1.5px solid rgba(var(--ink-rgb),0.45); }
@@ -2141,8 +2156,8 @@
       <p class="lede">I started with the user flow and a feature map, sketched the screens, then fed the sketches to Claude Code.</p>
       <div class="proc-row">
         <div class="proc-step stg" style="--i:0"><span class="proc-n">01</span>
-          <div class="proc-vis pv-fm"><div class="fm-map"><div class="fm-row"><b>1</b><span class="fm-name">Details</span><span class="fm-chips"><i>Name</i><i>Headline</i><i>Logo</i></span></div><div class="fm-row"><b>2</b><span class="fm-name">Fields</span><span class="fm-chips"><i>Add field</i><i>Custom</i><i>Steps</i></span></div><div class="fm-row"><b>3</b><span class="fm-name">Style</span><span class="fm-chips"><i>Templates</i><i>Brand</i><i>Fine tune</i></span></div><div class="fm-row"><b>4</b><span class="fm-name">Settings</span><span class="fm-chips"><i>Thank you</i><i>Automation</i></span></div><div class="fm-row"><b>5</b><span class="fm-name">Share</span><span class="fm-chips"><i>Link</i><i>Social</i><i>Website</i><i>HTML</i></span></div></div></div>
-          <h4>User flow and feature map</h4><p>Every path into a form, and which features belong at each step, worked out before any screen.</p></div>
+          <div class="proc-vis pv-fm pv-uf"><svg class="uf-svg" viewBox="0 0 320 226" role="img" aria-label="User flow: from the forms list, create with AI (AI asks a question, then drafts the form) or start from scratch. Both go through Details, Fields, Style, Settings and Share, then the form is published."><defs><marker id="ufa" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" class="uf-ah"/></marker></defs><path class="uf-l" d="M150 28 V36 H80 V43" marker-end="url(#ufa)"/><path class="uf-l" d="M170 28 V36 H240 V43" marker-end="url(#ufa)"/><path class="uf-l" d="M80 66 V79" marker-end="url(#ufa)"/><path class="uf-l" d="M80 102 V115" marker-end="url(#ufa)"/><path class="uf-l" d="M80 138 V151" marker-end="url(#ufa)"/><path class="uf-l" d="M240 66 V151" marker-end="url(#ufa)"/><path class="uf-l" d="M160 182 V195" marker-end="url(#ufa)"/><rect class="uf-n start" x="110" y="6" width="100" height="22" rx="6"/><text class="uf-t start" x="160" y="20">Forms list</text><rect class="uf-n" x="14" y="44" width="132" height="22" rx="6"/><text class="uf-t" x="80" y="58">Create with AI</text><rect class="uf-n" x="174" y="44" width="132" height="22" rx="6"/><text class="uf-t" x="240" y="58">Start from scratch</text><rect class="uf-n ai" x="14" y="80" width="132" height="22" rx="6"/><text class="uf-t ai" x="80" y="94">AI asks a question</text><rect class="uf-n ai" x="14" y="116" width="132" height="22" rx="6"/><text class="uf-t ai" x="80" y="130">AI drafts the form</text><rect class="uf-bar" x="10" y="152" width="300" height="30" rx="8"/><text class="uf-s" x="40" y="170.5">Details</text><text class="uf-s" x="100" y="170.5">Fields</text><text class="uf-s" x="160" y="170.5">Style</text><text class="uf-s" x="220" y="170.5">Settings</text><text class="uf-s" x="280" y="170.5">Share</text><text class="uf-c" x="70" y="170.5">&rsaquo;</text><text class="uf-c" x="130" y="170.5">&rsaquo;</text><text class="uf-c" x="190" y="170.5">&rsaquo;</text><text class="uf-c" x="250" y="170.5">&rsaquo;</text><rect class="uf-n end" x="115" y="196" width="90" height="22" rx="6"/><text class="uf-t end" x="160" y="210">Published</text></svg><div class="fm-map"><div class="fm-row"><b>1</b><span class="fm-name">Details</span><span class="fm-chips"><i>Name</i><i>Headline</i><i>Logo</i></span></div><div class="fm-row"><b>2</b><span class="fm-name">Fields</span><span class="fm-chips"><i>Add field</i><i>Custom</i><i>Steps</i></span></div><div class="fm-row"><b>3</b><span class="fm-name">Style</span><span class="fm-chips"><i>Templates</i><i>Brand</i><i>Fine tune</i></span></div><div class="fm-row"><b>4</b><span class="fm-name">Settings</span><span class="fm-chips"><i>Thank you</i><i>Automation</i></span></div><div class="fm-row"><b>5</b><span class="fm-name">Share</span><span class="fm-chips"><i>Link</i><i>Social</i><i>Website</i><i>HTML</i></span></div></div></div>
+          <h4>Map the user flow</h4><p>Every way into a form, from the forms list to published, worked out before any screen.</p></div>
         <div class="proc-arrow" aria-hidden="true">&rarr;</div>
         <div class="proc-step stg" style="--i:1"><span class="proc-n">02</span>
           <div class="proc-vis pv-sketch" aria-hidden="true"><div class="sk-bar"><i></i><i></i><i></i><i></i><i></i></div><div class="sk-body"><div class="sk-form"><i></i><i></i><i></i><i class="sk-btn"></i></div><div class="sk-prev"></div></div></div>
