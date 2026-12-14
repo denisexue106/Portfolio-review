@@ -1596,29 +1596,14 @@
     .open-cards .card{ display:grid; grid-template-columns:2rem 1fr; column-gap:0.6rem; padding:0.7rem 0 0.6rem !important; }
     .open-cards .card .num{ grid-row:1 / span 2; margin:0.1rem 0 0; }
   }
-  .pv-cols{ display:grid; grid-template-columns:1.25fr 1fr 1fr; gap:0 1.8rem; margin-top:0.4rem; }
-  .pv-col{ display:flex; flex-direction:column; border-top:2px solid var(--accent-2); padding-top:0.7rem; }
-  .pv-col h3{ display:flex; align-items:center; gap:0.45rem; margin:0 0 0.55rem; font-size:0.78rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--accent-2); }
-  .pv-col h3 .icon{ width:1rem; height:1rem; }
-  .pv-col ul{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:0.6rem; flex:1; }
-  .pv-col li{ display:flex; flex-direction:column; gap:0.15rem; }
-  .pv-tried{ font-size:0.84rem; line-height:1.35; font-weight:700; color:var(--ink); }
-  .pv-prob{ font-size:0.78rem; line-height:1.4; color:var(--muted); }
-  .pv-did{ font-size:0.84rem; line-height:1.4; color:var(--ink); font-weight:600; padding-left:1rem; position:relative; }
-  .pv-did::before{ content:"\2192"; position:absolute; left:0; color:var(--accent-2); }
-  .pv-res{ display:flex; gap:0.4rem; align-items:flex-start; margin:0.8rem 0 0; font-size:0.84rem; line-height:1.4; font-weight:700; color:#047857; }
-  .pv-res .icon{ width:1rem; height:1rem; flex:none; margin-top:0.1rem; color:#047857; }
-  .pv-final{ display:grid; grid-template-columns:auto repeat(3,minmax(0,1fr)); align-items:center; gap:0.6rem 1.8rem; margin-top:1.1rem; padding:0.85rem 1.1rem; border-radius:14px; background:#ECFDF5; }
-  .pv-final .pv-k{ font-size:0.72rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:#047857; }
-  .pv-num{ display:flex; flex-direction:column; gap:0.1rem; }
-  .pv-num b{ font-family:var(--font-display); font-size:1.5rem; line-height:1.05; color:#047857; }
-  .pv-num span{ font-size:0.74rem; line-height:1.35; color:var(--ink-dim); }
-  @media (max-width: 900px){ .pv-cols{ grid-template-columns:1fr 1fr; gap:1rem 1.4rem; } .pv-cols .pv-col:first-child{ grid-column:1 / -1; }
-    .pv-cols .pv-col:first-child ul{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:0.4rem 1rem; } .pv-res{ margin-top:0.5rem; }
-    .pv-final{ grid-template-columns:repeat(3,minmax(0,1fr)); } .pv-final .pv-k{ grid-column:1 / -1; } }
-  @media (max-width: 560px){ .pv-cols .pv-col:first-child ul{ grid-template-columns:1fr; } .pv-prob{ display:none; }
-  .pv-cols{ grid-template-columns:1fr; gap:0.8rem; } .pv-col ul{ gap:0.4rem; } .pv-res{ margin-top:0.45rem; }
-    .pv-final{ grid-template-columns:repeat(3,minmax(0,1fr)); gap:0.3rem 0.8rem; padding:0.65rem 0.8rem; margin-top:0.8rem; } .pv-num b{ font-size:1.05rem; } .pv-num span{ font-size:0.66rem; } }
+  .pv-grid{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.8rem 2.6rem; margin-top:1rem; }
+  .pv-item{ position:relative; border-top:2px solid rgba(var(--ink-rgb),0.12); padding:1rem 0 0 2.8rem; }
+  .pv-n{ position:absolute; left:0; top:0.95rem; font-family:var(--font-display); font-weight:700; font-size:1.3rem; color:var(--accent-2); }
+  .pv-tried{ margin:0; font-size:0.74rem; font-weight:700; letter-spacing:0.06em; text-transform:uppercase; color:var(--accent-2); }
+  .pv-did{ margin:0.3rem 0 0; font-size:1.2rem; line-height:1.35; font-weight:700; color:var(--ink); }
+  .pv-why{ margin:0.45rem 0 0; font-size:0.9rem; line-height:1.45; color:var(--ink-dim); }
+  .pv-res{ margin:0.5rem 0 0; font-size:0.92rem; font-weight:700; color:#047857; }
+  @media (max-width: 560px){ .pv-grid{ grid-template-columns:1fr; gap:0.8rem; } .pv-item{ padding-left:2rem; } }
 
   .anim-on .slide .stg{ opacity:0; transform:translateY(16px); }
   .anim-on .slide.live .stg{ animation:axRise .55s cubic-bezier(.2,.7,.2,1) both; animation-delay:calc(260ms + var(--i,0) * 110ms); }
@@ -2382,9 +2367,8 @@
     <div class="slide-inner">
       <span class="eyebrow">06 &middot; Design &amp; testing</span>
       <h2 class="slide-title">Where I <span class="hl">changed direction</span></h2>
-      <p class="lede">Three kinds of pushback changed the plan: technical constraints, leadership and the other teams.</p>
-      <div class="pv-cols"><div class="pv-col stg" style="--i:0"><h3><svg class="icon"><use href="#i-layers"/></svg>Technical constraints</h3><ul><li><span class="pv-tried">The full rebuild</span><span class="pv-prob">It meant 12+ months and regression risk, and the data models were already sound.</span><span class="pv-did">Unified the surface, kept the foundation, and staged delivery.</span></li><li><span class="pv-tried">Merging all form types at once</span><span class="pv-prob">The backend was still split, and checkout carried its own payment logic.</span><span class="pv-did">Merged the two closest first, public and internal.</span></li><li><span class="pv-tried">Design system migration while building</span><span class="pv-prob">The design system was migrating while I built.</span><span class="pv-did">Built on the in flight system and reconciled as each piece landed.</span></li></ul><p class="pv-res"><svg class="icon"><use href="#i-check-circle"/></svg><span>Public and internal became one builder, and the three legacy builders are retired.</span></p></div><div class="pv-col stg" style="--i:1"><h3><svg class="icon"><use href="#i-flag"/></svg>Leadership</h3><ul><li><span class="pv-tried">Selling it with a deck</span><span class="pv-prob">Slides couldn&rsquo;t make leadership feel a three year destination they had never seen.</span><span class="pv-did">Built an AI assisted, high fidelity prototype instead.</span></li></ul><p class="pv-res"><svg class="icon"><use href="#i-check-circle"/></svg><span>Sign off in days, not months.</span></p></div><div class="pv-col stg" style="--i:2"><h3><svg class="icon"><use href="#i-users"/></svg>Other teams</h3><ul><li><span class="pv-tried">Balancing their priorities</span><span class="pv-prob">Four other teams each owned a builder, each with its own priorities.</span><span class="pv-did">Won over the checkout team first, then made the plan with each team instead of handing it to them.</span></li></ul><p class="pv-res"><svg class="icon"><use href="#i-check-circle"/></svg><span>One plan, made with all four teams.</span></p></div></div>
-      <div class="pv-final stg" style="--i:4"><span class="pv-k">Final results</span><div class="pv-num"><b>79%</b><span>of about 100K form users built a form in it within three months</span></div><div class="pv-num"><b>44 to 77 &rarr; 89</b><span>SUS, old forms to the unified prototype</span></div><div class="pv-num"><b>50% lower</b><span>forms engineering and support cost</span></div></div>
+      <p class="lede">A seven product consolidation doesn&rsquo;t run clean. Four times, the plan had to change.</p>
+      <div class="pv-grid"><div class="pv-item stg" style="--i:0"><span class="pv-n">01</span><p class="pv-tried">The full rebuild</p><p class="pv-did">Unified the surface, kept the foundation, and staged delivery.</p><p class="pv-why">The data models were already sound, and a rebuild meant 12+ months of regression risk.</p></div><div class="pv-item stg" style="--i:1"><span class="pv-n">02</span><p class="pv-tried">Merging all form types at once</p><p class="pv-did">Merged the two closest first, public and internal.</p><p class="pv-why">The backend was still split, and checkout carried its own payment logic.</p></div><div class="pv-item stg" style="--i:2"><span class="pv-n">03</span><p class="pv-tried">Selling it with a deck</p><p class="pv-did">Built an AI assisted, high fidelity prototype instead.</p><p class="pv-why">Slides couldn&rsquo;t make leadership feel a three year destination they had never seen.</p><p class="pv-res">Sign off in days, not months.</p></div><div class="pv-item stg" style="--i:3"><span class="pv-n">04</span><p class="pv-tried">Balancing four teams&rsquo; priorities</p><p class="pv-did">Won over the checkout team first, then made the plan with each team.</p><p class="pv-why">Four other teams each owned a builder, each with its own priorities.</p></div></div>
     </div>
   </section><!-- 36 : DELIVERY -->
   <section class="slide" data-section="form" data-anim data-min="1" data-sid="form-19">
@@ -2421,7 +2405,7 @@
           </div>
         </div>
       </div>
-      <div class="quote lesson" style="font-size:0.92rem;"><b>One thing I&rsquo;d do differently: I fixed the builder before the front door.</b> By round two, finding Forms was the only real friction left, and I&rsquo;d left navigation for later because the survey ranked parity features higher. I&rsquo;d flip that now: the navigation fix was much cheaper than the features I shipped first.</div>
+      <div class="quote lesson" style="font-size:0.92rem;"><b>One thing I&rsquo;d do differently: I&rsquo;d lead with AI, not the merge.</b> AI is what brings in revenue, and it&rsquo;s the easier case to make to leadership. I&rsquo;d also work more closely with the AI team from the start.</div>
     </div>
   </section><!-- HCP : AFTER LAUNCH -->
   <section class="slide" data-section="form" data-anim data-min="1" data-sid="hcp-after">
